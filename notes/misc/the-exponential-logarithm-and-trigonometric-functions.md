@@ -3,7 +3,7 @@ id: M-0409
 date: 2026-10-31
 title: "The Exponential, Logarithm and Trigonometric Functions: Definitions and How Computers Evaluate Them"
 tags: [mathematics, calculus, analysis, complex-numbers, numerical-analysis]
-summary: "Where exp, log, sin and cos come from and why they are defined the way they are. Powers are extended from whole numbers by keeping the rule that they turn addition into multiplication. The exponential has four equivalent definitions: e^x, the solution of f' = f, the power series, and the limit of compound interest. The compound-interest picture explains Euler's formula as many small rotations. The logarithm is the inverse, the integral of 1/x, or a series, and on the complex plane it has no single continuous value. Sine and cosine come from arc length on the circle, from power series and from y'' = -y, and they lead to Fourier series. The last part follows how a computer actually evaluates these functions: polynomial approximation, range reduction and Horner's rule. Interactive graphs show the convergence."
+summary: "Where exp, log, sin and cos come from, and why each is best understood through several equivalent definitions, from extending powers by keeping the rule that they turn addition into multiplication to the compound-interest limit that explains Euler's formula as many small rotations. The logarithm, the integral of 1/x, has no single continuous value on the complex plane, and sine and cosine come from arc length, power series and y'' = -y and lead to Fourier series. The note ends with how a computer actually evaluates these functions, by polynomial approximation, range reduction and Horner's rule, with interactive graphs of the convergence."
 source: "Primary: none. Secondary: Timothy Gowers (ed.), The Princeton Companion to Mathematics (Princeton University Press, 2008), III.25 'The Exponential and Logarithmic Functions' and III.92 'Trigonometric Functions' (Ben Green); Nicholas J. Higham (ed.), The Princeton Companion to Applied Mathematics (Princeton University Press, 2015), VI.11 'Evaluating Elementary Functions' (Florent de Dinechin and Jean-Michel Muller). Worked numbers are my own, computed in double precision."
 aliases: [Exponential Function, Logarithm, Natural Logarithm, Euler's Formula, Compound Interest Definition of e, Sine and Cosine Definitions, Range Reduction, Horner's Rule, Remez Algorithm, Elementary Functions]
 ---
@@ -18,9 +18,9 @@ $$a^{m+n} = a^m a^n,$$
 
 so exponentiation "turns addition into multiplication". To give $a^t$ a meaning for other $t$, we keep this rule at all costs. Write $f(t) = 2^t$. The conditions are the functional equation $f(t + u) = f(t)f(u)$ and the starting value $f(1) = 2$.
 
-- **Zero.** $f(1) = f(1 + 0) = f(1)f(0)$, so $f(0) = 1$.
-- **Fractions.** $f(\tfrac32)^2 = f(3) = 8$, so $f(\tfrac32) = \sqrt 8$ (choosing the positive root). In general $f(p/q)$ must be the $q$th root of $2^p$.
-- **Irrationals.** The functional equation stops here. To define $2^{\sqrt 2}$ we need one more property, and either of two works: $f$ is increasing, or $f$ is continuous. If $f$ is increasing, then $1.4 < \sqrt 2 < 1.5$ forces $2^{1.4} < 2^{\sqrt2} < 2^{1.5}$. Squeezing $\sqrt 2$ between closer and closer fractions pins the value down.
+These two conditions already settle a great deal. Zero is forced first: since $f(1) = f(1 + 0) = f(1)f(0)$, we must have $f(0) = 1$. Fractions follow next. Because $f(\tfrac32)^2 = f(3) = 8$, we get $f(\tfrac32) = \sqrt 8$ (choosing the positive root), and in general $f(p/q)$ must be the $q$th root of $2^p$.
+
+At the irrationals the functional equation gives out. To define $2^{\sqrt 2}$ we need one more property, and either of two will do: that $f$ is increasing, or that $f$ is continuous. If $f$ is increasing, then $1.4 < \sqrt 2 < 1.5$ forces $2^{1.4} < 2^{\sqrt2} < 2^{1.5}$, and squeezing $\sqrt 2$ between closer and closer fractions pins the value down.
 
 So the definition of $a^t$ for real $t$ is not a convention chosen at random. It is the only choice that keeps the multiplication rule and is increasing (or continuous).
 
@@ -28,12 +28,12 @@ So the definition of $a^t$ for real $t$ is not a convention chosen at random. It
 
 The *Companion* treats having many equivalent definitions as the mark of an important concept. The exponential has at least four.
 
-1. **A power of $e$.** $\exp(x) = e^x$ with $e = 2.7182818\ldots$. This is the most familiar, but it does not say why $e$ is special.
-2. **A differential equation.** $\exp$ is the only function with $f' = f$ and $f(0) = 1$. Among the functions $a^x$, $e^x$ is the only one that is its own derivative.
-3. **A power series.** $\exp(x) = 1 + x + \dfrac{x^2}{2!} + \dfrac{x^3}{3!} + \cdots$. Textbooks often start here. It is not obvious that this is "some number to the power $x$", which is why it is written $\exp(x)$. With some work one checks $\exp(x+y) = \exp(x)\exp(y)$, $\exp(0) = 1$ and $\exp' = \exp$.
-4. **Compound interest.** $\exp(x) = \displaystyle\lim_{n\to\infty}\Bigl(1 + \frac{x}{n}\Bigr)^n$.
+1. A power of $e$: $\exp(x) = e^x$ with $e = 2.7182818\ldots$.
+2. A differential equation: $\exp$ is the only function with $f' = f$ and $f(0) = 1$.
+3. A power series: $\exp(x) = 1 + x + \dfrac{x^2}{2!} + \dfrac{x^3}{3!} + \cdots$.
+4. Compound interest: $\exp(x) = \displaystyle\lim_{n\to\infty}\Bigl(1 + \frac{x}{n}\Bigr)^n$.
 
-The fourth definition is the one the *Companion* says "comes much closer to telling us what it really means". Suppose you invest \$100 for ten years at a nominal 100% total. Paid once at the end, you get \$200. Paid as 10% each year, compounded, you get $100 \times 1.1^{10} \approx \$259.37$. Compounding more often helps, but less and less:
+Each of these has its uses. The first is the most familiar, but it does not say why $e$ is special, whereas the second picks $e^x$ out from all the functions $a^x$ as the only one that is its own derivative. The third is where textbooks often start, though it is not obvious that the series is "some number to the power $x$", which is why it is written $\exp(x)$; with some work one checks that $\exp(x+y) = \exp(x)\exp(y)$, $\exp(0) = 1$ and $\exp' = \exp$. The fourth definition is the one the *Companion* says "comes much closer to telling us what it really means". Suppose you invest \$100 for ten years at a nominal 100% total. Paid once at the end, you get \$200. Paid as 10% each year, compounded, you get $100 \times 1.1^{10} \approx \$259.37$. Compounding more often helps, but less and less:
 
 | Compounding over ten years              | Growth factor |
 | --------------------------------------- | ------------- |
@@ -55,7 +55,7 @@ point: (1, g(1)) | value at $x = 1$
 caption: Compound interest converging to the exponential. Raise $n$ and watch the orange curve approach $e^x$.
 ```
 
-**Why the rule holds.** From definition 4 the product $\exp(x)\exp(y)$ is the limit of
+The compound-interest picture also shows why the multiplication rule holds. From definition 4 the product $\exp(x)\exp(y)$ is the limit of
 
 $$\Bigl(1 + \tfrac xn\Bigr)^n\Bigl(1 + \tfrac yn\Bigr)^n = \Bigl(1 + \tfrac{x+y}{n} + \tfrac{xy}{n^2}\Bigr)^n.$$
 
@@ -69,10 +69,7 @@ $$e^{i\theta} = \Bigl(1 - \frac{\theta^2}{2!} + \frac{\theta^4}{4!} - \cdots\Big
 
 With $\theta = \pi$ this is $e^{i\pi} = -1$. The *Companion* asks for a reason, not just a calculation, and finds one in compound interest. Why should $(1 + i\pi/n)^n$ be close to $-1$?
 
-- The number $1 + i\pi/n$ sits just above 1 on the vertical line $x = 1$, which is tangent to the unit circle.
-- So it is very nearly the point on the circle at angle $\pi/n$: for a tiny angle the arc is almost straight.
-- Multiplying by it is therefore almost a rotation by $\pi/n$.
-- Doing this $n$ times rotates by $\pi$, which is multiplication by $-1$.
+The number $1 + i\pi/n$ sits just above 1 on the vertical line $x = 1$, which is tangent to the unit circle. Because the arc of a tiny angle is almost straight, it is very nearly the point on the circle at angle $\pi/n$, and so multiplying by it is almost a rotation by $\pi/n$. Doing this $n$ times rotates by $\pi$, which is multiplication by $-1$.
 
 The same argument gives $e^{i\theta} = \cos\theta + i\sin\theta$ for any $\theta$. It also explains $\exp' = \exp$: for small $w$, $(1 + w/n)^n$ is close to $1 + w$ because "if the total amount of interest is very small, then the interest on the interest is negligible". Hence $(\exp(w) - 1)/w \to 1$ as $w \to 0$.
 
@@ -111,11 +108,11 @@ caption: The shaded area under $1/x$ from 1 to $t$ equals $\log t$. For $t < 1$ 
 
 The key property reverses the exponential's: $\log(st) = \log s + \log t$, so log turns multiplication into addition. The proof from definition 1 is two lines: write $s = e^a$, $t = e^b$; then $st = e^{a+b}$ and $\log(st) = a + b$. In the language of group theory, $\exp$ is an isomorphism from the real numbers under addition to the positive reals under multiplication, and $\log$ is its inverse. The two groups have the same structure.
 
-**The complex logarithm.** Here the two functions part company. Every nonzero $z$ is $re^{i\theta}$, so one wants $\log z = \log r + i\theta$. But $\theta$ is only fixed up to multiples of $2\pi$: $1 = e^{0} = e^{2\pi i}$, so $\log 1$ could be $0$ or $2\pi i$. No choice gives a continuous logarithm on the whole punctured plane. If we insist $0 \le \theta < 2\pi$, the logarithm jumps by $2\pi i$ as $z$ crosses the positive real axis. The *Companion* calls this "an entirely positive phenomenon". The jump is what lies behind Cauchy's residue theorem in complex analysis.
+On the complex plane the two functions part company. Every nonzero $z$ is $re^{i\theta}$, so one wants $\log z = \log r + i\theta$. But $\theta$ is only fixed up to multiples of $2\pi$: $1 = e^{0} = e^{2\pi i}$, so $\log 1$ could be $0$ or $2\pi i$. No choice gives a continuous logarithm on the whole punctured plane. If we insist $0 \le \theta < 2\pi$, the logarithm jumps by $2\pi i$ as $z$ crosses the positive real axis. The *Companion* calls this "an entirely positive phenomenon". The jump is what lies behind Cauchy's residue theorem in complex analysis.
 
 ### 5. Sine and Cosine
 
-**From the circle.** Measure angles in radians: the angle $AOB$ is $\theta$ when the arc from $A = (1,0)$ to $B$ on the unit circle has length $\theta$. Then $\sin\theta$ is the $y$-coordinate of $B$, with its sign, and the function is extended to all of $\mathbb R$ by making it periodic with period $2\pi$.
+Sine and cosine, like the exponential, can be reached by several roads, and the first is the circle. Measure angles in radians: the angle $AOB$ is $\theta$ when the arc from $A = (1,0)$ to $B$ on the unit circle has length $\theta$. Then $\sin\theta$ is the $y$-coordinate of $B$, with its sign, and the function is extended to all of $\mathbb R$ by making it periodic with period $2\pi$.
 
 This raises a question the *Companion* takes seriously: what is the length of a curved arc? The only satisfactory answer is calculus. The arc length of the unit circle from $(1, 0)$ up to height $\sin\theta$ is $\int \sqrt{1 + (dx/dy)^2}\,dy$, and on the circle $1 + (dx/dy)^2 = 1/(1 - y^2)$. So for $0 \le \theta \le \pi/2$,
 
@@ -123,13 +120,13 @@ $$\theta = \int_0^{\sin\theta} \frac{dy}{\sqrt{1 - y^2}}.$$
 
 This defines $\sin$ precisely, if implicitly: it is the inverse of the function $\int_0^s dy/\sqrt{1-y^2}$, which is $\arcsin s$.
 
-**From power series.**
+The second road is the power series:
 
 $$\sin z = z - \frac{z^3}{3!} + \frac{z^5}{5!} - \cdots, \qquad \cos z = 1 - \frac{z^2}{2!} + \frac{z^4}{4!} - \cdots.$$
 
 These converge for every real or complex $z$, so they make $\sin$ and $\cos$ functions on the whole complex plane. Differentiating term by term (which can be justified) gives $\sin' = \cos$, $\cos' = -\sin$, and so $\sin'' = -\sin$.
 
-**From a differential equation.** $\sin$ is the unique solution of $y'' = -y$ with $y(0) = 0$ and $y'(0) = 1$. This is the cleanest way to prove that the circle definition and the series definition agree. Show that each satisfies the same equation and initial conditions, and uniqueness does the rest. The same equation is the harmonic oscillator of physics, which is why sines describe springs, pendulums and waves.
+The third road is a differential equation: $\sin$ is the unique solution of $y'' = -y$ with $y(0) = 0$ and $y'(0) = 1$. This is the cleanest way to prove that the circle definition and the series definition agree, since it is enough to show that each satisfies the same equation and initial conditions, and uniqueness does the rest. The same equation is the harmonic oscillator of physics, which is why sines describe springs, pendulums and waves.
 
 The graph shows the Taylor polynomials of $\sin x$ hugging the curve over a wider and wider range.
 
@@ -146,7 +143,7 @@ p9(x) = p7(x) + x^9/362880 | degree 9 | red
 caption: Taylor polynomials of $\sin x$ about 0. Each added term extends the range where the approximation is good.
 ```
 
-**Toward Fourier series.** Comparing the series for $e^{z}$, $\sin z$ and $\cos z$ gives Euler's formula again. The functions $e^{in\theta}$ are homomorphisms from the circle group $\mathbb R/2\pi\mathbb Z$ into the unit circle, which makes them the natural building blocks for the Fourier analysis of periodic functions. In real form, a smooth $2\pi$-periodic $f$ can be written
+These functions lead on to Fourier series. Comparing the series for $e^{z}$, $\sin z$ and $\cos z$ gives Euler's formula again. The functions $e^{in\theta}$ are homomorphisms from the circle group $\mathbb R/2\pi\mathbb Z$ into the unit circle, which makes them the natural building blocks for the Fourier analysis of periodic functions. In real form, a smooth $2\pi$-periodic $f$ can be written
 
 $$f(x) = a_0 + a_1\cos x + b_1\sin x + a_2\cos 2x + b_2\sin 2x + \cdots.$$
 
@@ -189,11 +186,11 @@ High degree costs time and can add rounding error. So the second step shrinks th
 
 **Step 2: range reduction.** Use an identity of the function to move the input into a small interval. For $e^x$ the identity is $e^{a+b} = e^a e^b$. Split the binary digits of $x$ into the first $k$ bits, $a$, and the rest, $b$. Look up $e^a$ in a table of $2^k$ precomputed values (typically $k \le 8$). Since $b \in [0, 2^{-k}]$, $e^b$ needs only a low-degree polynomial. One multiplication rebuilds the answer.
 
-Worked example (my own, with $k = 3$). For $x = 0.7$, the first three binary digits give $a = 0.101_2 = 0.625$, leaving $b = 0.075$.
+A worked example (my own, with $k = 3$) shows the method. For $x = 0.7$, the first three binary digits give $a = 0.101_2 = 0.625$, leaving $b = 0.075$.
 
-- Table: $e^{0.625} = 1.8682460$.
-- A cubic is enough for the small part: $1 + b + b^2/2 + b^3/6 = 1.0778828$, against the true $e^{0.075} = 1.0778842$, an error of $1.3 \times 10^{-6}$.
-- Product: $1.8682460 \times 1.0778842 = 2.0137527$, which is $e^{0.7}$.
+1. The table supplies $e^{0.625} = 1.8682460$.
+2. A cubic is enough for the small part: $1 + b + b^2/2 + b^3/6 = 1.0778828$, against the true $e^{0.075} = 1.0778842$, an error of $1.3 \times 10^{-6}$.
+3. The product $1.8682460 \times 1.0778842 = 2.0137527$ is $e^{0.7}$.
 
 For $\sin$ and $\cos$, range reduction uses periodicity: find an integer $n$ and a small $y$ with $y \approx x - n\pi/2$. The article warns that this step "should not be overlooked". For a huge argument like $x = 10^{22}$, subtracting multiples of a rounded $\pi/2$ loses every correct digit, because the rounding error in $\pi/2$ is multiplied by about $10^{22}$. The correct value is $\sin(10^{22}) \approx -0.8522$, and getting it needs the Payne–Hanek method, which stores $2/\pi$ to many more bits than a normal number has.
 
