@@ -657,14 +657,45 @@ function bindEditor(root, onChange, getMeta, fields) {
   });
   root._redraw = redraw; redraw();
   ta.addEventListener('blur', () => setTimeout(closeSuggest, 150));
+  let ft = null;
+  const follow = () => { clearTimeout(ft); ft = setTimeout(() => followPreview(ta), 300); };
+  ta.addEventListener('keyup', follow); ta.addEventListener('click', follow);
 }
-function addImage(file, ta) {
+// Large photos (a phone picture is often 4-8 MB) are scaled down to 2000 px on the long side and saved as WebP
+// before upload, so pages stay quick. Small images, GIFs and SVGs go up as they are.
+async function shrinkImage(file) {
+  if (!/^image\/(jpeg|png|webp|heic|heif)$/.test(file.type) || file.size < 900 * 1024 || !window.createImageBitmap) return file;
+  try {
+    const bmp = await createImageBitmap(file), k = Math.min(1, 2000 / Math.max(bmp.width, bmp.height));
+    const c = document.createElement('canvas'); c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
+    c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height);
+    const blob = await new Promise(res => c.toBlob(res, 'image/webp', 0.86));
+    if (!blob || blob.size >= file.size) return file;
+    return new File([blob], file.name.replace(/\.[^.]+$/, '') + '.webp', { type: 'image/webp' });
+  } catch { return file; }
+}
+async function addImage(original, ta) {
+  const at = ta.selectionStart;
+  const file = await shrinkImage(original);
+  if (file !== original) toast(`Image made smaller for the web: ${Math.round(original.size / 1024)} KB → ${Math.round(file.size / 1024)} KB.`, 3500);
+  ta.selectionStart = ta.selectionEnd = Math.min(at, ta.value.length);
   const ext = (file.name.split('.').pop() || 'png').toLowerCase().replace('jpeg', 'jpg');
   const base = slug(file.name.replace(/\.[^.]+$/, '')) || 'image';
   let name = `${base}.${ext}`, i = 2;
   while (W.images.has(name) || W.files.some(f => f.toLowerCase().endsWith('/' + name))) name = `${base}-${i++}.${ext}`;
   W.images.set(name, URL.createObjectURL(file)); W.imageFiles = W.imageFiles || new Map(); W.imageFiles.set(name, file);
   insertLine(ta, `![[${name}]]\n`);
+}
+// Scroll the preview to the section the cursor is in, so the two sides stay together.
+function followPreview(ta) {
+  const wrap = ta.closest('.w-pane')?.querySelector('.w-preview-wrap'); if (!wrap || wrap.scrollHeight <= wrap.clientHeight + 4) return;
+  const here = headings(ta.value.slice(0, ta.selectionStart)).pop();
+  const norm = t => String(t).replace(/[*_`[\]]/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+  if (!here) { wrap.scrollTo({ top: 0, behavior: 'smooth' }); return; }
+  const h = [...wrap.querySelectorAll('h1, h2, h3, h4, h5, h6')].find(el => norm(el.textContent) === norm(here.text));
+  if (!h) return;
+  const top = h.getBoundingClientRect().top - wrap.getBoundingClientRect().top + wrap.scrollTop - 40;
+  if (Math.abs(top - wrap.scrollTop) > 30) wrap.scrollTo({ top, behavior: 'smooth' });
 }
 const fileB64 = f => new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(String(r.result).split(',')[1]); r.onerror = rej; r.readAsDataURL(f); });
 async function imageCommits(raw) {
@@ -675,8 +706,27 @@ async function imageCommits(raw) {
 
 /* ---- [[ link suggestions ---- */
 const suggest = { open: false, items: [], sel: 0, el: null };
+// After [[Title# the list offers that note's headings.
+function headingSuggest(ta, before) {
+  const h = before.match(/\[\[([^\]\n|#]+)#([^\]\n|]*)$/); if (!h) return false;
+  const want = h[1].trim().toLowerCase(), q = h[2].toLowerCase();
+  const n = W.notes.find(x => x._meta && (x._meta.title.toLowerCase() === want || x._meta.id.toLowerCase() === want || x._meta.aliases.some(a => a.toLowerCase() === want)));
+  if (!n) { closeSuggest(); return true; }
+  const hs = headings(bodyOf(n.raw)).filter(x => x.level >= 2 && x.level <= 4 && x.text.toLowerCase().includes(q)).slice(0, 10);
+  if (!hs.length) { closeSuggest(); return true; }
+  suggest.items = hs.map(x => ({ heading: x.text, level: x.level })); suggest.mode = 'heading';
+  return 'draw';
+}
 function openSuggest(ta) {
   const before = ta.value.slice(0, ta.selectionStart);
+  const hs = headingSuggest(ta, before);
+  if (hs === true) return;
+  if (hs === 'draw') {
+    suggest.sel = 0; suggest.open = true; suggest.ta = ta; ensureSuggestEl();
+    suggest.el.innerHTML = suggest.items.map((x, i) => `<li data-i="${i}" role="option" aria-selected="${i === 0}"><span>${'#'.repeat(x.level)}</span> ${esc(x.heading)}</li>`).join('');
+    const p = caretXY(ta); suggest.el.style.left = Math.min(p.x, innerWidth - 330) + 'px'; suggest.el.style.top = p.y + 'px'; suggest.el.hidden = false; return;
+  }
+  suggest.mode = 'note';
   const m = before.match(/\[\[([^\]\n|#]*)$/);
   if (!m) return closeSuggest();
   const q = m[1].toLowerCase();
@@ -685,17 +735,27 @@ function openSuggest(ta) {
     .sort((a, b) => (b.title.toLowerCase().startsWith(q)) - (a.title.toLowerCase().startsWith(q)) || a.title.localeCompare(b.title)).slice(0, 8);
   if (!suggest.items.length) return closeSuggest();
   suggest.sel = 0; suggest.open = true;
-  if (!suggest.el) { suggest.el = document.createElement('ul'); suggest.el.className = 'w-suggest'; suggest.el.setAttribute('role', 'listbox'); document.body.append(suggest.el);
-    suggest.el.addEventListener('mousedown', e => { const li = e.target.closest('li'); if (li) { e.preventDefault(); suggest.sel = +li.dataset.i; suggestKey('Enter', suggest.ta); } }); }
+  ensureSuggestEl();
   suggest.ta = ta;
   suggest.el.innerHTML = suggest.items.map((x, i) => `<li data-i="${i}" role="option" aria-selected="${i === 0}"><span>${esc(x.id)}</span> ${esc(x.title)}${x.source ? `<small>${esc(x.source)}</small>` : ''}</li>`).join('');
   const p = caretXY(ta); suggest.el.style.left = Math.min(p.x, innerWidth - 330) + 'px'; suggest.el.style.top = p.y + 'px'; suggest.el.hidden = false;
+}
+function ensureSuggestEl() {
+  if (suggest.el) return;
+  suggest.el = document.createElement('ul'); suggest.el.className = 'w-suggest'; suggest.el.setAttribute('role', 'listbox'); document.body.append(suggest.el);
+  suggest.el.addEventListener('mousedown', e => { const li = e.target.closest('li'); if (li) { e.preventDefault(); suggest.sel = +li.dataset.i; suggestKey('Enter', suggest.ta); } });
 }
 function closeSuggest() { suggest.open = false; if (suggest.el) suggest.el.hidden = true; }
 function suggestKey(k, ta) {
   if (k === 'Escape') return closeSuggest();
   if (k === 'ArrowDown' || k === 'ArrowUp') { suggest.sel = (suggest.sel + (k === 'ArrowDown' ? 1 : -1) + suggest.items.length) % suggest.items.length; $$('li', suggest.el).forEach((li, i) => li.setAttribute('aria-selected', i === suggest.sel)); return; }
   const x = suggest.items[suggest.sel]; if (!x) return;
+  if (suggest.mode === 'heading') {
+    const a = ta.selectionStart, start = ta.value.slice(0, a).lastIndexOf('#') + 1, afterClose = ta.value.slice(a).startsWith(']]');
+    ta.setRangeText(x.heading + (afterClose ? '' : ']]'), start, a, 'end');
+    if (afterClose) ta.selectionStart = ta.selectionEnd = ta.selectionEnd + 2;
+    closeSuggest(); ta.focus(); ta.dispatchEvent(new Event('input')); return;
+  }
   const a = ta.selectionStart, before = ta.value.slice(0, a), start = before.lastIndexOf('[[') + 2;
   const afterClose = ta.value.slice(a).startsWith(']]');
   ta.setRangeText(x.title + (afterClose ? '' : ']]'), start, a, 'end');
@@ -781,7 +841,7 @@ const fieldApi = (form, refresh) => ({
   setField(name, v) { const el = form[name]; if (!el) return; el.value = v; refresh(); },
   focusField(name) { const el = form[name] || form['f_' + name]; if (!el) return; const d = el.closest('details'); if (d) d.open = true; el.focus(); el.scrollIntoView({ block: 'center' }); }
 });
-const ago = at => { const s = Math.round((Date.now() - at) / 1000); return s < 15 ? 'just now' : s < 90 ? 'a minute ago' : s < 3600 ? `${Math.round(s / 60)} minutes ago` : 'over an hour ago'; };
+const ago = at => { const s = Math.round((Date.now() - at) / 1000); return s < 15 ? 'just now' : s < 90 ? 'a minute ago' : s < 3600 ? `${Math.round(s / 60)} minutes ago` : s < 5400 ? 'an hour ago' : s < 86400 ? `${Math.round(s / 3600)} hours ago` : s < 129600 ? 'a day ago' : `${Math.round(s / 86400)} days ago`; };
 setInterval(() => $$('.w-bar-saved[data-at]').forEach(el => { el.textContent = `Draft saved ${ago(+el.dataset.at)}`; }), 20000);
 
 /* ---------------- templates ---------------- */
@@ -822,7 +882,7 @@ function writeForm() {
   const draft = store.get('draft', {});
   const kind = W.kinds.find(k => k.key === draft.kind) || W.kinds.find(k => k.sec.id === W.cfg.defaultSection) || W.kinds[0];
   const courses = [...new Set(W.notes.map(n => n._meta && n._meta.course).filter(Boolean))].sort();
-  $('#tab-write').innerHTML = `<div class="w-pane w-split">
+  $('#tab-write').innerHTML = `<div class="w-pane w-split"><div class="w-mswitch" role="group" aria-label="Show"><button type="button" data-mview="write" aria-pressed="true">Write</button><button type="button" data-mview="preview" aria-pressed="false">Preview</button></div>
     <form class="w-form" autocomplete="off" onsubmit="return false">
       <label class="w-field w-title"><span class="w-sr">Title</span><input name="title" required value="${esc(draft.title || '')}" placeholder="Title"></label>
       <div class="w-meta">
@@ -1026,7 +1086,7 @@ async function openEditor(path, rawMode = false) {
   const fmx = rawMode ? null : splitFront(raw);
   const C0 = fmx ? { title: C.str(fmx.data.title), tags: C.list(fmx.data.tags).join(', '), summary: C.str(fmx.data.summary) } : null;
   const others = fmx ? fmx.blocks.filter(b => !['title', 'tags', 'summary'].includes(b.key)).map(b => b.text).join('\n') : '';
-  $('#tab-edit').innerHTML = `<div class="w-pane w-split">
+  $('#tab-edit').innerHTML = `<div class="w-pane w-split"><div class="w-mswitch" role="group" aria-label="Show"><button type="button" data-mview="write" aria-pressed="true">Write</button><button type="button" data-mview="preview" aria-pressed="false">Preview</button></div>
     <form class="w-form" autocomplete="off" onsubmit="return false">
       <p class="w-back"><button type="button" class="w-link" data-back>← All notes</button> <button type="button" class="w-link w-right" data-mode>${fmx ? 'Edit the raw file' : (splitFront(raw) ? 'Edit with fields' : '')}</button></p>
       ${fmx ? `<label class="w-field w-title"><span class="w-sr">Title</span><input name="title" value="${esc(C0.title)}" placeholder="Title"></label>` : ''}
@@ -1068,8 +1128,19 @@ async function openEditor(path, rawMode = false) {
     const s = splitFront(ta.value); return s ? { title: C.str(s.data.title), tags: C.list(s.data.tags), summary: C.str(s.data.summary), body: s.body, path } : { title: '', tags: [], summary: '', body: ta.value, path };
   };
   const original = build();
+  // Unpublished edits are kept in this browser, per note, so a closed tab or a flat battery loses nothing.
+  const EKEY = 'edit:' + path;
+  const snapshot = () => ({ base: raw, at: Date.now(), body: ta.value, path: form.path.value, title: form.title?.value, tags: form.tags?.value, summary: form.summary?.value, others: form.others?.value });
+  const forget = () => store.del(EKEY);
+  const kept = store.get(EKEY, null);
+  if (kept && kept.base !== raw) { forget(); toast('This note changed on GitHub after your unpublished edits were saved, so they were set aside.', 6000); }
+  else if (kept && confirm(`You have unpublished changes to this note from ${ago(kept.at)}. Restore them?`)) {
+    ta.value = kept.body; form.path.value = kept.path || path;
+    for (const k of ['title', 'tags', 'summary', 'others']) if (form[k] && kept[k] != null) form[k].value = kept[k];
+  } else if (kept) forget();
   const refresh = () => {
     const now = build(); const ed = $('.w-editor', form); if (ed._redraw) ed._redraw();
+    if (now !== original || form.path.value.trim() !== path) store.set(EKEY, snapshot()); else forget();
     if (pvMode === 'diff') $('#changes', $('#tab-edit')).innerHTML = diffHTML(original, now);   // against the note as it opened, so only your edits show
     else previewRaw(now, form.path.value.trim());
     detailsState(form, getMeta());
@@ -1096,7 +1167,7 @@ async function openEditor(path, rawMode = false) {
     if (build() !== original && !confirm('Switching views discards the changes you have not published. Continue?')) return;
     openEditor(path, !!fmx);
   };
-  $('[data-back]', form).onclick = () => { if (build() === original || confirm('Discard your changes?')) editTab(); };
+  $('[data-back]', form).onclick = () => { if (build() === original) { forget(); editTab(); } else if (confirm('Leave this note? Your unpublished changes stay saved in this browser and are offered again when you reopen it.')) editTab(); };
   $('[data-publish]', form).onclick = async () => {
     const np = form.path.value.trim().replace(/^\/+/, ''); const status = $('.w-status', form);
     if (!/^notes\/.+\.(md|markdown)$/i.test(np)) { status.textContent = 'The file must stay inside notes/ and end in .md.'; return; }
@@ -1112,7 +1183,7 @@ async function openEditor(path, rawMode = false) {
       if (np !== path) files.push({ path, remove: true });
       await commitFiles(files, (np !== path ? `Move ${path} to ${np}` : `Edit ${np}`) + (guides.length ? ` (and list it in ${guides.length === 1 ? 'a guide' : guides.length + ' guides'})` : ''));
       const n = W.notes.find(n => n.path === path); if (n) { n.path = np; n.raw = content; } annotate();
-      done(`Published your changes to <code>${esc(np)}</code>. The site updates in about a minute.`); editTab();
+      forget(); done(`Published your changes to <code>${esc(np)}</code>. The site updates in about a minute.`); editTab();
     } catch (e) { status.textContent = e.message; } finally { busy(false); }
   };
   $('[data-delete]', form).onclick = () => deleteFlow(path, editTab);
@@ -1262,6 +1333,13 @@ async function boot() {
   $('#tab-edit').addEventListener('click', e => { const b = e.target.closest('[data-open]'); if (b) openEditor(b.dataset.open); });
   $('.w-tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (b) showTab(b.dataset.tab); });
   document.addEventListener('click', e => { const b = e.target.closest('#conn [data-tab]'); if (b) showTab('settings'); });
+  // phones: one side at a time, switched with Write / Preview
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-mview]'); if (!b) return;
+    const pane = b.closest('.w-pane'); pane.dataset.view = b.dataset.mview;
+    $$('[data-mview]', pane).forEach(x => x.setAttribute('aria-pressed', x === b));
+    if (b.dataset.mview === 'preview') scrollTo({ top: 0 });
+  });
   if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') $('#local-note').hidden = false;
   updateConn();
   const ask = new URLSearchParams(location.search), want = ask.get('edit') || ask.get('delete');

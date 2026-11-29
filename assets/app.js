@@ -1318,10 +1318,26 @@ function openSearch() {
 
 /* ---------------- hover previews ---------------- */
 let popTimer = null, popHide = null;
+// Links that show a preview when hovered: links in the text, and the lists under a note (referenced by, links from, shares tags with).
+const PREVIEWABLE = '#main a.wikilink[data-id], #main .backlinks a[data-id], #main .related a[data-id]';
+// The part of a note a [[Title#Heading]] link points to: that heading and everything up to the next heading of the same or higher level.
+function sectionHTML(html, anchor) {
+  const box = document.createElement('div'); box.innerHTML = html;
+  const h = box.querySelector(`[data-anchor="${CSS.escape(anchor)}"]`); if (!h) return null;
+  const lvl = +(h.tagName.match(/^H(\d)$/) || [0, 7])[1], out = [h.outerHTML];
+  for (let el = h.nextElementSibling; el; el = el.nextElementSibling) {
+    const m = el.tagName.match(/^H(\d)$/); if (m && +m[1] <= lvl) break;
+    out.push(el.outerHTML);
+  }
+  return { html: out.join(''), title: h.textContent.trim() };
+}
 function showPopover(a) {
   const n = S.byId.get(a.dataset.id); if (!n) return;
   const pop = $('#popover'); const r = renderNoteBody(n);
-  pop.innerHTML = `<p class="pop-title"><span class="pop-addr">${n.id}</span> ${esc(n.title)}</p>${sourceLine(n) ? `<p class="pop-meta">${esc(sourceLine(n))}</p>` : ''}<div class="prose">${n.summary ? `<p><em>${esc(n.summary)}</em></p>` : ''}${r.html}</div>`;
+  const part = a.dataset.heading ? sectionHTML(r.html, a.dataset.heading) : null;
+  pop.innerHTML = part
+    ? `<p class="pop-title"><span class="pop-addr">${n.id}</span> ${esc(n.title)}</p><p class="pop-meta">${esc(part.title)}</p><div class="prose">${part.html}</div>`
+    : `<p class="pop-title"><span class="pop-addr">${n.id}</span> ${esc(n.title)}</p>${sourceLine(n) ? `<p class="pop-meta">${esc(sourceLine(n))}</p>` : ''}<div class="prose">${n.summary ? `<p><em>${esc(n.summary)}</em></p>` : ''}${r.html}</div>`;
   pop.hidden = false;
   const b = a.getBoundingClientRect(), w = pop.offsetWidth, h = pop.offsetHeight;
   let top = b.bottom + 8; if (top + h > innerHeight - 8 && b.top - h - 8 > 8) top = b.top - h - 8;
@@ -1607,13 +1623,13 @@ function bindEvents() {
   });
   if (matchMedia('(hover: hover)').matches) {
     document.addEventListener('pointerover', e => {
-      const a = e.target.closest('#main a.wikilink[data-id], #main .bl-title[data-id]');
+      const a = e.target.closest(PREVIEWABLE);
       if (e.target.closest('#popover')) { clearTimeout(popHide); return; }
       if (!a) return;
       clearTimeout(popTimer); clearTimeout(popHide); popTimer = setTimeout(() => showPopover(a), 350);
     });
     document.addEventListener('pointerout', e => {
-      if (e.target.closest('#main a.wikilink[data-id], #main .bl-title[data-id], #popover')) { clearTimeout(popTimer); popHide = setTimeout(hidePopover, 250); }
+      if (e.target.closest(PREVIEWABLE + ', #popover')) { clearTimeout(popTimer); popHide = setTimeout(hidePopover, 250); }
     });
     // hovering an equation reference shows the equation
     document.addEventListener('pointerover', e => { const a = e.target.closest(EQREF); if (a) showEqTip(a); });
