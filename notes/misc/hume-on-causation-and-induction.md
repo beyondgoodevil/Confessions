@@ -3,21 +3,18 @@ id: M-0334
 date: 2026-10-14
 title: Hume on Causation and Induction
 tags: [philosophy, epistemology, metaphysics, philosophy-of-science]
-summary: Hume's empiricism (impressions and ideas, relations of ideas vs matters of fact), his analysis of causation (no necessary connection is ever perceived; it is constant conjunction plus habit), the problem of induction and why it can't be answered without circularity, the main replies (Kant, Reid, Popper, Bayesians, Aristotelians), and what it means for natural theology.
+summary: "Hume's empiricism, with its impressions and ideas and its fork between relations of ideas and matters of fact, leads him to conclude that no necessary connection between causes and effects is ever perceived, and that causation is constant conjunction plus habit. The same reasoning yields the problem of induction, which cannot be answered without circularity. This note sets out the main replies, from Kant and Reid to the Bayesians and the Aristotelians, and what Hume's arguments mean for natural theology."
 source: "Hume, Enquiry Concerning Human Understanding (1748) §§2-7; Treatise of Human Nature (1739) 1.3"
 aliases: [Hume, Problem of Induction, Constant Conjunction, Hume's Fork]
 ---
 
-Hume's starting point is empiricism taken all the way. If every idea comes from experience, what experience gives us the idea of **cause**, and what justifies expecting the **future** to be like the past? His answer to both: nothing that reason can supply. Mostly from the *Enquiry*, §§2-7.
+Hume's starting point is empiricism taken all the way. If every idea comes from experience, what experience gives us the idea of **cause**, and what justifies our expecting the future to be like the past? His answer to both questions is that nothing reason can supply does so. The account below follows mostly the *Enquiry*, §§2–7.
 
 ## 1. The Framework
 
-**Impressions and ideas** (§2)
-- **Impressions**: lively perceptions (seeing red, feeling anger).
-- **Ideas**: fainter copies of impressions (remembering or imagining red).
-- **Copy principle**: every simple idea comes from a prior impression. Test for any philosophical term: "from what impression is that supposed idea derived?" If none, it's meaningless.
+Hume divides the contents of the mind into two kinds (§2). **Impressions** are lively perceptions, such as seeing red or feeling anger. **Ideas** are fainter copies of impressions, such as remembering or imagining red. His **copy principle** holds that every simple idea comes from a prior impression, and it supplies a test for any philosophical term: "from what impression is that supposed idea derived?" If there is none, the term is meaningless.
 
-**Hume's fork** (§4)
+He then divides the objects of knowledge into two kinds, a division known as Hume's fork (§4). Relations of ideas, such as those of mathematics and logic ("3 × 5 = 15"), are known by thought alone, their denial is a contradiction, and they are certain. Matters of fact, such as that the sun will rise tomorrow, are known only by experience, their denial is perfectly conceivable, and they are at best probable.
 
 | Relations of ideas         | Matters of fact                 |
 | -------------------------- | ------------------------------- |
@@ -26,72 +23,61 @@ Hume's starting point is empiricism taken all the way. If every idea comes from 
 | denial is a contradiction  | denial is perfectly conceivable |
 | certain                    | at best probable                |
 
-Everything we believe about the world beyond present perception and memory is a **matter of fact**, and rests on **cause and effect**.
-
-The famous last line of the *Enquiry*: take any book of divinity or school metaphysics. Does it contain abstract reasoning about quantity or number? Experimental reasoning about matter of fact? No? "Commit it then to the flames: for it can contain nothing but sophistry and illusion."
+Everything we believe about the world beyond present perception and memory is a matter of fact, and rests on cause and effect. The fork also gives the *Enquiry* its famous last line. Take any book of divinity or school metaphysics, and ask whether it contains abstract reasoning about quantity or number, or experimental reasoning about matter of fact. If it contains neither, "Commit it then to the flames: for it can contain nothing but sophistry and illusion."
 
 ## 2. Causation
 
-**We never see necessity** (§4, §7)
-- Watch one billiard ball hit another. You see: motion, contact, then motion of the second ball. You don't see any **power** or **necessary connection** passing between them.
-- Adam, with perfect reason but no experience, couldn't have known from water's look that it would drown him, or from fire that it would burn.
-- Nor do we perceive power in our own will: we don't know *how* the will moves the arm.
-- Almost all of this is borrowed from Malebranche, who used the same arguments to conclude that God alone is a cause. Hume's one new move was to apply the test to God as well. See [[Malebranche: Occasionalism and Seeing All Things in God]].
+Hume's central claim about causation is that we never see necessity (§4, §7). Watch one billiard ball strike another, and you see motion, contact, and then the motion of the second ball. You do not see any power or necessary connection passing between them. Adam, with perfect reason but no experience, could not have known from the look of water that it would drown him, or from fire that it would burn him. Nor do we perceive power in our own will, for we do not know how the will moves the arm. Almost all of this is borrowed from Malebranche, who used the same arguments to conclude that God alone is a cause. Hume's one new move was to apply the test to God as well (see [[Malebranche: Occasionalism and Seeing All Things in God]]).
 
-**So where does the idea come from?**
-- After seeing A followed by B many times (**constant conjunction**), the mind forms a **habit**: on seeing A, it expects B.
-- That felt determination of the mind *is* the impression from which the idea of necessary connection is copied. We project it onto the objects.
-- "Necessity is something that exists in the mind, not in objects."
+Where, then, does the idea of necessary connection come from? After seeing A followed by B many times, in **constant conjunction**, the mind forms a habit, so that on seeing A it expects B. That felt determination of the mind is the impression from which the idea of necessary connection is copied, and we project it onto the objects. "Necessity is something that exists in the mind, not in objects."
 
-**Two definitions of cause** (§7)
-1. "an object, followed by another, and where all the objects similar to the first are followed by objects similar to the second" (regularity)
-2. "an object followed by another, and whose appearance always conveys the thought to that other" (psychological)
-
-**Interpretations**
-- **Traditional**: Hume is a regularity theorist: causation just *is* constant conjunction.
-- **"New Hume"** (Strawson, Wright): Hume believes in real causal powers but says we can't *know* them.
+Hume accordingly gives two definitions of cause (§7). The first is a regularity definition: "an object, followed by another, and where all the objects similar to the first are followed by objects similar to the second". The second is psychological: "an object followed by another, and whose appearance always conveys the thought to that other". Interpreters disagree about what Hume finally held. On the traditional reading he is a regularity theorist, for whom causation simply is constant conjunction. On the reading known as the "New Hume", defended by Strawson and Wright, he believes in real causal powers but holds that we cannot know them.
 
 ## 3. The Problem of Induction
 
-(Hume doesn't use the word "induction"; he talks about reasoning "concerning matters of fact".)
+Hume does not use the word "induction"; he speaks of reasoning "concerning matters of fact". His argument can be set out in steps:
 
 1. All reasoning about matters of fact rests on cause and effect.
 2. All knowledge of cause and effect comes from experience.
-3. All reasoning from experience assumes that **the future will resemble the past** (the uniformity of nature).
-4. Can this principle be proved?
-    - **Not by demonstration** (relations of ideas): it's conceivable that the course of nature changes. No contradiction in bread failing to nourish tomorrow.
-    - **Not by probable reasoning** (experience): any argument from experience already assumes it. "It has worked in the past, so it will work in the future" is itself an inductive argument. **Circular**.
+3. All reasoning from experience assumes that **the future will resemble the past**, the uniformity of nature.
+4. This principle cannot be proved. It cannot be proved by demonstration, as a relation of ideas, because it is conceivable that the course of nature should change, and there is no contradiction in bread failing to nourish tomorrow. Nor can it be proved by probable reasoning from experience, because any such argument already assumes it. "It has worked in the past, so it will work in the future" is itself an inductive argument, and the proof is circular.
 5. So our belief that the future will resemble the past has **no rational foundation**.
 
-Hume's own answer is **sceptical but practical**: we do it from **custom or habit**, which nature has made unavoidable. "Custom, then, is the great guide of human life." The sceptic's arguments are irrefutable but can't be acted on: a game of backgammon and they look "cold, and strained, and ridiculous".
+Hume's own answer is sceptical but practical. We reason in this way from custom or habit, which nature has made unavoidable: "Custom, then, is the great guide of human life." The sceptic's arguments cannot be refuted, but neither can they be acted on, and after a game of backgammon they look "cold, and strained, and ridiculous".
 
 ## 4. Replies
 
-| Reply                                 | Who                            | Idea |
-| ------------------------------------- | ------------------------------ | --- |
-| **Synthetic a priori**                | Kant                           | causation is a category the mind brings to experience; experience is impossible without it. Answers Hume by making causation necessary for *us*, but at the cost of the thing in itself. Kant: Hume "woke me from my dogmatic slumber" |
-| **Common sense**                      | Thomas Reid                    | we have a first principle of trusting our faculties and the uniformity of nature. Hume trusts reason and the senses selectively; that's arbitrary |
-| **Dissolution**                       | Strawson                       | asking for justification of induction as a whole is confused: being reasonable *means* reasoning inductively |
-| **Falsification**                     | Popper                         | science doesn't use induction; it conjectures and refutes. Critics: then why rely on well-tested theories? |
-| **Bayesian**                          |                                | updating probabilities. Still needs priors that favour uniformity |
-| **Inference to the best explanation** | Armstrong, Foster              | regularities are best explained by real laws or necessitation relations; once you have those, induction follows |
-| **Powers / natures**                  | Aristotelians (Feser, Mumford) | things have **natures** and **causal powers**. Fire burns because it's *fire*. Hume's mistake was to look at events and not substances. The regularity comes from what things are |
+Hume's problem has provoked a long series of replies. Kant answered with the **synthetic a priori**. Causation is a category that the mind brings to experience, and experience is impossible without it. This makes causation necessary for us, but at the cost of the thing in itself. It was Hume, Kant said, who "woke me from my dogmatic slumber". Thomas Reid appealed to **common sense**. We have a first principle of trusting our faculties and the uniformity of nature, and Hume, who trusts reason and the senses selectively, is being arbitrary. Strawson tried to dissolve the problem. To ask for a justification of induction as a whole is confused, because being reasonable means reasoning inductively.
+
+Popper replied with **falsification**. Science, he argued, does not use induction at all; it conjectures and refutes. His critics ask why, in that case, we should rely on well-tested theories. Bayesians treat inductive reasoning as the updating of probabilities, but the approach still needs prior probabilities that favour uniformity. Armstrong and Foster use **inference to the best explanation**. Regularities are best explained by real laws, or relations of necessitation, and once one has those, induction follows.
+
+The Aristotelians, among them Feser and Mumford, reply with **powers and natures**. Things have natures and causal powers, and fire burns because it is fire. Hume's mistake was to look at events and not at substances, for the regularity comes from what things are.
+
+| Reply | Who | Idea in brief |
+| --- | --- | --- |
+| Synthetic a priori | Kant | causation a category the mind brings to experience |
+| Common sense | Thomas Reid | trust in our faculties and nature's uniformity is a first principle |
+| Dissolution | Strawson | being reasonable means reasoning inductively |
+| Falsification | Popper | science conjectures and refutes, without induction |
+| Bayesian | | updating probabilities, though priors must favour uniformity |
+| Inference to the best explanation | Armstrong, Foster | real laws explain regularities |
+| Powers / natures | Aristotelians (Feser, Mumford) | regularity comes from what things are |
 
 ## 5. Hume and God
 
-- **The cosmological argument**: if causation is only constant conjunction, there's no basis for inferring a cause of the whole universe, which has only been observed once. And the "principle of causality" isn't self-evident: we can conceive of something beginning without a cause. See [[The Leibnizian Cosmological Argument]], [[Natural Theology: Is It Legitimate]].
-- **The design argument**: *Dialogues Concerning Natural Religion*: the analogy between the world and a machine is weak; the designer might be many gods, or an infant god, or dead.
-- **Miracles** (*Enquiry* §10): a miracle is a violation of a law of nature, and the evidence for a law is uniform experience. So testimony to a miracle can never outweigh it. See [[Revelation and Miracles]]. Critics: if laws are only regularities, as Hume says, nothing *violates* them; and the argument begs the question by assuming "uniform" experience against the testimony.
-- **Is/ought**: the same empiricism produces the gap between facts and values. See [[Is Ought]].
+Hume's analysis has large consequences for natural theology. Against the cosmological argument, he holds that if causation is only constant conjunction, there is no basis for inferring a cause of the whole universe, which has been observed only once. Nor is the principle of causality self-evident, since we can conceive of something beginning without a cause (see [[The Leibnizian Cosmological Argument]] and [[Natural Theology: Is It Legitimate]]). Against the design argument, in the *Dialogues Concerning Natural Religion*, he argues that the analogy between the world and a machine is weak, and that the designer might be many gods, or an infant god, or a dead one.
 
-## 6. Notes
+On miracles (*Enquiry* §10), he defines a miracle as a violation of a law of nature, and observes that the evidence for a law is uniform experience, so that testimony to a miracle can never outweigh it (see [[Revelation and Miracles]]). His critics reply that if laws are only regularities, as Hume himself says, nothing can violate them, and that the argument begs the question by assuming that experience is "uniform" against the very testimony in question. The same empiricism also produces the gap between facts and values (see [[Is Ought]]).
 
-*Mine.*
+## 6. Assessment
 
-- Hume shows where strict empiricism goes: no causes, no self (a "bundle of perceptions"), no induction, no morality beyond feeling. It's a *reductio* of empiricism more than a discovery about the world. See [[Critique of Empiricism]].
-- The Aristotelian reply is strongest: Hume can't see power because he's looking for an **impression** of it. But natures aren't objects of sense; they're grasped by the intellect (*nous*). See [[Nous]], [[The Problem of Universals: Realism vs Nominalism]].
-- The theist has a ground for induction Hume lacks: the world is made by a rational and faithful God, who gives each thing its *logos*. Uniformity isn't a brute fact but God's faithfulness: "While the earth remaineth, seedtime and harvest... shall not cease" (Gen 8:22). Compare [[TAG]].
-- Hume also undercuts himself: the copy principle isn't a relation of ideas or a matter of fact, so by his own fork it should be committed to the flames.
+Hume shows where strict empiricism leads: to no causes, no self beyond a "bundle of perceptions", no induction, and no morality beyond feeling. That is a *reductio* of empiricism more than a discovery about the world (see [[Critique of Empiricism]]). The Aristotelian reply seems to me the strongest. Hume cannot see power because he is looking for an impression of it, but natures are not objects of sense; they are grasped by the intellect (*nous*) (see [[Nous]] and [[The Problem of Universals: Realism vs Nominalism]]).
+
+The theist, moreover, has a ground for induction that Hume lacks. The world is made by a rational and faithful God, who gives each thing its *logos*, and uniformity is then not a brute fact but God's faithfulness: "While the earth remaineth, seedtime and harvest... shall not cease" (Gen 8:22). Compare [[TAG]]. Hume also undercuts himself, since the copy principle is neither a relation of ideas nor a matter of fact, and so by his own fork it should be committed to the flames.
+
+## Conclusion
+
+Hume's empiricism allows no idea without a prior impression, and since no impression of necessary connection is ever found, he concludes that causation is constant conjunction together with the mind's habit of expectation. Induction fares no better, for the principle that the future will resemble the past can be proved neither by demonstration nor by experience without circularity, and custom is left as the guide of life. The replies range from Kant's categories to the Aristotelian appeal to natures and powers, which locates regularity in what things are. The same arguments shape Hume's attacks on the cosmological and design arguments and on miracles, while his fork, applied to itself, condemns the copy principle on which the whole rests.
 
 ## Related
 

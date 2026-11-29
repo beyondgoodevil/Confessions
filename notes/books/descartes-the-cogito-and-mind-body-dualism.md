@@ -3,133 +3,87 @@ id: B-0052
 date: 2026-10-14
 title: "Descartes: The Cogito and Mind-Body Dualism"
 tags: [philosophy, epistemology, metaphysics, mind]
-summary: Descartes's Meditations one by one. Methodical doubt and the evil demon, the cogito, the wax, the two proofs of God (trademark and ontological), clear and distinct perception and the Cartesian circle, error and the will, matter as extension, the real distinction of mind and body, and the interaction problem. Plus Death of the Soul's story of how the Cartesian soul was lost and the Aristotelian alternative.
+summary: "A reading of Descartes's Meditations one by one, from methodical doubt and the evil demon through the cogito, the wax, the two proofs of God, error and the will, to matter as extension and the real distinction of mind and body. It sets out the chief objections, including the Cartesian circle and Elisabeth's interaction problem. It then follows William Barrett's Death of the Soul, which tells how the Cartesian soul was lost in modern thought, and closes with the Aristotelian and patristic alternative."
 author: René Descartes
 source: "Descartes, Meditations on First Philosophy (1641); Descartes's Dualism; William Barrett, Death of the Soul: From Descartes to the Computer (1986); Descartes, Meditations on First Philosophy, with Selections from the Objections and Replies, trans. Cottingham (Cambridge)"
 aliases: [Descartes, Cogito, Meditations, Cartesian Dualism, Evil Demon]
 ---
 
-Descartes (1596–1650) is called the father of modern philosophy because he started again from the **thinking self**: find something certain, then rebuild knowledge on it. The *Meditations* are six "days" of meditation (on the model of spiritual exercises; see [[Philosophy as a Way of Life]]).
+Descartes (1596–1650) is called the father of modern philosophy because he started again from the thinking self. His plan was to find something certain and then rebuild knowledge on it. The *Meditations* are six "days" of meditation, modelled on spiritual exercises (see [[Philosophy as a Way of Life]]).
 
-- Descartes was trained in the **scholastic** (Aristotelian) tradition at La Flèche, and served as a volunteer soldier 1618–28 (Barrett). His *The World* and *Treatise on Man* explained the universe and human physiology by mechanical laws.
-- "Rationalist" doesn't mean reason alone settles science: experiments decide between explanations.
-- **Dedicatory letter to the Sorbonne**: unbelievers would judge proving God from Scripture circular, so reason is needed. Wis 13 and Rom 1: those who knew the world are "without excuse" for not finding its Lord.
+Descartes was trained in the scholastic, Aristotelian tradition at La Flèche, and, as Barrett notes, served as a volunteer soldier from 1618 to 1628. His *The World* and *Treatise on Man* explained the universe and human physiology by mechanical laws. Calling him a "rationalist" does not mean that he thought reason alone settles questions of science, for in his view experiments decide between rival explanations. In the dedicatory letter to the Sorbonne he explains why the *Meditations* proceed by reason. Unbelievers would judge it circular to prove God from Scripture, so reason is needed; and Wisdom 13 and Romans 1 say that those who knew the world are "without excuse" for not finding its Lord.
 
-## Meditation I: Doubt
+## 1. Meditation I: Doubt
 
-- Goal: "to demolish everything and start again right from the foundations".
-- Not doubting each belief but the **foundations**:
-    1. **Senses** sometimes deceive (a tower looks round from afar). But surely not that I'm sitting by the fire?
-    2. **Dreaming**: there are no sure signs to tell waking from dreaming. But even in dreams, simple things (shape, number, 2 + 3 = 5) seem true.
-        - "the result is that I begin to feel dazed, and this very feeling only reinforces the notion that I may be asleep."
-    3. **The evil demon** (*malin génie*): a powerful deceiver could make me wrong even about maths. So everything can be doubted.
-- The **deceiving God** is a dilemma: if God exists He could make me err; if not, I come from a less perfect cause and have even less reason to trust myself.
+The First Meditation sets out "to demolish everything and start again right from the foundations". Descartes does not doubt each belief in turn. He attacks the foundations on which beliefs rest, and he does so in three stages. First, the senses sometimes deceive, as when a tower looks round from afar; but surely, he objects to himself, I cannot doubt that I am sitting by the fire. Second, there are no sure signs by which to tell waking from dreaming: "the result is that I begin to feel dazed, and this very feeling only reinforces the notion that I may be asleep." Yet even in dreams simple things such as shape, number and the sum 2 + 3 = 5 seem true. Third, there might be an evil demon (*malin génie*), a powerful deceiver who could make me wrong even about mathematics, and then everything can be doubted.
 
-## Meditation II: The Cogito
+The thought of a deceiving God poses a dilemma. If God exists, He could make me err; if He does not, I come from a less perfect cause and have even less reason to trust myself.
 
-- Even if a demon deceives me, **I** must exist to be deceived. "**I am, I exist**, is necessarily true whenever it is put forward by me or conceived in my mind." (The famous form "*cogito, ergo sum*" is from the *Discourse on Method*.)
-    - *Je pense, donc je suis* is the French of the *Discourse*; *Cogito ergo sum* is from the Latin *Principles*.
-    - Knowing that we think needs no prior definition of thought or existence (Replies).
-- What am I? A **thinking thing** (*res cogitans*): something that doubts, understands, affirms, denies, wills, refuses, imagines and senses.
-    - "I am, then, in the strict sense only a thing that thinks; that is, a mind, or intelligence, or intellect, or reason, words whose meaning I have been ignorant of until now." "Having a sensory perception" in the strict sense "is simply thinking".
-    - "I use the term '**mind**' rather than 'soul', since soul is ambiguous and often applied to something corporeal." (Replies)
-    - **Hobbes** (Third Objections): "I am thinking, therefore I am thought" or "I am using my intellect, hence I am an intellect" isn't valid; "I might as well say 'I am walking, therefore I am a walk'." Descartes: by "mind" he meant things endowed with thought, not faculties.
-- **The wax**: melt a piece of wax and every sensed quality changes (smell, colour, shape, hardness), yet it's the same wax. So I know it not by senses or imagination but by the **intellect** alone. And the mind is better known than the body.
-    - **Gassendi** (Fifth Objections): your "understanding" is just imagination; we "see" men when we only see hats and cloaks. Descartes: it's the mind that judges.
+## 2. Meditation II: The Cogito
 
-## Meditation III: God (the Trademark Argument)
+The Second Meditation finds the first certainty. Even if a demon deceives me, I must exist in order to be deceived: "**I am, I exist**, is necessarily true whenever it is put forward by me or conceived in my mind." The famous formula "*cogito, ergo sum*" is not found in the *Meditations*. Its French form, *Je pense, donc je suis*, comes from the *Discourse on Method*, and the Latin *Cogito ergo sum* from the *Principles*. In the Replies Descartes adds that knowing that we think requires no prior definition of thought or existence.
 
-- **Rule**: whatever I perceive **clearly and distinctly** is true. But a deceiving God could undermine even this; so I need to know God exists and isn't a deceiver.
-- Ideas have **objective reality** (what they represent). The cause of an idea must have at least as much **formal reality** (actual being) as the idea has objective reality.
-    - The scholastic distinction: if an idea A represents X which is F, F-ness is in X "formally" and in A "objectively".
-- I have the idea of an **infinite, perfect** being. I'm finite and imperfect; I couldn't have produced it. So only an infinite being could be its cause. God exists.
-    - "My perception of the infinite, God, is in some way **prior** to my perception of the finite, myself": I know I'm "incomplete and dependent... aspiring without limit to ever greater things", so I know there's one who has them actually and infinitely.
-    - **Infinite vs indefinite** (Replies): space, numbers, divisibility are "indefinite" (unlimited only in some respect); only God is infinite.
-- God put this idea in me "like the mark of the craftsman stamped on his work": hence "trademark".
-- **Caterus** (First Objections): God as "from Himself" (*a se*): positively, as His own cause; negatively, "not from another". Descartes: **continuous creation**: "the separate divisions of time do not depend on each other", so a thing needs a power that "as it were recreates it continuously".
+What, then, am I? A thinking thing (*res cogitans*), something that doubts, understands, affirms, denies, wills, refuses, imagines and senses. "I am, then, in the strict sense only a thing that thinks; that is, a mind, or intelligence, or intellect, or reason, words whose meaning I have been ignorant of until now." Even "having a sensory perception", in the strict sense, "is simply thinking". In the Replies he explains his choice of word: "I use the term '**mind**' rather than 'soul', since soul is ambiguous and often applied to something corporeal."
 
-## Meditation IV: Error
+Hobbes objected, in the Third Objections, that inferences such as "I am thinking, therefore I am thought" or "I am using my intellect, hence I am an intellect" are invalid: "I might as well say 'I am walking, therefore I am a walk'." Descartes replied that by "mind" he meant the thing endowed with thought, not a faculty.
 
-- If God is no deceiver, why do I err? Because my **will** (infinite in scope) goes beyond my **understanding** (finite). I affirm what I don't clearly perceive.
-    - Error isn't pure negation but **privation**.
-    - Freedom is greatest when "from a great light in the intellect there followed a great inclination in the will": the less indifference, the more freedom.
-- Fix: suspend judgement unless clear and distinct.
+The meditation ends with the piece of wax. Melt it, and every quality the senses register, its smell, colour, shape and hardness, changes, yet it is the same wax. I therefore know it not by the senses or the imagination but by the intellect alone, and the mind turns out to be better known than the body. Gassendi, in the Fifth Objections, replied that this "understanding" is just imagination, and pressed the case in which we "see" men when we see only hats and cloaks. Descartes answered that in such a case it is the mind that judges.
 
-## Meditation V: Matter and the Ontological Argument
+## 3. Meditation III: God (the Trademark Argument)
 
-- **Essence of matter**: **extension** (length, breadth, depth), knowable mathematically.
-- **Ontological argument**: existence belongs to God's essence as having three angles = two right angles belongs to a triangle's. So God exists. See [[The Ontological Argument]].
-    - God without existence is as contradictory as "a mountain without a valley".
-    - Caterus's Thomist reply: a horse thought of with wings doesn't thereby exist; "existence" isn't in a thing as perfections are. Descartes distinguishes possible from necessary existence.
-- "The certainty and truth of all knowledge depends uniquely on my awareness of the true God."
-- Mersenne's theologians: God made things good because He **willed** them (Descartes's voluntarism about eternal truths).
+Descartes now has a rule: whatever I perceive clearly and distinctly is true. But a deceiving God could undermine even this, so he needs to know that God exists and is no deceiver. His first proof uses a scholastic distinction. An idea has **objective reality**, the reality of what it represents, and the cause of an idea must have at least as much **formal reality**, actual being, as the idea has objective reality. If an idea A represents X, which is F, then F-ness is in X "formally" and in A "objectively". I have the idea of an infinite and perfect being. I am finite and imperfect, and could not have produced it, so only an infinite being could be its cause, and God exists.
 
-## Meditation VI: Mind and Body
+Descartes argues further that "My perception of the infinite, God, is in some way **prior** to my perception of the finite, myself." I know myself to be "incomplete and dependent... aspiring without limit to ever greater things", and so I know that there is one who has these things actually and infinitely. In the Replies he distinguishes the infinite from the indefinite. Space, numbers and divisibility are indefinite, unlimited only in some respect; only God is infinite. God put the idea of Himself in me "like the mark of the craftsman stamped on his work", which is why the argument is called the trademark argument.
 
-**The real distinction**
+Caterus, in the First Objections, discussed the sense in which God is "from Himself" (*a se*): positively, as His own cause, or negatively, as "not from another". Descartes's answer draws on **continuous creation**. Since "the separate divisions of time do not depend on each other", a thing needs a power that "as it were recreates it continuously".
+
+## 4. Meditation IV: Error
+
+If God is no deceiver, why do I err? Descartes answers that my will, which is infinite in scope, goes beyond my understanding, which is finite, so that I affirm what I do not clearly perceive. Error is therefore not pure negation but privation. Freedom is greatest when "from a great light in the intellect there followed a great inclination in the will", so that the less indifference there is, the more freedom. The remedy is to suspend judgement unless one perceives clearly and distinctly.
+
+## 5. Meditation V: Matter and the Ontological Argument
+
+The Fifth Meditation identifies the essence of matter as extension, length, breadth and depth, which can be known mathematically. It then gives the ontological argument. Existence belongs to God's essence as having three angles equal to two right angles belongs to the essence of a triangle, and so God exists (see [[The Ontological Argument]]). God without existence is as contradictory as "a mountain without a valley". Caterus offered a Thomist reply: a horse thought of with wings does not thereby exist, and existence is not in a thing in the way that perfections are. Descartes answered by distinguishing possible from necessary existence. He concludes that "The certainty and truth of all knowledge depends uniquely on my awareness of the true God." In reply to Mersenne's theologians he also holds that God made things good because He willed them, which expresses Descartes's voluntarism about the eternal truths.
+
+## 6. Meditation VI: Mind and Body
+
+The Sixth Meditation argues for the real distinction of mind and body. The argument has three steps:
+
 1. I can clearly and distinctly conceive mind without body, and body without mind.
 2. Whatever I can clearly and distinctly conceive apart, God can make exist apart.
 3. So mind and body are **really distinct** substances.
 
-Also the **divisibility** argument: the body is divisible, the mind isn't (I can't find half a mind). So they differ.
+A second argument turns on divisibility. The body is divisible, but the mind is not, for I cannot find half a mind, and so they differ. If a foot or an arm is cut off, "nothing has been taken away from the mind". Mind (*res cogitans*) is thinking and unextended; body (*res extensa*) is extended and does not think. The title of 1641 promised a demonstration of "**the immortality of the soul**", but the edition of 1642 changed it to "the distinction between the soul and the body". Descartes in fact shows only that the body's decay does not imply the mind's destruction, since a proof of immortality would need a complete physics.
 
-- If a foot or arm is cut off, "nothing has been taken away from the mind".
-- The 1641 title promised "**the immortality of the soul**"; the 1642 edition changed it to "the distinction between the soul and the body": Descartes shows only that the body's decay doesn't imply the mind's destruction, since immortality would need a full physics.
-- Mind (*res cogitans*): thinking, unextended. Body (*res extensa*): extended, non-thinking.
-- The external world exists: God gave me a strong inclination to believe bodies cause my sensations; if they didn't, God would be a deceiver.
-    - Waking vs dreaming: we're awake when we can connect perceptions "with the whole of the rest of my life without a break".
-- Yet mind and body are **closely united**: "I am not merely present in my body as a sailor in a ship"; pain is felt, not just observed.
-    - The mind isn't "in" the body like a pilot.
-    - Three "**primitive notions**" (letter to Elisabeth): extension (for body), thought (for mind), and their **union** (for sensations and passions).
-    - **Phantom pain**: a motion anywhere along the nerves from foot to brain can produce pain "as if in the foot".
-    - The dropsy patient thirsty when drink will harm him: "a true error of nature" in the mind–body composite.
+The external world is restored by God's goodness. God gave me a strong inclination to believe that bodies cause my sensations, and if they did not, God would be a deceiver. Waking is distinguished from dreaming because when awake we can connect perceptions "with the whole of the rest of my life without a break".
 
-## Objections
+Yet mind and body, though distinct, are closely united: "I am not merely present in my body as a sailor in a ship." Pain is felt, not merely observed, and the mind is not in the body as a pilot is in a ship. In a letter to Elisabeth Descartes speaks of three **primitive notions**: extension for body, thought for mind, and their union for sensations and passions. The union explains some strange facts. In phantom pain, a motion anywhere along the nerves from foot to brain can produce pain "as if in the foot". And the patient with dropsy who is thirsty when drink will harm him shows "a true error of nature" in the composite of mind and body.
 
-| Objection                        | Who                                  | Point |
-| -------------------------------- | ------------------------------------ | --- |
-| **Cartesian circle**             | Arnauld                              | clear and distinct perception proves God; God guarantees clear and distinct perception. Circular |
-| **Interaction**                  | Princess Elisabeth of Bohemia (1643) | how can an unextended mind move an extended body? Causation by contact needs extension. Descartes's answer (the pineal gland) didn't help. See [[Mind and Body: Dualism, Materialism, Emergence]] |
-| **Conceivability ≠ possibility** | Arnauld                              | I can conceive a right triangle without knowing Pythagoras's theorem holds; that doesn't make them separable. Abstraction "by an intellect conceiving inadequately" gives only a formal, not a real, distinction (Fourth Objections) |
-| **"I think" assumes an "I"**     | Lichtenberg, Nietzsche               | at most "there is thinking" |
-| **Animals**                      | many                                 | Descartes said animals are machines without souls. Absurd consequences |
+## 7. Objections
 
-## Death of the Soul: The Story Afterwards
+The *Meditations* met serious objections, several of them in the Objections printed with the book. The most famous is the **Cartesian circle**, put by Arnauld: clear and distinct perception is used to prove God, and God is then used to guarantee clear and distinct perception. Arnauld also denied that conceivability implies possibility. I can conceive a right triangle without knowing that Pythagoras's theorem holds of it, yet that does not make the two separable; abstraction "by an intellect conceiving inadequately" yields only a formal distinction, not a real one (Fourth Objections).
 
-Barrett's aim: to "lay hold of the fact of consciousness as a human reality that seems on the way to getting lost in the modern world".
-- Our being here and not elsewhere is a brute fact: Heidegger's "thrownness". The star map and light-years: "I am even more poignantly aware of the brief finitude of my being."
+The **interaction problem** was raised by Princess Elisabeth of Bohemia in 1643. How can an unextended mind move an extended body, when causation by contact requires extension? Descartes's answer, which located the interaction in the pineal gland, did not help (see [[Mind and Body: Dualism, Materialism, Emergence]]). Lichtenberg and Nietzsche objected that "I think" already assumes an "I", and that the most one is entitled to is "there is thinking". And many have found absurd the consequence that animals are machines without souls, as Descartes held.
 
-Barrett's narrative in three parts:
-- **Gathering of a new age**: 17th c. science treats nature as mechanism; the soul is the one thing left outside it (Descartes, Leibniz); then the empiricists (Locke, Berkeley, Hume) reduce the mind to sensations.
-    - Covers Galileo, Descartes and Leibniz, then the British empiricists ("The Puzzles of Sensation").
-    - The **New Science** was as much **mathematical** as experimental: "thereby hangs a philosophical lesson". From the start, science is "dogged by its shadow, **scientism**".
-    - Today both phenomenology and analytic philosophy decry "Cartesianism".
-    - **Leibniz** saw the continuity of medieval with Greek thought; monads; "Why is there anything at all rather than nothing?"
-    - **Locke**'s "plain historical method"; association of ideas as a mechanical model of mind. The split between the scientific world and the human world "becomes a central and disturbing theme of modern thought". **Whitehead**: "the fallacy of misplaced concreteness" and "the **bifurcation of nature**" into primary (real) and secondary (subjective) qualities.
-    - **Berkeley**: Locke's "matter" "runs roughshod over the ordinary facts of perception". If empiricism means fidelity to experience, don't close the gates against the awareness of the **self**.
-- **The pivot**: Kant: the mind as active synthesiser of experience, but the self as substance unknowable.
-    - Covers Kant as a map of the modern world, the power of mind, the finitude of mind, duty and beauty.
-    - Kant is "the first thinker who arrives at a really philosophical comprehension of what modern science is"; he still preserves "the unity of a fundamentally theistic civilisation".
-    - Mathematics as the mind's active **synthesis** (counting marks on a wall: "a self that is only a heap of impressions could not count up to five").
-    - **Science-technology** as one project: man "compels nature to answer his questions".
-    - The idea of a **Necessary Being** lacks definite content for proof, not meaning.
-    - The moral "ought" can't be defined by any "is"; "Thou shalt not lie!" and the guilt at a white lie.
-- **Dispersion**: 19th–20th c.: psychology without a soul, behaviourism, the mind as computer. The soul disappears.
-    - Covers existentialism, deconstruction, Heidegger, analytic philosophy, Wittgenstein, the computer.
-    - Hume's bundle self → existentialist and deconstructionist fragmentation. Deconstruction reading Frost's "Stopping by Woods" as anything but woods: "an absurd travesty".
-    - **Sartre**: "condemned to be free". **Heidegger**: the "I" as *Ichsein*, one mode of being among others.
-    - **Moore**'s open-question argument and the Bloomsbury "civilisation"; **Wittgenstein**'s positivist period (values in "the mystical") and later rejection of logicism.
-    - **Turing**: "Do machines think?" replaced by a behavioural test; Turing's own example interview about a sonnet ("would not 'a spring day' do as well or better?"). Barrett: doing problems "mechanically, without thinking" is exactly what minds do **not** essentially do.
+## 8. Barrett's *Death of the Soul*: The Story Afterwards
 
-The upshot: once nature was taken to be **mere extension**, the mind had nowhere to fit, and in the end it was eliminated.
+William Barrett's *Death of the Soul* tells what became of the Cartesian mind. His aim is to "lay hold of the fact of consciousness as a human reality that seems on the way to getting lost in the modern world". He begins from the brute fact that we are here and not elsewhere, which is Heidegger's "thrownness". Before the star map, measured in light-years, "I am even more poignantly aware of the brief finitude of my being."
 
-## Notes
+His narrative has three parts. The first, the gathering of a new age, describes how seventeenth-century science treated nature as mechanism, leaving the soul as the one thing outside it, in Descartes and Leibniz, until the empiricists Locke, Berkeley and Hume reduced the mind to sensations. Barrett covers Galileo, Descartes and Leibniz, and then the British empiricists under the heading "The Puzzles of Sensation". The new science, he stresses, was as much mathematical as experimental, and "thereby hangs a philosophical lesson". From the start science was "dogged by its shadow, **scientism**". Today both phenomenology and analytic philosophy decry "Cartesianism". Leibniz saw the continuity of medieval with Greek thought, developed the monads, and asked, "Why is there anything at all rather than nothing?" Locke's "plain historical method" and his association of ideas gave a mechanical model of the mind, and the split between the scientific world and the human world "becomes a central and disturbing theme of modern thought". Barrett invokes Whitehead's "fallacy of misplaced concreteness" and his "bifurcation of nature" into primary qualities, taken as real, and secondary qualities, taken as subjective. Berkeley saw that Locke's "matter" "runs roughshod over the ordinary facts of perception". If empiricism means fidelity to experience, Barrett argues, it should not close the gates against the awareness of the self.
 
-*Mine.*
+The second part, the pivot, is Kant, for whom the mind is the active synthesiser of experience but the self as substance is unknowable. Barrett treats Kant as a map of the modern world, and discusses the power of mind, the finitude of mind, duty and beauty. Kant is "the first thinker who arrives at a really philosophical comprehension of what modern science is", and he still preserves "the unity of a fundamentally theistic civilisation". Mathematics is the mind's active synthesis, as counting marks on a wall shows, for "a self that is only a heap of impressions could not count up to five". Science and technology form one project, in which man "compels nature to answer his questions". The idea of a Necessary Being lacks definite content for the purposes of proof, not meaning. And the moral "ought" cannot be defined by any "is", as the command "Thou shalt not lie!" and the guilt felt at a white lie show.
 
-- Descartes's dualism is **not** the patristic or Aristotelian view. For Aristotle and the Fathers the soul is the **form of the body**, and a human is **one** thing, soul and body together. Descartes makes two substances and then can't connect them. Feser's account of how the moderns created this problem is in [[The Last Superstition]] sec. 5.
-- The method (start from the self, doubt everything) became the default of modern philosophy: the self as a private inner theatre. Orthodox critics (and Heidegger) see it as the root of modern individualism. Compare [[Being as Communion]]: the person exists in communion, not as a self-enclosed thinker.
-- But the cogito is still a good reply to total scepticism, and the argument that the mind isn't extended is close to Augustine's ("if I am deceived, I am": *City of God* XI.26).
+The third part, dispersion, covers the nineteenth and twentieth centuries: psychology without a soul, behaviourism, and the mind as computer, until the soul disappears. Barrett discusses existentialism, deconstruction, Heidegger, analytic philosophy, Wittgenstein and the computer. Hume's bundle self leads to existentialist and deconstructionist fragmentation, and he calls the deconstructionist reading of Frost's "Stopping by Woods" as being about anything but woods "an absurd travesty". Sartre held that we are "condemned to be free", and Heidegger treated the "I" as *Ichsein*, one mode of being among others. Barrett also discusses Moore's open-question argument and the "civilisation" of Bloomsbury, and Wittgenstein's positivist period, which placed values in "the mystical", followed by his later rejection of logicism. Turing replaced the question "Do machines think?" with a behavioural test, and gave as his example an interview about a sonnet ("would not 'a spring day' do as well or better?"). Barrett replies that doing problems "mechanically, without thinking" is exactly what minds do not essentially do.
+
+The upshot of Barrett's story is that once nature was taken to be mere extension, the mind had nowhere to fit, and in the end it was eliminated.
+
+## 9. Assessment
+
+Descartes's dualism is not the patristic or Aristotelian view. For Aristotle and the Fathers the soul is the form of the body, and a human being is one thing, soul and body together. Descartes makes two substances and then cannot connect them. Feser's account of how the moderns created this problem is in [[The Last Superstition]] sec. 5. Descartes's method, of starting from the self and doubting everything, became the default of modern philosophy, and with it came the picture of the self as a private inner theatre. Orthodox critics, and Heidegger, see in it the root of modern individualism; compare [[Being as Communion]], where the person exists in communion and not as a self-enclosed thinker. Even so, the cogito remains a good reply to total scepticism, and the argument that the mind is not extended is close to Augustine's "if I am deceived, I am" (*City of God* XI.26).
+
+## Conclusion
+
+The *Meditations* move from universal doubt to the certainty of the thinking self, and from there to God as the guarantee of clear and distinct perception, to matter as pure extension, and to the real distinction between mind and body. The objections of Arnauld and Elisabeth expose the weak points: the circle in the proof of God, the gap between conceivability and possibility, and the impossibility of explaining how an unextended mind moves an extended body. Barrett shows the long consequence. Once nature was reduced to extension, the mind had no place in it and was finally eliminated. The older view, on which the soul is the form of the body, avoids the problem that Descartes created.
 
 ## Related
 

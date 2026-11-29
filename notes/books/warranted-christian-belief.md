@@ -3,173 +3,111 @@ id: B-0045
 date: 2026-10-14
 title: Warranted Christian Belief
 tags: [philosophy, epistemology, apologetics]
-summary: Plantinga's argument that Christian belief can be rational and warranted without arguments. The de jure vs de facto question, Kant and Hick on whether we can even refer to God, the failure of classical foundationalism, warrant as proper function, the Freud-and-Marx objection, the Aquinas/Calvin model (the sensus divinitatis damaged by sin), the extended model (Scripture and the Holy Spirit), and the alleged defeaters.
+summary: "Plantinga argues that Christian belief can be rational and warranted without being based on arguments. He clears away the Kantian claim that we cannot refer to God and the classical foundationalism behind evidentialism, defines warrant as the proper function of faculties aimed at truth, and shows that the Freud-and-Marx objection assumes atheism. His Aquinas/Calvin model, extended by Scripture and the witness of the Holy Spirit, shows how belief could be warranted, and he argues that biblical criticism, pluralism and evil do not defeat it."
 author: Alvin Plantinga
 source: "Alvin Plantinga, Warranted Christian Belief (Oxford, 2000)"
 aliases: ["Alvin Plantinga: Warranted Christian Belief", Reformed Epistemology, Sensus Divinitatis, Plantinga]
 ---
 
-The third volume of Plantinga's warrant trilogy. He doesn't argue that Christianity is **true**. He argues that the main objection, that it's irrational or unjustified even if true (the **de jure** objection), fails. If Christianity is true, it's probably warranted.
+*Warranted Christian Belief* is the third volume of Alvin Plantinga's trilogy on warrant. It does not argue that Christianity is true. It argues instead that the main objection to Christian belief today, that it is irrational or unjustified even if it happens to be true, fails. This is what Plantinga calls the **de jure** objection, and his conclusion is that if Christianity is true, it is probably warranted.
 
 ## Structure
 
+The book has four parts. The first asks whether there is a question at all, the second what the question is, the third sets out Plantinga's positive model, and the fourth considers alleged defeaters.
+
 | Part                                | Chapters |
 | ----------------------------------- | --- |
-| **I. Is There a Question?**         | 1. Kant; 2. Kaufman and Hick |
-| **II. What is the Question?**       | 3. Justification and the Classical Picture; 4. Rationality; 5. Warrant and the Freud-and-Marx Complaint |
-| **III. Warranted Christian Belief** | 6. Warranted Belief in God; 7. Sin and Its Cognitive Consequences; 8. The Extended Aquinas/Calvin Model; 9. The Testimonial Model; 10. Objections |
-| **IV. Defeaters?**                  | 11. Defeaters and Defeat; 12. Two Kinds of Scripture Scholarship; 13. Postmodernism and Pluralism; 14. Suffering and Evil |
+| I. Is There a Question?         | 1. Kant; 2. Kaufman and Hick |
+| II. What is the Question?       | 3. Justification and the Classical Picture; 4. Rationality; 5. Warrant and the Freud-and-Marx Complaint |
+| III. Warranted Christian Belief | 6. Warranted Belief in God; 7. Sin and Its Cognitive Consequences; 8. The Extended Aquinas/Calvin Model; 9. The Testimonial Model; 10. Objections |
+| IV. Defeaters?                  | 11. Defeaters and Defeat; 12. Two Kinds of Scripture Scholarship; 13. Postmodernism and Pluralism; 14. Suffering and Evil |
 
 ## 1. De Facto and De Jure
 
-- **De facto**: is Christianity **true**?
-- **De jure**: even if it is, is believing it **rational, justified, warranted**? Most objections today are of this kind ("there's no evidence", "it's wishful thinking").
-- Plantinga's question: is there a de jure objection that **doesn't depend** on Christianity being false?
-- Final point of the book: any de jure objection to Christian belief either becomes or presupposes a de facto objection.
+Plantinga distinguishes two kinds of question about Christian belief. The **de facto** question is whether Christianity is true. The **de jure** question is whether, even if it is true, believing it is rational, justified or warranted. Most objections heard today are of the second kind, such as "there's no evidence" or "it's wishful thinking". Plantinga asks whether there is any de jure objection that does not depend on Christianity's being false. The book's final answer is that there is not: any de jure objection to Christian belief either becomes a de facto objection or presupposes one.
 
 ## 2. Can We Even Talk About God?
 
-- Christians assume we can refer to God ("the all-powerful, all-knowing creator") and predicate properties of Him. Kaufman and others deny this, drawing on Kant. (Plantinga also files the logical positivists' **verifiability criterion** and Wittgensteinians like D. Z. Phillips here: "positivism by other means".)
+Christians assume that they can refer to God, as "the all-powerful, all-knowing creator", and can predicate properties of Him. Kaufman and others deny this, drawing on Kant. Plantinga also files under this heading the logical positivists' verifiability criterion and Wittgensteinians such as D. Z. Phillips, whose view he calls "positivism by other means".
 
-**Kant**
-- Our concepts apply only to phenomena, so we can't refer to God (the noumenal). Plantinga: then Kant can't say that either; and it doesn't follow from anything Kant proves.
-- Two readings of Kant: the **two-world** picture (things in themselves, *Dinge an sich*, are a separate realm) and the **one-world** picture (the same things considered as they appear and as they are). On the one-world reading, if we can't apply concepts to the *Dinge*, nothing is wise or good at all: nothing special about God.
-- The **antinomies** (e.g. the world had a beginning / didn't) are supposed to show reason overreaches. Plantinga goes through the argument for a beginning: it assumes an infinite series can't be "completed", but events could take a second, then half, then a quarter... So there's no conclusive argument either way.
-- **Self-refutation**: if we can't refer to or think about things *an sich*, how could we grasp the premise saying so?
+Kant holds that our concepts apply only to phenomena, so that we cannot refer to God, who belongs to the noumenal. Plantinga replies that in that case Kant cannot say even that, and that the claim does not follow from anything Kant proves. He distinguishes two readings of Kant. On the two-world picture, things in themselves (*Dinge an sich*) form a separate realm; on the one-world picture, the same things are considered as they appear and as they are. On the one-world reading, if we cannot apply concepts to the *Dinge*, then nothing is wise or good at all, and there is nothing special about God. The antinomies, such as the pair of arguments that the world had a beginning and that it did not, are supposed to show that reason overreaches. Plantinga goes through the argument for a beginning and finds that it assumes an infinite series cannot be "completed"; but events could take a second, then half a second, then a quarter, and so on. There is therefore no conclusive argument either way. And the whole position refutes itself, since if we cannot refer to or think about things *an sich*, we could not grasp the premise that says so.
 
-**Kaufman and Hick**
-- "The Real" is beyond all our concepts. Plantinga: if no concept applies, not even "the Real" does; self-refuting.
-- **Kaufman**: the "real referent" of "God" is an unknown X; Christians worship only the "available referent", an imaginative construct. Plantinga: then why call it "the real referent"? And saying Christians worship a construct is "outrageous".
-- "Cultural and linguistic frames shape all our thinking": if that casts doubt on Christianity, it casts doubt on itself too.
-- **Hick**: "we cannot speak of the Real *an sich* in literal terms"; it's "the noumenal ground of the encountered gods". Plantinga: if no substantial property applies, then the Real isn't wise, so it has non-wisdom; isn't loving, so it has non-love... And "being the ground of the gods" is itself a substantial property. Hick's distinction between "substantial" and "formal" properties doesn't hold.
-- Calvin doesn't teach that we know nothing of God's essence.
-- The irony: Hick's view tells the believer "my only comfort in life and in death is that I know the sad truth: believing Christianity has beneficial effects, but its teachings are false" (contrast the Heidelberg Catechism Q. 1: "my only comfort... is that I belong to my faithful Saviour Jesus Christ"). That's "intellectual imperialism".
+Hick and Kaufman make a similar move. "The Real", they say, is beyond all our concepts. Plantinga replies that if no concept applies to it, not even the concept "the Real" does, so the view is again self-refuting. Kaufman holds that the "real referent" of "God" is an unknown X, while Christians worship only the "available referent", an imaginative construct. Plantinga asks why it should then be called the real referent, and calls the claim that Christians worship a construct "outrageous". The claim that cultural and linguistic frames shape all our thinking, if it casts doubt on Christianity, casts doubt on itself as well.
+
+Hick holds that "we cannot speak of the Real *an sich* in literal terms", and that it is "the noumenal ground of the encountered gods". Plantinga presses the logic. If no substantial property applies to the Real, then it is not wise, and so has non-wisdom; it is not loving, and so has non-love; and so on. Being the ground of the gods is itself a substantial property, and Hick's distinction between substantial and formal properties does not hold. Calvin, for his part, does not teach that we know nothing of God's essence. Plantinga also notes the irony of Hick's view. It tells the believer, in effect, "my only comfort in life and in death is that I know the sad truth: believing Christianity has beneficial effects, but its teachings are false", where the Heidelberg Catechism (Q. 1) says "my only comfort... is that I belong to my faithful Saviour Jesus Christ". Plantinga calls this "intellectual imperialism".
 
 ## 3. Classical Foundationalism Fails
 
-- **Evidentialism**: belief in God is rational only if supported by good evidence (a better name: "evidentialism with respect to belief in God").
-    - **Locke** is the source: we must regulate opinion by **reason**, proportioning assent to evidence. Then what room for "the great things of the Gospel" (Jonathan Edwards)? Locke allows faith only where reason shows the proposition comes from God.
-    - **Clifford**: "it is wrong, always, everywhere, and for anyone to believe anything upon insufficient evidence." **Deontologism** (we have intellectual duties) + evidentialism.
-    - **Mackie**, *The Miracle of Theism*: theism isn't "rationally defensible" since improbable on the evidence.
-- **Classical foundationalism**: a belief is justified only if it's self-evident, incorrigible (about one's own mental states), or evident to the senses, or argued for from such.
-- But that principle itself is none of these. So it's **self-refuting** (self-referentially incoherent): it isn't properly basic by its own standard, and can't be argued for from such beliefs. Also, by its standard we couldn't believe in other minds, the past, or the external world.
-- On **deontological** justification, a sincere believer who has done her best is justified, whatever her belief (Paul: "if a man considers a thing impure, to him it is impure", Rom 14:14; even the Pine Rest patient proud of inventing "rotational reproduction" can be blameless). So justification in this sense can't be what the objector means.
-- So belief in God doesn't need to be argued from such foundations. It can be **properly basic**: rational without being based on other beliefs, like belief in other minds. (Plantinga's earlier *God and Other Minds* made this parallel.)
+The usual de jure objection is evidentialism, the view that belief in God is rational only if it is supported by good evidence; Plantinga suggests that a better name would be "evidentialism with respect to belief in God". Its source is Locke, who held that we must regulate opinion by reason, proportioning assent to evidence. That leaves little room for what Jonathan Edwards called "the great things of the Gospel", and Locke allows faith only where reason shows that a proposition comes from God. Clifford gave the view its most famous statement: "it is wrong, always, everywhere, and for anyone to believe anything upon insufficient evidence." Here evidentialism is joined to **deontologism**, the view that we have intellectual duties. Mackie, in *The Miracle of Theism*, concludes that theism is not "rationally defensible" because it is improbable on the evidence.
 
-**Rationality**
-- Five senses of "rational": (1) having reason (Aristotelian), (2) proper function, (3) conforming to the deliverances of reason, (4) means-end rationality (*Zweckrationalität*), (5) deontological.
-- **Internal rationality**: forming the right beliefs in response to experience (sensory imagery and "**doxastic experience**", the felt pull of a belief: "impulsional evidence").
-- **Alston**: Christian mystical practice (CMP) is rational to engage in, like sense perception (SP), since it's a socially established practice not shown unreliable. Plantinga: CMP and SP are "uncredentialed": no non-circular argument for their reliability. Asking whether it would be rational to adopt SP from an "original position" with only reason, memory and introspection is beside the point.
-- Still no de jure question found.
+Behind evidentialism lies **classical foundationalism**, the view that a belief is justified only if it is self-evident, incorrigible (as beliefs about one's own mental states are), or evident to the senses, or else argued for from such beliefs. But that principle is itself none of these things. It is not properly basic by its own standard, and it cannot be argued for from beliefs that are, so it is self-referentially incoherent. By its standard, moreover, we could not believe in other minds, the past or the external world.
+
+Nor will deontological justification serve the objector. On that view a sincere believer who has done her best is justified, whatever she believes. Paul says that "if a man considers a thing impure, to him it is impure" (Rom 14:14), and even the patient at Pine Rest who is proud of inventing "rotational reproduction" can be blameless. Justification in this sense cannot be what the objector means. Belief in God therefore need not be argued from foundations of the classical kind. It can be **properly basic**, rational without being based on other beliefs, as belief in other minds is; Plantinga's earlier *God and Other Minds* drew this parallel.
+
+Plantinga then distinguishes five senses of "rational": having reason, in the Aristotelian sense; proper function; conforming to the deliverances of reason; means-end rationality (*Zweckrationalität*); and the deontological sense. **Internal rationality** is the forming of the right beliefs in response to experience, which includes sensory imagery and "doxastic experience", the felt pull of a belief, a kind of "impulsional evidence". He also considers Alston's argument that Christian mystical practice is rational to engage in, as sense perception is, because it is a socially established practice that has not been shown to be unreliable. Plantinga agrees that both practices are "uncredentialed", since there is no non-circular argument for the reliability of either, and he thinks it beside the point to ask whether it would be rational to adopt sense perception from an "original position" equipped only with reason, memory and introspection. Even so, no de jure question has yet been found.
 
 ## 4. Warrant as Proper Function
 
-A belief has **warrant** (what makes true belief knowledge) if it's produced by cognitive faculties that are:
-1. **functioning properly** (not damaged)
-2. in an **appropriate environment** (the one they were designed for): both the large-scale "maxi-environment" and the local "mini-environment"
-3. according to a **design plan aimed at truth** (not at survival or comfort)
-4. a design plan that's **successful**: a high probability of truth
+Warrant is Plantinga's name for whatever it is that makes true belief into knowledge. On his account, developed in *Warrant and Proper Function*, a belief has warrant if it is produced by cognitive faculties that meet four conditions:
 
-- From *Warrant and Proper Function*: true belief isn't knowledge if true "just by accident".
+1. they are **functioning properly**, not damaged;
+2. they are working in an **appropriate environment**, the one they were designed for, both the large-scale "maxi-environment" and the local "mini-environment";
+3. they work according to a **design plan aimed at truth**, not at survival or comfort;
+4. the design plan is **successful**, giving a high probability of truth.
+
+The point of the account is that a true belief is not knowledge if it is true "just by accident".
 
 ## 5. Freud and Marx
 
-- **Freud**: belief in God is **wish-fulfilment**; it's an "illusion". Of religion, art and philosophy, only religion "is to be taken seriously as an enemy" of science.
-- **Marx**: it's the result of a perverted social order: "the opium of the people".
-- **Hume** too: religion arises not from "the pure love of truth" but from hopes and fears.
-- Both are really saying belief in God isn't produced by **properly functioning faculties aimed at truth**: a de jure objection about warrant. It fails the **proper-function** condition (Freud) or the **environment** condition (Marx).
-- But they **assume** atheism: only if there's no God is belief in God a malfunction. If there is a God, He may well have made us to know Him, and then belief comes from proper function.
-- **So**: the de jure question isn't independent of the de facto one. If Christianity is true, it probably *is* warranted. The real question is just whether it's true. "There aren't any de jure objections independent of de facto ones."
-- **Against Freud**: the alleged evidence doesn't fit. Christianity includes that we are sinners deserving wrath, "broken, wretched": not obviously what wish-fulfilment would invent.
+With the notion of warrant in hand, Plantinga turns to what he calls the Freud-and-Marx complaint. Freud held that belief in God is wish-fulfilment, an "illusion", and that of religion, art and philosophy, only religion "is to be taken seriously as an enemy" of science. Marx held that it is the product of a perverted social order, "the opium of the people". Hume too thought religion arises not from "the pure love of truth" but from hopes and fears.
+
+What these critics are really saying, Plantinga argues, is that belief in God is not produced by properly functioning faculties aimed at truth. This is a de jure objection about warrant: on Freud's view belief in God fails the proper-function condition, and on Marx's the environment condition. But both critics assume atheism. Only if there is no God is belief in God a malfunction. If there is a God, He may well have made us to know Him, and then belief in Him comes from proper function. The de jure question is therefore not independent of the de facto one. If Christianity is true, it probably is warranted, and the real question is simply whether it is true: "There aren't any de jure objections independent of de facto ones." Against Freud in particular, Plantinga adds that the alleged evidence does not fit. Christianity teaches that we are sinners deserving wrath, "broken, wretched", which is not obviously what wish-fulfilment would invent.
 
 ## 6. The Aquinas/Calvin Model
 
-- A "**model**": a way it could be that belief in God is warranted. Plantinga claims it's **epistemically possible** and that there are no cogent objections to it being true (that don't presuppose God doesn't exist).
-- **Sensus divinitatis** (Calvin, after Rom 1:19-20; Aquinas: a general, confused knowledge of God is naturally implanted): a faculty producing belief in God in certain circumstances: the starry sky, danger, guilt, gratitude, beauty.
-    - Rom 1:19-20: "what can be known about God is plain to them, because God has shown it to them." Calvin: the *sensus divinitatis*, from the "mother's womb". Seventy years of failed Soviet efforts to uproot Christianity "tend to confirm" its strength.
-- Beliefs formed this way are **basic** (not inferred), and have warrant if the faculty works properly.
-    - They're **occasioned** by circumstances, not **inferred** from them: like remembering what you had for breakfast. "Perception" in an analogically extended sense.
-    - The naturalist who thinks the order of things is due to "the ensemble of natural laws" in a way believes *de re* of God that He is that ensemble: knowledge "admitting of many errors".
-- **The key result**: if theism is **true**, it very likely **has** warrant (God would want us to know Him); if false, it very likely doesn't. So there's no de jure objection independent of the de facto one.
-- **Sin** damages the faculty (ch. 7): the noetic effects of sin. That's why not everyone believes. Rom 1:21: "their foolish heart was darkened."
-    - **Aquinas**: in corrupted nature man "falls short even of what he can do by his nature"; grace is needed even to live up to our original nature.
-    - Sin is first a **madness of the will**: Milton's Satan, "Evil, be thou my good", is perfectly intelligible.
-    - **Sloth** (acedia): not laziness but "spiritual deadness, blindness, torpor, a failure to be aware of God's presence".
-    - **Calvin**: "As soon as ever we depart from Christ, there is nothing... respecting which we are not necessarily deceived": at least, we miss the most important truth about everything.
-- Plantinga doesn't know an argument for Christian belief likely to convince someone who doesn't accept its conclusion; and if Christianity is true, the best way to hold it isn't as a conclusion of argument anyway.
-- **Hume's skepticism** about reason ends in a defeater for itself; Reid: testing a man's honesty by asking him is ridiculous, and the same with reason.
-- **The EAAN** (evolutionary argument against naturalism) appears here: P(R/N&E) is low or inscrutable. Possibilities for how belief relates to behaviour: **epiphenomenalism** (belief causes nothing), **semantic epiphenomenalism** (belief causes behaviour but its **content** doesn't: Cummins says this is the received view), and the commonsense view. Even on the commonsense view, adaptive behaviour is "at best a third-rate reason" to think our beliefs mostly true. See [[The Argument from Reason]] sec. 7.
+Plantinga next offers a "model", a way it could be that belief in God is warranted. He claims that the model is epistemically possible and that there are no cogent objections to its being true, none at least that do not presuppose that God does not exist. At its centre is the **sensus divinitatis**, a faculty that produces belief in God in certain circumstances: before the starry sky, in danger, in guilt, gratitude or the presence of beauty. Calvin develops the idea from Romans 1:19–20, "what can be known about God is plain to them, because God has shown it to them", and says the sense is present from the "mother's womb". Aquinas speaks similarly of a general and confused knowledge of God naturally implanted in us. Plantinga adds that seventy years of failed Soviet efforts to uproot Christianity "tend to confirm" the strength of this sense.
+
+Beliefs formed in this way are basic, not inferred, and they have warrant if the faculty is working properly. They are occasioned by circumstances, not inferred from them, as a memory of what one had for breakfast is, and they are perception in an analogically extended sense. Even the naturalist who thinks the order of things is due to "the ensemble of natural laws" in a way believes *de re* of God that He is that ensemble, a knowledge "admitting of many errors". The key result follows. If theism is true, it very likely has warrant, since God would want us to know Him; if it is false, it very likely does not. Once again there is no de jure objection independent of the de facto one.
+
+Not everyone believes, and the model explains this by sin (ch. 7). Sin damages the faculty; these are the noetic effects of sin, as when Paul says "their foolish heart was darkened" (Rom 1:21). Aquinas holds that in corrupted nature man "falls short even of what he can do by his nature", and that grace is needed even to live up to our original nature. Sin is first a madness of the will, and Milton's Satan, with his "Evil, be thou my good", is perfectly intelligible. Sloth (*acedia*) is not laziness but "spiritual deadness, blindness, torpor, a failure to be aware of God's presence". Calvin writes that "As soon as ever we depart from Christ, there is nothing... respecting which we are not necessarily deceived", which means at least that we miss the most important truth about everything.
+
+Plantinga admits that he knows no argument for Christian belief likely to convince someone who does not already accept its conclusion, and holds that if Christianity is true, the best way to hold it is not as the conclusion of an argument anyway. He notes that Hume's scepticism about reason ends in a defeater for itself, and cites Reid's point that testing a man's honesty by asking him is ridiculous, and that the same goes for testing reason by reason. The evolutionary argument against naturalism (EAAN) also appears here. The probability that our faculties are reliable given naturalism and evolution, P(R/N&E), is low or inscrutable. Plantinga sets out the possible relations between belief and behaviour: epiphenomenalism, on which belief causes nothing; semantic epiphenomenalism, on which belief causes behaviour but its content does not, which Cummins says is the received view; and the commonsense view. Even on the commonsense view, adaptive behaviour is "at best a third-rate reason" to think our beliefs mostly true (see [[The Argument from Reason]] sec. 7).
 
 ## 7. The Extended Model
 
-For full **Christian** belief (Trinity, Incarnation, Atonement), not just theism:
-1. **Scripture**: God's revelation.
-2. **The internal instigation of the Holy Spirit** (Aquinas) / the **internal testimony of the Spirit** (Calvin): the Spirit moves us to believe what Scripture teaches.
-3. **Faith**: the result, a sure knowledge, "revealed to our minds and sealed upon our hearts" (Calvin).
-- Faith in this sense is a **kind of knowledge**, warranted by the Spirit's work, not a leap against evidence.
+The basic model covers theism. Full Christian belief, in the Trinity, the Incarnation and the Atonement, needs an extended model with three elements:
 
-**Revealed to our minds**
-- Faith = Calvin's "firm and certain knowledge of God's benevolence towards us, founded upon the truth of the freely given promise in Christ, both **revealed to our minds** and **sealed upon our hearts** through the Holy Spirit."
-- The Spirit's work is a **special, supernatural** cognitive process, not part of our original equipment.
-- The content of faith is "the great things of the gospel": what's in the intersection of the great creeds. These are **self-authenticating**; the rest of Scripture not necessarily so.
-- "**Fundamentalist**" as used today is mostly a term of abuse ("If you called someone a sumbitch, would you feel obliged first to define the term?").
-- **Why not an argument?** Plantinga runs the probabilistic case: P(theism on K) × P(Jesus rose / theism) × P(He taught X)... The **probabilities multiply** and shrink, so historical arguments alone give a low probability for the full Christian story (the "**dwindling probabilities**" argument). Faith's warrant doesn't depend on such arguments.
-- "Unless a man be born again, he cannot see the kingdom of God" (John 3:3): **cognitive renewal**.
+1. **Scripture**, which is God's revelation;
+2. **the internal instigation of the Holy Spirit**, in Aquinas' phrase, or **the internal testimony of the Spirit**, in Calvin's, by which the Spirit moves us to believe what Scripture teaches;
+3. **faith**, the result, a sure knowledge "revealed to our minds and sealed upon our hearts", as Calvin puts it.
 
-**Sealed upon our hearts**
-- **Aquinas** repeats "the Holy Spirit makes us lovers of God" four times in five pages. **Luther**: believing *in* God vs believing *that* He exists.
-- **Jonathan Edwards**, *Religious Affections*: the regenerate have a **new sense**, "a new kind of perception", of the beauty and excellency of divine things, unavailable to "natural men".
-- Which comes first, loving the gospel or believing it? Perhaps the Spirit first heals the "madness of our wills", so we love God above self, and then believe.
-- **Freud's sublimation** (religion is redirected sexual energy) reversed: love for God is fundamental, and sexual **eros** is a sign or pointer to it. C. S. Lewis's "inconsolable secret": we don't want merely to see beauty but to be united with it.
-- Edwards: "The infinite happiness of the Father consists in the enjoyment of His Son": not agape but something like eros, "transposed into another key".
+Faith in this sense is a kind of knowledge, warranted by the Spirit's work, and not a leap against the evidence. Plantinga takes Calvin's definition as his starting point. Faith is "firm and certain knowledge of God's benevolence towards us, founded upon the truth of the freely given promise in Christ, both **revealed to our minds** and **sealed upon our hearts** through the Holy Spirit." The two halves of the definition organise his discussion.
 
-**Objections to the model**
-- The model isn't an **argument from religious experience**: no one argues "I feel God's presence, therefore God exists"; the belief is basic.
-- **Gale**: religious experience isn't cognitive since a "veridical perception of God" is impossible. Plantinga: experience of God can come and go (asleep, distracted, angry at God) like any perception.
-- **The Great Pumpkin objection** ("Son of Great Pumpkin"): if belief in God can be properly basic, why not belief in the Great Pumpkin? **Michael Martin**: voodoo believers could say the same, so reformed epistemology is "radically relativistic". Plantinga: Reformed epistemologists don't have to accept that any belief is properly basic for anyone; and the objection isn't independent of the truth of Christian belief.
+On the first half, Plantinga holds that the Spirit's work is a special, supernatural cognitive process, not part of our original equipment. Its content is "the great things of the gospel", which he locates in the intersection of the great creeds, and these are self-authenticating, though the rest of Scripture is not necessarily so. He remarks in passing that "fundamentalist" as used today is mostly a term of abuse, and asks, "If you called someone a sumbitch, would you feel obliged first to define the term?" He also explains why faith does not rest on argument. If one tries to build the probabilistic case, the probability of theism on our background knowledge must be multiplied by the probability that Jesus rose given theism, then by the probability that He taught what Christians say, and so on. The probabilities multiply and shrink, so that historical arguments alone give a low probability for the full Christian story; this is the argument from **dwindling probabilities**. Faith's warrant does not depend on such arguments. "Unless a man be born again, he cannot see the kingdom of God" (John 3:3) describes a cognitive renewal.
+
+On the second half, sealing upon the heart, Plantinga turns to the affections. Aquinas repeats "the Holy Spirit makes us lovers of God" four times in five pages, and Luther distinguishes believing *in* God from believing *that* He exists. Jonathan Edwards, in *Religious Affections*, holds that the regenerate have a new sense, "a new kind of perception", of the beauty and excellency of divine things, which is unavailable to "natural men". Which comes first, loving the gospel or believing it? Perhaps, Plantinga suggests, the Spirit first heals the "madness of our wills", so that we love God above self, and then we believe. He reverses Freud's theory of sublimation, on which religion is redirected sexual energy. Love for God is fundamental, and sexual eros is a sign or pointer to it, as in C. S. Lewis's "inconsolable secret": we do not want merely to see beauty but to be united with it. Edwards writes that "The infinite happiness of the Father consists in the enjoyment of His Son", which is not agape but something like eros, "transposed into another key".
+
+Plantinga then answers objections to the model. It is not an argument from religious experience, since no one argues "I feel God's presence, therefore God exists"; the belief is basic. Gale objects that religious experience is not cognitive, because a "veridical perception of God" is impossible; Plantinga replies that experience of God can come and go, when one is asleep, distracted or angry at God, as any perception can. Then there is the Great Pumpkin objection, in its form "Son of Great Pumpkin": if belief in God can be properly basic, why not belief in the Great Pumpkin? Michael Martin argues that voodoo believers could say the same, so that reformed epistemology is "radically relativistic". Plantinga replies that reformed epistemologists need not accept that any belief whatever is properly basic for anyone, and that the objection is not independent of the truth of Christian belief.
 
 ## 8. Defeaters?
 
-- A **defeater**: a belief that makes it irrational to keep another. **Rebutting** (evidence it's false) vs **undercutting** (evidence the source is unreliable). The fake-barn case.
-- A defeater can arise irrationally and still defeat (a cognitive malfunction making something seem obvious).
-- **Projection theories** (Freud, Marx, Durkheim) at most offer undercutting defeaters, and even if belief in God can be "explained" without God, theism may explain much else.
+The last part asks whether Christian belief, even if warranted to begin with, faces defeaters. A **defeater** is a belief that makes it irrational to keep another belief. A rebutting defeater is evidence that the belief is false; an undercutting defeater is evidence that its source is unreliable, as in the case of the fake barns. A defeater can arise irrationally and still defeat, as when a cognitive malfunction makes something seem obvious. Projection theories such as those of Freud, Marx and Durkheim offer at most undercutting defeaters, and even if belief in God can be "explained" without God, theism may explain much else.
 
-| Alleged defeater                           | Plantinga |
-| ------------------------------------------ | --- |
-| **Historical biblical criticism** (ch. 12) | "Historical Biblical Criticism" methodologically excludes revelation (Troeltsch). Its results depend on its assumptions; a believer doesn't have to share them |
-| **Postmodernism**                          | its denial of truth isn't a threat; it's equally a problem for everyone |
-| **Pluralism**                              | the believer who knows other religions and still believes isn't arrogant: anyone who believes anything disagrees with someone. A believer may think his own faculties are working well and others' not |
-| **Evil** (ch. 14)                          | evil is a serious objection to non-believers, but for a believer with the experience of God, it doesn't defeat. A good God might have reasons we can't see (the "noseeum" point) |
+Plantinga considers four main candidates. Historical biblical criticism (ch. 12) methodologically excludes revelation, following Troeltsch, so its results depend on assumptions that the believer need not share. Postmodernism's denial of truth is no threat, because it is equally a problem for everyone. Pluralism does not make the informed believer arrogant, since anyone who believes anything disagrees with someone, and a believer may think that his own faculties are working well and others' are not. Evil (ch. 14) is a serious objection for non-believers, but for a believer with the experience of God it does not defeat, since a good God might have reasons we cannot see.
 
-**Scripture scholarship**
-- **Traditional biblical commentary**: Scripture is a unified communication from God; what it teaches is true, though it's not always easy to tell what it teaches.
-- **Historical biblical criticism** (HBC): brackets what is known by faith, proceeds "scientifically".
-- **Troeltschian** HBC assumes **methodological naturalism** (no miracles: the "principle of analogy"); **Duhemian** HBC uses only premises everyone accepts.
-- Examples: Strauss (1835): sacred history is "only fable" for the enlightened; Morton Smith: Jesus a magician and homosexual; Lüdemann: the resurrection is "an empty formula that must be rejected by anyone holding a scientific worldview".
-- The "**preemptive 'we'**": "we" moderns can't believe in miracles, as if those who disagree don't exist.
-- The conclusion: Troeltschian HBC starts from assumptions the Christian rejects; Duhemian HBC ignores part of what the Christian takes as evidence. Either way it isn't a defeater: "I needn't pay attention to it." See [[Sola Scriptura: The Main Arguments and Replies]].
+On Scripture scholarship, Plantinga contrasts traditional biblical commentary, which treats Scripture as a unified communication from God whose teaching is true, though it is not always easy to tell what it teaches, with historical biblical criticism (HBC), which brackets what is known by faith and proceeds "scientifically". HBC comes in two kinds. Troeltschian HBC assumes methodological naturalism, excluding miracles by the "principle of analogy"; Duhemian HBC uses only premises that everyone accepts. His examples include Strauss in 1835, for whom sacred history is "only fable" for the enlightened; Morton Smith, for whom Jesus was a magician and homosexual; and Lüdemann, for whom the resurrection is "an empty formula that must be rejected by anyone holding a scientific worldview". He mocks the "preemptive 'we'", as when "we" moderns are said to be unable to believe in miracles, which speaks as if those who disagree did not exist. His conclusion is that Troeltschian HBC starts from assumptions the Christian rejects, while Duhemian HBC ignores part of what the Christian takes as evidence. Either way it is not a defeater: "I needn't pay attention to it" (see [[Sola Scriptura: The Main Arguments and Replies]]).
 
-**Postmodernism and pluralism**
-- Some postmodern claims (God is dead, no objective morality, no truth) conflict with Christianity, but postmoderns "don't ordinarily give arguments for anything at all".
-- **Rorty**: "the idea that truth was made rather than found" took hold two centuries ago. Plantinga: we make **sentences**; we don't make it true that there were dinosaurs.
-- The "**Accident of birth**" argument: if I'd been born elsewhere I'd believe something else, so my belief isn't warranted. Too strong: it would apply to the pluralist's own belief too.
-- **Exclusivism** charged with arbitrariness and arrogance. Options: the "abstemious pluralist" who withholds belief. But withholding is also a position, and someone has to be wrong.
-- **Newman**: something beyond intellect ("acuteness, sagacity, subtlety") is needed to grasp religious truth. Believers needn't think their beliefs are on an epistemic par with those who disagree.
+On postmodernism and pluralism, Plantinga grants that some postmodern claims, that God is dead, that there is no objective morality, that there is no truth, conflict with Christianity, but observes that postmoderns "don't ordinarily give arguments for anything at all". Rorty says that "the idea that truth was made rather than found" took hold two centuries ago; Plantinga answers that we make sentences, but we do not make it true that there were dinosaurs. The argument from the accident of birth says that if I had been born elsewhere I would believe something else, so my belief is not warranted. It is too strong, for it would apply to the pluralist's own belief too. Exclusivism is charged with arbitrariness and arrogance, and the alternative is the "abstemious pluralist" who withholds belief; but withholding is also a position, and someone has to be wrong. Plantinga cites Newman's view that something beyond intellect, beyond "acuteness, sagacity, subtlety", is needed to grasp religious truth, and holds that believers need not think their beliefs are on an epistemic par with those of people who disagree.
 
-**Suffering and evil**
-- **Mackie's logical argument** (God and evil inconsistent) is now generally thought to fail (after Plantinga's free will defense).
-- The **"noseeum" inference** ("I can't see what reason God could have, so probably He has none"): Wykstra, Alston, van Inwagen: given the epistemic distance between us and God, why would we see His reasons?
-- **Rowe**: counterbalanced by arguments of equal strength for the opposite.
-- **Draper**: theism is "evidentially challenged". Plantinga: a theist can admit that and still rationally believe; if Christian belief has warrant, it isn't defeated.
-- **Non-argumentative defeaters**: evil can cause anger at God, like Job. But a believer may also see suffering as sharing in Christ's ("fellow heirs with Christ, provided we suffer with him", Rom 8:17), even an occasion of gratitude. Reference to Stump's paper on Job. See [[Wandering in Darkness]].
+On suffering and evil, Mackie's logical argument, that God and evil are inconsistent, is now generally thought to fail after Plantinga's free will defence. The evidential argument often rests on a "noseeum" inference: I cannot see what reason God could have, so probably He has none. Wykstra, Alston and van Inwagen reply that, given the epistemic distance between us and God, there is no reason to expect that we would see His reasons. Rowe's argument is counterbalanced by arguments of equal strength for the opposite conclusion. Draper holds that theism is "evidentially challenged", and Plantinga allows that a theist can admit this and still believe rationally: if Christian belief has warrant, it is not defeated. There are also non-argumentative defeaters, for evil can cause anger at God, as it did in Job. But a believer may also see suffering as a sharing in Christ's, as "fellow heirs with Christ, provided we suffer with him" (Rom 8:17), and even as an occasion of gratitude. Plantinga refers here to Stump's paper on Job (see [[Wandering in Darkness]]).
 
-## Notes
+## Assessment
 
-*Mine.*
+The book's most famous move is the claim that there is no de jure objection independent of the de facto one. The atheist must therefore argue that Christianity is false; calling it irrational is not enough. The position is close to the Orthodox view, on which knowledge of God is not the conclusion of an argument but is given through a faculty, the *nous*, which sin darkens and grace heals. Plantinga's *sensus divinitatis* is basically the *nous* (see [[Nous]] and [[Religious Experience as Evidence]]). Its weakness is that, seen from outside, the model looks circular, since it is warranted only if it is true. Plantinga admits this: the model shows that warranted belief is possible, not that one should believe.
 
-- The most famous move: no de jure objection independent of de facto. So the atheist must argue Christianity is *false*; calling it irrational isn't enough.
-- Close to the Orthodox view: knowledge of God isn't a conclusion of argument but given through a faculty (the *nous*) that sin darkens and grace heals. Plantinga's *sensus divinitatis* is basically the nous. See [[Nous]], [[Religious Experience as Evidence]].
-- Weakness: the model is circular-looking from outside (it's warranted if true). Plantinga admits it: the model shows *possibility*, not that one should believe.
+## Conclusion
+
+Plantinga's strategy is to show that the question of whether Christian belief is rational cannot be separated from the question of whether it is true. Kantian doubts about referring to God refute themselves, classical foundationalism fails by its own standard, and the Freud-and-Marx complaint, restated as a charge of improper function, assumes atheism. His Aquinas/Calvin model, with its *sensus divinitatis* damaged by sin, and its extension through Scripture and the witness of the Spirit, shows how Christian belief could be warranted without argument. The alleged defeaters from biblical criticism, postmodernism, pluralism and evil do not, on his account, overturn that warrant.
 
 ## Related
 
