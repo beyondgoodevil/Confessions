@@ -3,162 +3,80 @@ id: M-0350
 date: 2026-10-15
 title: "Dionysus, Orpheus and the Mysteries: Dodds and the Irrational"
 tags: [philosophy, greeks, religion, mysteries, soul]
-summary: "Greek ecstatic religion against Nietzsche's Apollo/Dionysus scheme: Dodds on Plato's four divine madnesses, the Pythia, Dionysiac and Corybantic catharsis, maenadism, the 'Greek shamans' (Abaris, Aristeas, Epimenides, Pythagoras, Empedocles) and the origin of Greek puritanism; Orpheus and Orphism (Guthrie, Linforth's scepticism, Meisner on the theogonies); the myth of Dionysus and the Titans and the 'original sin' debate; Eleusis; Eliade on what was and wasn't shamanic; Girard on the Bacchae; with an Orthodox assessment."
+summary: "A study of Greek ecstatic religion, set against Nietzsche's opposition of Apollo and Dionysus. It follows Dodds on Plato's four divine madnesses, the Pythia, Dionysiac healing, maenadism and the 'Greek shamans' who lie behind Greek puritanism, with Eliade's correction. It then turns to Orphism as read by Guthrie, Linforth and Meisner, the debate over the myth of Dionysus and the Titans, Eleusis and late antique theurgy, and closes with an Orthodox assessment."
 source: "E. R. Dodds, The Greeks and the Irrational (California, 1951) ch. 1–3, 5, 7–8, appendices I–II; W. K. C. Guthrie, Orpheus and Greek Religion (2nd ed., Norton, 1966) ch. 1–7; Dwayne A. Meisner, Orphic Tradition and the Birth of the Gods (Oxford, 2018) ch. 1, 2, 6, 7; Mircea Eliade, Shamanism: Archaic Techniques of Ecstasy (Princeton, 1964) ch. 11 'Ancient Greece'; René Girard, Violence and the Sacred ch. 5; Dudley Wright, The Eleusinian Mysteries and Rites (1919)"
 aliases: [The Greeks and the Irrational, Greek Mysteries, Orphism, Maenadism, Greek Shamans, Zagreus]
 ---
 
-Nietzsche made Dionysus the god of frenzy and Apollo the god of clear form and measure (see [[Apollo and Dionysus: The Birth of Tragedy]]). The classical scholarship on Greek religion both confirms and complicates that picture. The key book is Dodds, *The Greeks and the Irrational* (1951), written explicitly against the "rationalist" picture of the Greeks.
+Nietzsche made Dionysus the god of frenzy and Apollo the god of clear form and measure (see [[Apollo and Dionysus: The Birth of Tragedy]]). The classical scholarship on Greek religion both confirms and complicates that picture. The key book is E. R. Dodds's *The Greeks and the Irrational* (1951), which was written explicitly against the "rationalist" picture of the Greeks. This note follows Dodds's argument and sets beside it the work of Eliade on shamanism, of Guthrie, Linforth and Meisner on Orphism, and of Girard on the *Bacchae*.
 
 ## 1. Dodds's Starting Point
 
-- **Homer** (ch. 1): Agamemnon says it wasn't him who took Briseis, it was *atē*, a god-sent blindness. Homeric man has no unified "soul". Sudden impulses, courage, bad ideas are "**psychic intervention**", put in by gods.
-- **Shame to guilt** (ch. 2): Homer's is a **shame-culture**: what matters is public honour. By the Archaic Age it becomes a **guilt-culture**:
-  - fear of divine envy (*phthonos*) at too much success, hubris as "the primal evil";
-  - **pollution** (*miasma*) that spreads;
-  - **inherited guilt**: the sins of the fathers fall on the children.
-- Zeus becomes the god of justice, and with that comes anxiety: "There is no word for 'god-fearing' in the Iliad". Love of God is "missing from the older Greek vocabulary".
-- "To explain origins is not to explain away values."
+Dodds begins with Homer (ch. 1). When Agamemnon excuses his seizure of Briseis, he says that it was not he who did it but *atē*, a blindness sent by the gods. Homeric man has no unified "soul", and sudden impulses, bursts of courage and bad ideas are all explained as "psychic intervention", put into a man by the gods.
+
+In his second chapter Dodds describes a shift from shame to guilt. Homer's world is a **shame-culture**, in which what matters is public honour. By the Archaic Age it has become a **guilt-culture**, marked by fear of divine envy (*phthonos*) at too much success, with hubris as "the primal evil"; by the idea of pollution (*miasma*) that spreads from person to person; and by belief in inherited guilt, the sins of the fathers falling on the children. Zeus becomes the god of justice, and with that development comes anxiety. "There is no word for 'god-fearing' in the Iliad", and love of God is "missing from the older Greek vocabulary". Dodds is careful about what such a genealogy shows: "To explain origins is not to explain away values."
 
 ## 2. Plato's Four Divine Madnesses (Dodds ch. 3)
 
-"Our greatest blessings come to us by way of madness... provided the madness is given us by divine gift" (Socrates in the *Phaedrus*).
+Dodds's third chapter starts from Socrates' claim in the *Phaedrus*: "Our greatest blessings come to us by way of madness... provided the madness is given us by divine gift". Plato distinguishes four kinds. Prophetic madness belongs to Apollo and is found in the Pythia, the Sibyl and the oracle at Dodona, where a god speaks through a medium. Telestic or ritual madness belongs to Dionysus and is a collective, healing ecstasy brought on by wine and dance. Poetic madness comes from the Muses, who give the poet what he could not otherwise know. Erotic madness belongs to Aphrodite and Eros and is love as the regrowth of the soul's wings.
 
-| madness               | patron             | what it is |
-| --------------------- | ------------------ | --- |
-| **prophetic**         | Apollo             | the Pythia, the Sibyl, Dodona: a god speaking through a medium |
-| **telestic** (ritual) | Dionysus           | collective, healing ecstasy through wine and dance |
-| **poetic**            | the Muses          | the poet given what he could not know |
-| **erotic**            | Aphrodite and Eros | love as the soul's wings regrowing |
+This classification tells against Nietzsche and against Rohde, who, following "his friend Nietzsche", held that Apollo's religion was "hostile to anything in the nature of ecstasy" and that prophetic madness came into Greece with Dionysus. Dodds thinks this wrong. Plato carefully distinguishes the Apolline kind, which is mediumship, aimed at knowledge and the rare gift of individuals, from the Dionysiac, which is collective, pursued for its own sake or for healing, and highly infectious. Their methods differ completely, and wine and dance have "no part whatever" in Apolline ecstasy. Ecstatic prophecy is also old in Asia, where it was attached to Apollo's oracles at Claros, Branchidae and Patara, and prophecy and madness are probably linked in their Indo-European root, as *mantis* (seer) and *mainomai* (to rage) suggest.
 
-**Against Nietzsche and Rohde.** Rohde, following "his friend Nietzsche", held that Apollo's religion was "hostile to anything in the nature of ecstasy", and that prophetic madness came in with Dionysus. Dodds: wrong.
-- Plato carefully distinguishes the **Apolline**, which is **mediumship**, aimed at knowledge, the rare gift of individuals, and the **Dionysiac**, which is **collective**, for its own sake or for healing, highly infectious.
-- Their methods differ completely. Wine and dance have "no part whatever" in Apolline ecstasy.
-- Ecstatic prophecy is old in Asia and attached to Apollo's oracles there (Claros, Branchidae, Patara). Prophecy and madness are probably linked in the Indo-European root (*mantis*, *mainomai*).
+The Pythia is the clearest case. The god "entered into her and used her vocal organs as if they were his own", which is why the oracles speak in the first person. Dodds dismisses the theory of intoxicating vapours as a Hellenistic invention. The French excavations found no chasm and no gas, and chewing laurel does nothing, as one professor discovered when he tried it "in the interests of science". The trance was self-induced, like that of a modern medium. Plutarch reports a session that went wrong: the Pythia, who was unwilling, spoke in a hoarse voice "filled with a dumb and evil spirit", rushed screaming at the door and died a few days later. Dodds asks why the Greeks went on trusting Delphi even after it had backed Persia, and answers, "Because they could not do without believing in it." In a guilt-culture without "a Bible or a Church", Apollo was the reassuring voice that "knew the count of the sand grains".
 
-**The Pythia**
-- The god "entered into her and used her vocal organs as if they were his own", hence the first-person oracles.
-- **No vapours.** That theory is a Hellenistic invention; the French excavations found no chasm and no gas. Chewing laurel does nothing; one professor tried it "in the interests of science". The trance was self-induced, like a modern medium's.
-- Plutarch reports a session that went wrong: the Pythia, unwilling, spoke in a hoarse voice "filled with a dumb and evil spirit", rushed screaming at the door and died a few days later.
-- Why did the Greeks trust Delphi even after it backed Persia? "Because they could not do without believing in it." In a guilt-culture without "a Bible or a Church", Apollo was the reassuring voice that "knew the count of the sand grains".
-
-**Dionysus as cure**
-- Early Dionysiac ritual was **cathartic**. It gave an outlet to "infectious irrational impulses" that otherwise broke out as dancing mania.
-- "Apollo promised security... Dionysus offered freedom: 'Forget the difference, and you will find the identity.'"
-- He is ***Lusios***, "the Liberator", the god who lets you "**stop being yourself**" for a while. He is **democratic**, open even to slaves, while Apollo "moved only in the best society".
-- His appeal grew as the individual emerged from the old family solidarity and "found the unfamiliar burden of individual responsibility hard to bear".
-- The **Corybantes** used the same technique (Phrygian flute and drum) as therapy for anxiety. The patient's response to a particular god's tune was the diagnosis. Socrates may have taken part; Plato and Aristotle thought it worked.
+Dionysus, by contrast, offered a cure. Early Dionysiac ritual was cathartic, giving an outlet to "infectious irrational impulses" that would otherwise have broken out as dancing mania. "Apollo promised security... Dionysus offered freedom: 'Forget the difference, and you will find the identity.'" He is ***Lusios***, the Liberator, the god who lets a person stop being himself for a while. He is also democratic, open even to slaves, whereas Apollo "moved only in the best society". His appeal grew as the individual emerged from the old solidarity of the family and "found the unfamiliar burden of individual responsibility hard to bear". The **Corybantes** used the same technique of Phrygian flute and drum as a therapy for anxiety, and the patient's response to a particular god's tune served as the diagnosis. Socrates may have taken part, and Plato and Aristotle thought the treatment worked.
 
 ## 3. Maenadism (Dodds appendix I)
 
-- Were the maenads of the *Bacchae* real or a poet's fantasy? Real.
-  - Diodorus: in many Greek cities, women's companies gathered every second year, girls carrying the thyrsus.
-  - Plutarch tells of maenads stranded on Parnassus in a snowstorm who had to be rescued.
-- Parallels with ecstatic religion elsewhere:
-  - flute and drum, the "orgiastic instruments par excellence" (also used for Cybele and Rhea);
-  - **the head thrown back** ("flinging his long hair to the sky"), which is recorded in medieval dancing mania and in modern ecstatics;
-  - **snake-handling**: Dodds compares the Appalachian sects who take up serpents (Mark 16:18).
-- ***Sparagmos* and *omophagia***, tearing animals apart and eating them raw, are in the *Bacchae* "with a gusto which the modern reader has difficulty in sharing". Done first to the Theban cattle and then to Pentheus.
-- **Girard's reading** (*Violence and the Sacred* ch. 5): the bacchanal is a staged **sacrificial crisis**. Differences dissolve (men and women, men and beasts) until the mob converges on one victim. Dionysus is the god who organizes the lynching "from afar". Euripides comes close to revealing the "naked violence". See [[Girard's Scapegoat Mechanism: Sacrifice, Myth and the Gospels]].
+Dodds asks whether the maenads of the *Bacchae* were real or a poet's fantasy, and concludes that they were real. Diodorus reports that in many Greek cities companies of women gathered every second year, with girls carrying the thyrsus, and Plutarch tells of maenads stranded on Parnassus in a snowstorm who had to be rescued. There are parallels with ecstatic religion elsewhere. The flute and drum are the "orgiastic instruments par excellence", used for Cybele and Rhea as well. The head thrown back ("flinging his long hair to the sky") is recorded in medieval dancing mania and among modern ecstatics, and for the handling of snakes Dodds compares the Appalachian sects who take up serpents on the strength of Mark 16:18. *Sparagmos* and *omophagia*, the tearing apart of animals and the eating of them raw, appear in the *Bacchae* "with a gusto which the modern reader has difficulty in sharing", first with the Theban cattle and then with Pentheus.
+
+Girard reads the same scenes differently in the fifth chapter of *Violence and the Sacred*. For him the bacchanal is a staged **sacrificial crisis**, in which differences dissolve, between men and women and between men and beasts, until the mob converges on a single victim. Dionysus is the god who organizes the lynching "from afar", and Euripides comes close to revealing the "naked violence" behind it. See [[Girard's Scapegoat Mechanism: Sacrifice, Myth and the Gospels]].
 
 ## 4. The Greek Shamans (Dodds ch. 5)
 
-**What was new.** Not belief in survival (the Neolithic dead were fed), nor rewards and punishments (Eleusis promised favoured treatment already in the 7th century). What was new was **an occult self of divine origin, at odds with the body**. Earlier the *psyche* was simply the living self, "perfectly at home" in the body. That opposition "introduced into European culture... the interpretation we call puritanical".
+Dodds is precise about what was new in archaic Greek religion. It was not belief in survival, since the Neolithic dead were already given food, nor belief in rewards and punishments, since Eleusis promised favoured treatment as early as the seventh century. What was new was the idea of an occult self of divine origin, at odds with the body. Before this the *psyche* was simply the living self, "perfectly at home" in the body, and the new opposition "introduced into European culture... the interpretation we call puritanical".
 
-**Where it came from.** Dodds follows Meuli: contact with **Scythian and Thracian shamanism** once the Black Sea was opened (7th century). A shaman goes through a retreat of solitude and fasting, then can leave his body in trance. His soul travels to the spirit world, and he becomes healer, seer and poet.
+Following Meuli, Dodds traces the idea to contact with **Scythian and Thracian shamanism** once the Black Sea was opened in the seventh century. A shaman undergoes a retreat of solitude and fasting, after which he can leave his body in trance; his soul travels to the spirit world, and he becomes healer, seer and poet. Dodds finds a Greek series of such figures. Abaris rides an arrow from the far North, needs no food, banishes plagues and serves the "Hyperborean Apollo". Aristeas leaves his body as a bird, is seen in two places at once and reappears years later. Hermotimus wanders in spirit while his body lies at home, until his enemies burn the empty body. Epimenides, the Cretan quoted in Titus 1:12, sleeps fifty-seven years in the cave of Zeus, fasts, purifies Athens and claims past lives. Pythagoras remembers former lives, founds a religious order whose rule is shaped by the lives to come, and is identified with the Hyperborean Apollo. Empedocles proclaims, "I go about among you an immortal god, no longer a mortal", claims to stay the winds and raise the dead, and denounces marriage and meat. For Dodds he is "the last belated example" of the type, at once magician, naturalist, poet and healer, in whom these functions have not yet split apart. Orpheus himself is probably "a mythical shaman or prototype of shamans": a Thracian, a musician who charms animals, who descends to the underworld to recover a soul and lives on as a singing, oracular head.
 
-**The Greek series:**
-- **Abaris** rides an arrow from the far North, needs no food, banishes plagues, serves the "Hyperborean Apollo".
-- **Aristeas** leaves his body as a bird, is seen in two places at once, reappears years later.
-- **Hermotimus** wanders in spirit while his body lies at home; his enemies burn the empty body.
-- **Epimenides** sleeps 57 years in the cave of Zeus, fasts, purifies Athens, claims past lives. He is the Cretan quoted in Titus 1:12.
-- **Pythagoras** remembers former lives, founds a religious order whose rule is shaped by lives to come, is identified with the Hyperborean Apollo.
-- **Empedocles**: "I go about among you an immortal god, no longer a mortal". He claims to stay winds and raise the dead, and denounces marriage and meat. Dodds: "the last belated example" of the type, magician, naturalist, poet, healer at once, not yet split into separate functions.
-
-**Orpheus himself** is probably "a mythical shaman or prototype of shamans": Thracian, a musician who charms animals, descends to the underworld to recover a soul, and lives on as a singing, oracular head.
-
-**How puritanism came about:**
-- Trance and dreams sharpen the soul/body split; the shaman's retreat becomes *askesis*.
-- **Reincarnation** solved the archaic problem of divine justice. Once the individual is responsible only for his own acts, inherited guilt looks unjust. Punishment after death doesn't explain the suffering of the innocent. Rebirth does: no soul is innocent, all are paying for past lives.
-- So the body becomes **prison** or **tomb** (*sōma sēma*). "Pleasure is in all circumstances bad; for we came here to be punished" (old Pythagorean catechism).
-- **Purity rather than justice** becomes the way to salvation. Vegetarianism goes back less to transmigration than to "the ancient horror of spilt blood" ("shed no blood", the rule of Orpheus).
-- "Puritanism not only originated in Greece, but was carried by a Greek mind to its extreme theoretical limit."
-
-**Plato** (ch. 7) takes over the occult self as "daemon" (*Timaeus*). Late in life he wants the many kept healthy by a diet of edifying myths, "incantations".
+From these figures Dodds explains how Greek puritanism came about. Trance and dreams sharpen the split between soul and body, and the shaman's retreat becomes *askesis*. Reincarnation then solved the archaic problem of divine justice. Once the individual is held responsible only for his own acts, inherited guilt looks unjust, and punishment after death does not explain the suffering of the innocent. Rebirth does explain it, because on that view no soul is innocent and all are paying for past lives. The body accordingly becomes a prison or tomb (*sōma sēma*), and an old Pythagorean catechism teaches that "Pleasure is in all circumstances bad; for we came here to be punished". Purity, rather than justice, becomes the way to salvation. Vegetarianism goes back less to transmigration than to "the ancient horror of spilt blood", expressed in the Orphic rule "shed no blood". Dodds concludes that "Puritanism not only originated in Greece, but was carried by a Greek mind to its extreme theoretical limit." Plato (ch. 7) takes over the occult self as the "daemon" of the *Timaeus*, and late in life he wants the many to be kept healthy by a diet of edifying myths, which he calls "incantations".
 
 ## 5. Eliade's Correction
 
-Eliade (*Shamanism* ch. 11) accepts Dodds's general direction but draws a line:
-- **Bacchic ecstasy is not shamanic.** "The Dionysiac mystical current appears to have an entirely different structure." Possession and collective frenzy are not the shaman's lone flight.
-- **The Greek figures that look shamanic are all Apolline**, and come "from the North, from the land of the Hyperboreans, from Apollo's country of origin": Abaris, Aristeas, Hermotimus, Epimenides. Delphi itself, though, is "nothing shamanic".
-- **Orpheus**: the descent to bring back Eurydice, the healing, the music and animals, the oracular head (like the skulls of Yukagir shamans) all fit. But "nothing" in **Orphism** as a religion is shamanic, except perhaps the gold leaves that tell the dead the road to take, a sort of "book of the dead".
-- **Empedocles**: Kahn's objection. He never leaves his body, rides an arrow or appears in two places.
+Eliade, in the eleventh chapter of *Shamanism*, accepts Dodds's general direction but draws a firm line. Bacchic ecstasy, he argues, is not shamanic: "The Dionysiac mystical current appears to have an entirely different structure", since possession and collective frenzy are not the shaman's solitary flight. The Greek figures that do look shamanic are all Apolline. Abaris, Aristeas, Hermotimus and Epimenides come "from the North, from the land of the Hyperboreans, from Apollo's country of origin", although Delphi itself has "nothing shamanic" about it. In the case of Orpheus, the descent to bring back Eurydice, the healing, the music that charms animals and the oracular head, which resembles the skulls of Yukagir shamans, all fit the pattern. But "nothing" in Orphism as a religion is shamanic, except perhaps the gold leaves that tell the dead which road to take, a sort of "book of the dead". Eliade also cites Kahn's objection about Empedocles, who never leaves his body, rides an arrow or appears in two places.
 
-So, against Nietzsche, the "irrational" belonged to **Apollo** as much as to Dionysus, but in a different form: individual ecstasy and flight on one side, collective possession on the other.
+The upshot, against Nietzsche, is that the irrational belonged to Apollo as much as to Dionysus, but in a different form: individual ecstasy and flight on the one side, collective possession on the other.
 
 ## 6. Orpheus and Orphism
 
-**Guthrie's Orpheus** (1935, 2nd ed. 1952):
-- Orphism was a **way of life**, not just a cult. "There are many who join in a Dionysiac orgy, but few who carry out all that an Orphic thought necessary for the attainment of union with the god."
-- Three things: Orpheus was:
-  - the revealer of mysteries (*teletai*);
-  - the singer of the gods (*theologos*);
-  - the preacher of a way of life (purity, no meat, white clothes, no burial in wool).
-- **The gold leaves** (Thurii, Petelia): the soul tells Persephone "I too claim to be of your blessed race", "I have passed out of the sorrowful wheel", and is told "Happy and blessed one, thou shalt be god instead of mortal!"
-- **The dark side**: Plato's *Republic* 364 describes travelling Orpheus-initiators selling purifications "according to [whose] recipes they make their sacrifices", which free the living and the dead from punishment. "Orphism at its worst."
+W. K. C. Guthrie's *Orpheus and Greek Religion* (1935, second edition 1952) presented Orphism as a way of life and not merely a cult. "There are many who join in a Dionysiac orgy, but few who carry out all that an Orphic thought necessary for the attainment of union with the god." Orpheus, for Guthrie, was three things: the revealer of mysteries (*teletai*), the singer of the gods (*theologos*), and the preacher of a way of life marked by purity, abstinence from meat, white clothing and refusal of burial in wool. The gold leaves found at Thurii and Petelia show the soul telling Persephone "I too claim to be of your blessed race" and "I have passed out of the sorrowful wheel", and being told, "Happy and blessed one, thou shalt be god instead of mortal!" Orphism had a darker side too. In *Republic* 364 Plato describes travelling initiators of Orpheus who sell purifications "according to [whose] recipes they make their sacrifices", promising to free the living and the dead from punishment, and Guthrie calls this "Orphism at its worst."
 
-**The sceptical turn** (Linforth, 1941):
-- There was no Orphic **church** or **sect** in the Classical Age, only a "hubbub of books" (Plato) attributed to Orpheus.
-- Dodds: "I have lost a great deal of knowledge". The old edifice is "a house of dreams", "the unconscious projection... of certain unsatisfied religious longings characteristic of the late nineteenth and early twentieth centuries".
-- What remains certain, from some of these poems:
-  - the body is the soul's prison;
-  - vegetarianism;
-  - sin's consequences can be ritually washed away;
-  - probably transmigration.
-- **Orphic and Pythagorean** can't be cleanly separated. Ion of Chios thought Pythagoras wrote under Orpheus's name.
+Linforth's book of 1941 marked a sceptical turn. He argued that there was no Orphic church or sect in the Classical Age, only the "hubbub of books" attributed to Orpheus of which Plato speaks. Dodds accepted the lesson, writing, "I have lost a great deal of knowledge", and called the old edifice "a house of dreams", "the unconscious projection... of certain unsatisfied religious longings characteristic of the late nineteenth and early twentieth centuries". What remains certain, from some of the poems, is that the body is the soul's prison, that vegetarianism was practised, that the consequences of sin could be ritually washed away, and probably that souls transmigrate. Orphic and Pythagorean cannot be cleanly separated; Ion of Chios thought Pythagoras had written under the name of Orpheus.
 
-**Meisner on the theogonies:**
-- **Bricolage**: Orphic poems recombine traditional Hesiodic material with Near Eastern motifs that "stand out undigested", such as a cosmic egg and winged, many-headed gods.
-- **The Derveni papyrus** (4th century BC), found half-burnt in a Macedonian tomb, is our oldest Orphic text. A commentator allegorizes an Orphic poem in which Zeus **swallows** the phallus of Ouranos (or Protogonos) and re-creates the world from inside himself.
-- **The Rhapsodies**: Chronos produces the cosmic egg, out of which springs **Phanes** ("he who appears"), the first-born, double-sexed and winged. Zeus swallows Phanes and so contains all things: "Zeus the head, Zeus the middle, from Zeus are all things made".
-- **The Neoplatonists** (Proclus, Damascius) read the Rhapsodies as a map of their metaphysics, and Christian apologists (Athenagoras, Clement) read them literally to mock pagan gods. There are three "Orphisms": the ritual specialists, the compilers of poems, and the late interpreters. See [[Neoplatonism: Plotinus, Porphyry, Proclus]].
+Dwayne Meisner's study of the Orphic theogonies describes them as bricolage. The poems recombine traditional Hesiodic material with Near Eastern motifs that "stand out undigested", such as a cosmic egg and winged, many-headed gods. The oldest Orphic text is the Derveni papyrus of the fourth century BC, found half-burnt in a Macedonian tomb, in which a commentator allegorizes an Orphic poem where Zeus swallows the phallus of Ouranos (or of Protogonos) and re-creates the world from inside himself. In the later Rhapsodies Chronos produces the cosmic egg, from which springs Phanes ("he who appears"), the first-born, double-sexed and winged. Zeus swallows Phanes and so contains all things: "Zeus the head, Zeus the middle, from Zeus are all things made". The Neoplatonists Proclus and Damascius read the Rhapsodies as a map of their own metaphysics, while Christian apologists such as Athenagoras and Clement read them literally in order to mock the pagan gods. Meisner therefore distinguishes three "Orphisms": that of the ritual specialists, that of the compilers of poems, and that of the late interpreters. See [[Neoplatonism: Plotinus, Porphyry, Proclus]].
 
 ## 7. Dionysus and the Titans: Original Sin?
 
-**The myth.** Zeus's son Dionysus (Zagreus) is to rule. The Titans, faces whitened with gypsum, distract the infant with toys (a mirror, knucklebones, a top, apples), tear him apart, boil, roast and eat him. Zeus blasts them with lightning, and from their soot comes the human race: Titanic by nature, but with a portion of Dionysus in it. Athena saves the heart, and Dionysus is reborn.
+In the myth, Zeus's son Dionysus, also called Zagreus, is destined to rule. The Titans, their faces whitened with gypsum, distract the infant with toys (a mirror, knucklebones, a top and apples), tear him apart, boil and roast him and eat him. Zeus blasts them with lightning, and from their soot comes the human race, Titanic by nature but with a portion of Dionysus within it. Athena saves the heart, and Dionysus is reborn.
 
-**The interpretation** that we have a Titanic, wicked nature and a divine, Dionysiac spark, and must purify the one to free the other, is found clearly only in **Olympiodorus** (6th century AD), a Neoplatonist.
+The interpretation that human beings have a wicked Titanic nature and a divine Dionysiac spark, and must purify the one to free the other, is found clearly only in Olympiodorus, a Neoplatonist of the sixth century AD, and its date is disputed. Wilamowitz and Linforth hold that the anthropology is late, "an audacious conjecture" of Olympiodorus. Edmonds goes further and calls the idea of an Orphic original sin "a modern fabrication", read back through Christianity. Dodds cautiously defends an early date, on the grounds that the myth rests on archaic rituals of *sparagmos* and on the archaic belief in inherited guilt, and that Pindar, quoted in Plato's *Meno*, speaks of souls paying "the penalty of an ancient grief". Bernabé and Herrero trace the anthropology back to the Classical period but argue that what is inherited is "ancestral fault" in the traditional Greek sense, not a "proto-Christian" doctrine. Meisner simply reads the dismemberment as an episode in the succession myth, with Dionysus as the last king after Zeus.
 
-**The debate:**
-- **Wilamowitz and Linforth**: the anthropology is late, "an audacious conjecture" of Olympiodorus.
-- **Edmonds**: the idea of an "Orphic original sin" is "a modern fabrication", read back through Christianity.
-- **Dodds** cautiously defends an early date. The myth rests on archaic sparagmos ritual and the archaic belief in inherited guilt. Pindar (in Plato's *Meno*) speaks of souls paying "the penalty of an ancient grief".
-- **Bernabé and Herrero**: the anthropology goes back to the Classical period, and what's inherited is "ancestral fault" in the traditional Greek sense, not a "proto-Christian" doctrine.
-- **Meisner**: reads the dismemberment simply as an episode in the succession myth, Dionysus as the last king after Zeus.
-
-**Why it matters.** The 19th-century picture of Orphism as a "Greek Christianity" (a suffering, dying and rising god; original sin; salvation by initiation) mostly came from reading late Neoplatonic sources early, which is just what Dodds warned about. Girard's remark that the Orphic guilt reading "must have occurred under the influence of the Bible" points the same way. See [[Dionysus versus the Crucified: Girard's Reading of Nietzsche]].
+The debate matters because the nineteenth-century picture of Orphism as a "Greek Christianity", with a suffering, dying and rising god, original sin and salvation by initiation, came mostly from dating late Neoplatonic sources early, which is just what Dodds warned against. Girard's remark that the Orphic reading of guilt "must have occurred under the influence of the Bible" points the same way. See [[Dionysus versus the Crucified: Girard's Reading of Nietzsche]].
 
 ## 8. Eleusis
 
-- The **Homeric Hymn to Demeter**: Hades carries off Persephone. Demeter in grief withholds the harvest and nurses a prince at Eleusis, trying to make him immortal by fire. Zeus compromises: Persephone spends part of the year below.
-- The rites:
-  - **Lesser Mysteries** at Agra in spring, a preparation;
-  - **Greater Mysteries** in autumn: procession from Athens, fasting, drinking the *kykeon* (barley and mint), a night in the Telesterion, and a final "seeing" (*epopteia*).
-- **Secrecy** held remarkably well. Pausanias: "whoever has seen an initiation at Eleusis, or read the writings called Orphic, knows what I mean", and says no more.
-- **The promise** was a better lot after death, already in the Hymn: "Happy is he among men upon earth who has seen these mysteries".
-- **Not doctrine.** Aristotle: initiates don't *learn* something but *undergo* something.
-- **A cautionary source.** Wright's 1919 book is written for **Freemasons**. It opens by claiming there is "scarcely a single ceremony" in Masonry without its counterpart in the ancient mysteries, and that some Church Fathers boasted of being initiated. Its introduction adds that some say "the Mysteries died at last, only to live again in the ritual of the Church". This is the 19th-century esoteric theory of a continuous secret tradition. See [[Alchemy: Spiritual Art or Early Chemistry?]] for the same pattern with alchemy.
+The founding story of the Eleusinian Mysteries is told in the *Homeric Hymn to Demeter*. Hades carries off Persephone, and Demeter in her grief withholds the harvest and nurses a prince at Eleusis, trying to make him immortal by fire. Zeus arranges a compromise under which Persephone spends part of each year below. The rites had two stages. The Lesser Mysteries, held at Agra in spring, were a preparation. The Greater Mysteries in autumn involved a procession from Athens, fasting, the drinking of the *kykeon*, a mixture of barley and mint, a night in the Telesterion, and a final "seeing" (*epopteia*).
+
+The secrecy held remarkably well. Pausanias writes that "whoever has seen an initiation at Eleusis, or read the writings called Orphic, knows what I mean", and says no more. The promise was a better lot after death, already stated in the Hymn: "Happy is he among men upon earth who has seen these mysteries". What was given was not doctrine, for Aristotle says that initiates do not *learn* something but *undergo* something.
+
+Wright's book of 1919 is a source to be handled with caution, since it was written for Freemasons. It opens by claiming that there is "scarcely a single ceremony" in Masonry without its counterpart in the ancient mysteries, and that some Church Fathers boasted of having been initiated, and its introduction adds that some say "the Mysteries died at last, only to live again in the ritual of the Church". This is the nineteenth-century esoteric theory of a continuous secret tradition. See [[Alchemy: Spiritual Art or Early Chemistry?]] for the same pattern with alchemy.
 
 ## 9. The Return of the Irrational (Dodds ch. 8, appendix II)
 
-- In the Hellenistic and Roman period, rationalism lost its nerve. Astrology, magic, theurgy and mystery cults spread. Dodds's phrase is "**the fear of freedom**": a society that opens up every choice to the individual finds the freedom unbearable and flees back to fixed authority.
-- **Theurgy**: the *Chaldean Oracles* ("Julian the Theurgist", 2nd century AD) and Iamblichus. Magic for raising the soul:
-  - "sympathetic" stones and herbs placed inside statues to animate them;
-  - mediums "young and rather simple";
-  - apparitions of light.
-- Plotinus never practised it. Proclus did.
+In the Hellenistic and Roman periods, Dodds argues, rationalism lost its nerve, and astrology, magic, theurgy and mystery cults spread. His phrase for the cause is "the fear of freedom": a society that opens every choice to the individual finds the freedom unbearable and flees back to fixed authority. Theurgy, the magic of raising the soul, is found in the *Chaldean Oracles* of "Julian the Theurgist" in the second century AD and in Iamblichus. It used "sympathetic" stones and herbs placed inside statues to animate them, mediums who were "young and rather simple", and apparitions of light. Plotinus never practised it, but Proclus did.
 
 ## 10. Comparison: Three Kinds of Greek Ecstasy
+
+The three forms of ecstasy that emerge from Dodds and Eliade can be compared on five points.
 
 |                            | **Apolline** | **Dionysiac**                                  | **"shamanic"/Orphic** |
 | -------------------------- | --- | ---------------------------------------------- | --- |
@@ -170,21 +88,15 @@ So, against Nietzsche, the "irrational" belonged to **Apollo** as much as to Dio
 
 ## 11. Assessment
 
-*Mine.*
+The assessment is my own. Dodds is a corrective on two fronts: against the Enlightenment picture of Greeks who were all reason, and against Nietzsche's tidy contrast of Apollo as reason and Dionysus as frenzy, since ecstasy was Apolline too. The shift from shame to guilt and the need for assurance that came with it explain why oracles, purifications and mysteries thrived. These are real human needs, and the Gospel speaks to them, offering a forgiveness that does not depend on rituals bought from travelling priests and the assurance that "the hairs of your head are all numbered" (Matt 10:30), a verse Dodds himself sets beside Apollo's sand grains. The sceptical turn about Orphism is also a lesson in method. One should not build a "pagan Christianity" out of late sources, and the same caution applies to claims that the Eucharist or baptism were copied from the mysteries.
 
-**What's useful**
-- Dodds is a corrective on two fronts:
-  - against Enlightenment Greeks who were all reason;
-  - against Nietzsche's tidy Apollo (reason) versus Dionysus (frenzy). Ecstasy was Apolline too.
-- The **shame/guilt** shift and the **need for assurance** explain why oracles, purifications and mysteries thrived. These are real human needs that the Gospel speaks to: forgiveness that doesn't depend on rituals bought from travelling priests; "the hairs of your head are all numbered" (Matt 10:30), which Dodds himself sets next to Apollo's sand grains.
-- The **sceptical turn** about Orphism is a lesson in method. Don't build a "pagan Christianity" out of late sources. The same is true of claims that the Eucharist or baptism were copied from the mysteries.
+The Fathers differ from the Greek tradition at several points. The body as prison is exactly what Christianity rejects. The soul does not pre-exist or transmigrate, and the body is not a tomb but will rise; Gregory of Nyssa's *On the Soul and the Resurrection* and the condemnation of Origenist pre-existence in 553 both stand against the Orphic, Pythagorean and Platonic line (see [[On the Soul and the Resurrection]], [[Mind and Body: Dualism, Materialism, Emergence]]). Christian asceticism is therefore not Greek "puritanism". It does not purify a divine spark from a guilty body but heals the whole person, body included, which is meant for transfiguration (see [[The Virtues and the Eight Passions]], [[Theosis: Becoming by Grace What God Is by Nature]]).
 
-**Where the Fathers differ**
-- **Body as prison** is exactly what Christianity rejects. The soul doesn't pre-exist or transmigrate, and the body isn't a tomb but will rise. Nyssa's *On the Soul and the Resurrection* and the condemnation of Origenist pre-existence (553) both stand against the Orphic-Pythagorean-Platonic line. See [[On the Soul and the Resurrection]], [[Mind and Body: Dualism, Materialism, Emergence]].
-- So Christian **asceticism** isn't Greek "puritanism". It isn't purifying a divine spark from a guilty body, but healing the whole person, body included, which is meant for transfiguration. See [[The Virtues and the Eight Passions]], [[Theosis: Becoming by Grace What God Is by Nature]].
-- **Ancestral fault vs original guilt.** The Orthodox teaching of **ancestral sin** (we inherit mortality and corruption, not Adam's personal guilt) is closer to Greek "ancestral fault" than to the Augustinian picture often read into the Titan myth. But in Christianity the remedy is a person, the New Adam, not a ritual purification. See [[Ancestral Sin vs Original Sin]].
-- **Mystery and sacrament.** Christians used the word *mysterion* and the language of illumination and initiation, as the Fathers' mystagogical catecheses show. But the content is a historical event (Christ's death and resurrection), offered publicly to all, not secret for a few. The Orthodox approach to the Eucharist is "with fear of God and faith and love", not with a technique for inducing trance. See [[The Eucharist in Type and Fulfilment]].
-- **Possession.** The Fathers never questioned that the Pythia was possessed, as Dodds notes; they disagreed about by whom. Compare the slave girl with "a spirit of divination" (literally a "python spirit") whom Paul delivers at Philippi (Acts 16:16–18).
+The Titan myth raises the question of ancestral fault and original guilt. The Orthodox teaching of **ancestral sin**, on which we inherit mortality and corruption but not Adam's personal guilt, is closer to the Greek idea of ancestral fault than to the Augustinian picture often read into the myth. In Christianity, however, the remedy is a person, the New Adam, and not a ritual purification (see [[Ancestral Sin vs Original Sin]]). Christians did use the word *mysterion* and the language of illumination and initiation, as the Fathers' mystagogical catecheses show, but the content of their mystery is a historical event, Christ's death and resurrection, offered publicly to all and not kept secret for a few. The Orthodox approach to the Eucharist is "with fear of God and faith and love", not with a technique for inducing trance (see [[The Eucharist in Type and Fulfilment]]). Finally, as Dodds notes, the Fathers never questioned that the Pythia was possessed; they disagreed only about by whom. One may compare the slave girl with "a spirit of divination", literally a "python spirit", whom Paul delivers at Philippi (Acts 16:16–18).
+
+### Conclusion
+
+Dodds showed that Greek religion was far less rational than its admirers had supposed, and that its irrational elements were not all Dionysiac. Apollo had his own form of ecstasy in the mediumship of the Pythia, Dionysus offered collective release and healing, and a line of shamanic holy men, as Dodds and Eliade describe them, introduced the idea of a divine self imprisoned in a guilty body, from which Greek puritanism grew. Later scholarship has stripped away much of the old picture of Orphism, showing how far it depended on reading late Neoplatonic sources back into the classical period, and the same caution applies to theories that Christianity borrowed from the mysteries. Seen from the Orthodox side, the Greek search for assurance and purification was real, but the Christian answer differs in substance, affirming the body's resurrection, healing instead of escape, and a public mystery grounded in history.
 
 ## Related
 
