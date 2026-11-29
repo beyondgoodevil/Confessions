@@ -3,145 +3,97 @@ id: M-0351
 date: 2026-10-15
 title: "Girard's Scapegoat Mechanism: Sacrifice, Myth and the Gospels"
 tags: [philosophy, anthropology, theology, atonement, scripture]
-summary: "René Girard's theory of religion worked through his four main books: mimetic rivalry, the sacrificial crisis, the single victim who is first blamed and then made sacred, ritual and myth as memory of a founding murder, 'texts of persecution', and the claim that the Bible, and above all the Passion, reveals the mechanism from the victim's side; with the 'non-sacrificial' reading and its later revision, and an Orthodox assessment."
+summary: "René Girard's theory of religion, followed through his four main books. Mimetic rivalry produces a crisis that is resolved when a whole community turns on a single victim, who is first blamed and then made sacred; ritual and myth preserve the memory of that founding murder, told by the murderers. Girard argues that the Bible, and above all the Passion, tells the same story from the victim's side. The note also covers his early 'non-sacrificial' reading of the Cross and its later revision, and ends with an Orthodox assessment."
 source: "René Girard, Violence and the Sacred (1972; Johns Hopkins, 1977) ch. 1–11; Things Hidden since the Foundation of the World (1978; Stanford, 1987) Books I–II; The Scapegoat (1982; Johns Hopkins, 1986) ch. 1–15; I See Satan Fall like Lightning (1999; Orbis, 2001) ch. 1–14; Scripture KJV"
 aliases: [Scapegoat Mechanism, Mimetic Theory, Violence and the Sacred, Single Victim Mechanism, Girard on Sacrifice]
 ---
 
-"Things which have been kept secret from the foundation of the world" (Matt 13:35) is the verse Girard took for the title of his main book. His claim is that the secret is a murder: human culture began, and keeps itself going, by uniting against a victim, and the Gospels are the text that finally says so.
-
-This note is the theory. For how Girard reads Nietzsche against it, see [[Dionysus versus the Crucified: Girard's Reading of Nietzsche]]. For the psychology of desire behind it, see [[Mimetic Desire: Girard, Oughourlian and Lacan]].
+"Things which have been kept secret from the foundation of the world" (Matt 13:35) is the verse René Girard took for the title of his main book. The secret, he claims, is a murder. Human culture began, and keeps itself going, by uniting against a victim, and the Gospels are the text that finally says so. This note sets out the theory as it develops across Girard's four main books, *Violence and the Sacred* (1972), *Things Hidden since the Foundation of the World* (1978), *The Scapegoat* (1982) and *I See Satan Fall like Lightning* (1999), and ends with an assessment. Girard's reading of Nietzsche against the theory is treated in [[Dionysus versus the Crucified: Girard's Reading of Nietzsche]], and the psychology of desire behind it in [[Mimetic Desire: Girard, Oughourlian and Lacan]].
 
 ## 1. The Engine: Mimetic Rivalry
 
-- Humans imitate more than any other animal, and they imitate **desires**, not just gestures. If my model wants something, I learn to want it too. (Developed in detail in the desire note.)
-- Imitating someone's desire makes them my **rival**: two hands reach for the same object. The more we compete, the more alike we become. Girard calls the rivals **doubles**.
-- Rivalry is **contagious**. Others copy the conflict as well as the desire. Left alone it spreads into a war of all against all, an endless cycle of revenge.
-- **Primitive prohibitions make sense in this light** (*Things Hidden* I.1). Societies forbid imitation and treat twins, mirrors and resemblance as dangerous, nearly as dangerous as vengeance. The odd taboos are a way of preventing doubles.
-- Plato alone among philosophers feared mimesis, so he came close to the truth. But he never connected it with the **object** the rivals fight over.
+Girard's starting point is that human beings imitate more than any other animal, and that they imitate desires, not just gestures. If my model wants something, I learn to want it too (the psychology is developed in the note on mimetic desire). But imitating someone's desire turns that person into my rival, since two hands now reach for the same object. The more the two compete, the more alike they become, and Girard calls such rivals **doubles**. Rivalry is also contagious. Others copy the conflict as well as the desire, and if nothing checks it the conflict spreads into a war of all against all, an endless cycle of revenge.
 
-## 2. The Sacrificial Crisis (*Violence and the Sacred* ch. 2)
+Many primitive prohibitions make sense in this light (*Things Hidden* I.1). Societies forbid imitation and treat twins, mirrors and resemblance as dangerous, nearly as dangerous as vengeance itself, and their odd taboos are a way of preventing doubles. Among philosophers, Girard holds, Plato alone feared mimesis, and so he came close to the truth. But he never connected mimesis with the object over which the rivals fight.
 
-- Cultural order is a system of **differences**: rank, kinship, roles. Girard quotes Ulysses on "Degree" in Shakespeare's *Troilus and Cressida*: "Take but degree away... and, hark, what discord follows!"
-- In a mimetic crisis, differences collapse. Everyone becomes everyone's double. Greek tragedy shows it: Eteocles and Polynices, Oedipus against Creon against Tiresias, each accusing the other of what he does himself. Tragedy, unlike myth, makes the symmetry visible.
-- Myths remember crises as **plague**, flood, chaos, monsters, the mixing of man and beast, incest (the ultimate confusion of family roles), and twins.
-- **Sacrifice exists to prevent this.** "The sacrifice serves to protect the entire community from its own violence; it prompts the entire community to choose victims outside itself." The victim is a substitute for all, offered by all.
-- **Who can be sacrificed?** Those without a full social link to the community, so their death brings no revenge: prisoners, slaves, children, outsiders, the king (set apart above), animals.
-- **Judicial systems** do the same job more efficiently. They have "a monopoly on the means of revenge", so the last word is public and final. That only works while people believe in its transcendence.
+## 2. The Sacrificial Crisis
+
+Cultural order, Girard argues in the second chapter of *Violence and the Sacred*, is a system of differences: rank, kinship and roles. He quotes Ulysses on "Degree" in Shakespeare's *Troilus and Cressida*: "Take but degree away... and, hark, what discord follows!" In a mimetic crisis these differences collapse and everyone becomes everyone else's double. Greek tragedy shows the process. Eteocles and Polynices, or Oedipus, Creon and Tiresias, each accuse the other of what they themselves are doing, and tragedy, unlike myth, makes this symmetry visible. Myths remember such crises in disguised form, as plague, flood, chaos, monsters, the mixing of man and beast, incest (the ultimate confusion of family roles) and twins.
+
+Sacrifice exists to prevent this collapse. In Girard's words, "The sacrifice serves to protect the entire community from its own violence; it prompts the entire community to choose victims outside itself." The victim is a substitute for all, offered by all. It follows that the victim must be someone without a full social link to the community, so that the death brings no revenge: prisoners, slaves, children, outsiders, the king (who is set apart above the community), and animals. Judicial systems do the same job more efficiently. They hold "a monopoly on the means of revenge", so that the last word is public and final, but this works only as long as people believe in the system's transcendence.
 
 ## 3. The Single Victim Mechanism
 
-- At the height of the crisis, the "all against all" suddenly becomes "**all against one**".
-- Mimesis does the work. One accusation is copied, as the first stone is the hardest to throw and the second comes easier (*I See Satan* ch. 4). The whole community fixes on one victim and kills or expels them.
-- **The choice is arbitrary**, but the victim usually bears the **marks of a victim**: foreign, disabled, ugly, a king or a pauper, a woman in some cultures, a twin. Anyone set apart.
-- **And it works.** The community is suddenly at peace, united "unanimity minus one". Since the violence and the peace both seem to come from the victim, the victim is seen as the **cause** of both.
-- So comes the **double transference** (*I See Satan* ch. 5–6):
-  1. **Demonization**: the victim caused the crisis. They are guilty of parricide, incest, poisoning the wells.
-  2. **Divinization**: the victim brought the peace. They must be a god.
-- That is **the sacred**: violence experienced as coming from outside, both terrible and saving. The word *pharmakos* (the human scapegoat) is related to *pharmakon*, meaning both "poison" and "remedy".
-- **Girard's sharpest formula** (*Violence and the Sacred* ch. 1): "Because the victim is sacred, it is criminal to kill him, but the victim is sacred only because he is to be killed."
+At the height of the crisis something sudden happens: the war of "all against all" becomes "all against one". Mimesis does the work here too. A single accusation is copied, just as the first stone is the hardest to throw and the second comes easier (*I See Satan* ch. 4), and the whole community fixes on one victim and kills or expels him. The choice is arbitrary, but the victim usually bears what Girard calls the marks of a victim. He may be foreign, disabled or ugly, a king or a pauper, in some cultures a woman, or a twin; anyone, in short, who is set apart.
+
+And the mechanism works. The community is suddenly at peace, united in "unanimity minus one". Because both the violence and the peace seem to come from the victim, the victim is taken to be the cause of both, and this produces what Girard calls a **double transference** (*I See Satan* ch. 5–6). First comes demonisation: the victim caused the crisis, and is guilty of parricide, incest or poisoning the wells. Then comes divinisation: the victim brought the peace, and so must be a god.
+
+This is the origin of **the sacred**, violence experienced as coming from outside, both terrible and saving. The Greek word *pharmakos*, the human scapegoat, is related to *pharmakon*, which means both "poison" and "remedy". Girard's sharpest formulation comes in the first chapter of *Violence and the Sacred*: "Because the victim is sacred, it is criminal to kill him, but the victim is sacred only because he is to be killed."
 
 ## 4. Ritual, Myth and Institutions
 
-- **Ritual** re-enacts the founding event on purpose, to get its peace again: it repeats the crisis (festivals of disorder, mock battles, role reversals) and then the killing (sacrifice). Substitution lets an animal take the place of the original victim.
-- **Myth** is the founding murder **told by the murderers**. It keeps the elements of the event but hides what really happened. The victim is guilty; the god arranged it; or the murder is erased (*The Scapegoat* ch. 6–7):
-  - **Baldr**: everything swears not to harm him, the gods playfully throw things at him, the blind Hoehr is guided by Loki. A collective murder dressed as a game, with the blame on one person.
-  - **The Curetes**, who dance around the infant Zeus to "protect" him: a group circling a child, the same scene as the Titans circling the infant Dionysus, but with the violence turned into protection.
-  - **The Aztec sun-myth at Teotihuacan**: the gods "voluntarily" throw themselves into the fire. Girard: they speak with one voice to choose the second "volunteer".
-- The "**crimes of the gods**" (Zeus's affairs, etc.) are traces of the accusations once made against victims.
-- **Institutions** grow out of ritual (*Things Hidden* I.2):
-  - **sacred kingship**: the king is a victim whose execution is deferred, hence royal incest and ritual kingly murder in African kingdoms;
-  - **domestication**: every domesticated species has been a sacrificial victim;
-  - **funeral rites**: "The tomb is nothing but the first human monument to be raised over the surrogate victim";
-  - **marriage and exchange rules**.
-- **Hominization** (I.3): Girard guesses that the victim mechanism is what made humans human. Weapons removed animal restraints on fighting. The victim became the first "**transcendental signifier**", the first thing set apart and named. Language and symbolic thought begin there.
+Ritual, on this theory, deliberately re-enacts the founding event in order to recover its peace. It repeats first the crisis, in festivals of disorder, mock battles and reversals of role, and then the killing, in sacrifice. Substitution allows an animal to take the place of the original victim.
 
-## 5. Oedipus, Dionysus and the Greeks (*Violence and the Sacred* ch. 3, 5)
+Myth is the founding murder told by the murderers. It keeps the elements of the event but hides what really happened, either by making the victim guilty, by saying that the god arranged it, or by erasing the murder altogether (*The Scapegoat* ch. 6–7). Girard gives three examples. In the Norse myth of Baldr, everything swears not to harm him, the gods playfully throw things at him, and the blind Hoehr, guided by Loki, kills him: a collective murder dressed up as a game, with the blame placed on one person. The Curetes, who dance around the infant Zeus to "protect" him, form a group circling a child, which is the same scene as the Titans circling the infant Dionysus, except that the violence has been turned into protection. And in the Aztec sun-myth of Teotihuacan, the gods "voluntarily" throw themselves into the fire, though Girard notes that they speak with one voice to choose the second "volunteer". The "crimes of the gods", such as Zeus's affairs, are on this view traces of the accusations once made against victims.
 
-- **Oedipus**: Thebes has a plague. Oedipus, Creon and Tiresias accuse each other in symmetry. Then the crisis is put onto one person, who becomes "the parricide and incestuous one", the man who **abolished differences**. Expelled, he brings peace, and in *Oedipus at Colonus* he becomes a sacred protector. A *pharmakos* made a king and a king made a *pharmakos*.
-- Freud saw something real, but misread it. What's repressed is "not the desire for patricide or incest but the violence that lurked behind these all-too-visible motifs".
-- **The *Bacchae***: the Dionysian festival is a sacrificial crisis staged on purpose. Differences dissolve, men and beasts merge, and the maenads tear Pentheus apart as a beast. Dionysus is the god who runs the whole lynching "from afar".
-- Girard asks whether the role of women in the myth is itself a mythic displacement, sparing the men who were really responsible.
-- **Euripides** is close to exposing the mechanism. He shows the bacchanal as "pure frenzy, naked violence".
-- See [[Dionysus, Orpheus and the Mysteries: Dodds and the Irrational]].
+Institutions too grow out of ritual (*Things Hidden* I.2). Sacred kingship makes the king a victim whose execution is deferred, which explains royal incest and the ritual murder of kings in African kingdoms. Every domesticated species has been a sacrificial victim. Funeral rites have the same root: "The tomb is nothing but the first human monument to be raised over the surrogate victim". So do the rules of marriage and exchange. Girard even conjectures (I.3) that the victim mechanism is what made humans human. Weapons removed the restraints that limit fighting among animals, and the victim became the first "transcendental signifier", the first thing set apart and named. Language and symbolic thought begin there.
 
-## 6. Texts of Persecution (*The Scapegoat* ch. 1–2)
+## 5. Oedipus, Dionysus and the Greeks
 
-- **Guillaume de Machaut** (14th century): during the Black Death, Jews poisoned the rivers and were rightly massacred. We read this immediately as a **persecution text**: the violence was real, the accusation false, and the narrator shares the mob's illusion.
-- Four **stereotypes of persecution**:
-  1. a **crisis** (plague, social collapse)
-  2. **crimes** that erase differences (incest, bestiality, poisoning, sacrilege)
-  3. the **signs of a victim** (minority, deformity)
-  4. **violence**
-- Girard's bet: myths have the **same structure**. Oedipus has all four. If we read Machaut as a persecution text, we should read Oedipus the same way.
-- **Why can we see through Machaut but not myths?** Because Western culture has learned to read from the victim's side, a skill that came from the Bible. The end of witch-hunts roughly coincides with the first scientific revolution: people stopped looking for guilty humans behind plagues and began looking for natural causes (ch. 8).
-- "**Scapegoat**" has two senses:
-  - the ritual (Leviticus 16), where the goat bears the people's sins into the wilderness. Notably, the victim there is never human;
-  - the modern sense, an innocent blamed. The second meaning shows that the Bible has already done its work in us.
+Girard's chief Greek examples come in chapters 3 and 5 of *Violence and the Sacred*. In the story of Oedipus, Thebes is struck by plague, and Oedipus, Creon and Tiresias accuse each other symmetrically. The crisis is then loaded onto one person, who becomes "the parricide and incestuous one", the man who abolished differences. Expelled, he brings peace, and in *Oedipus at Colonus* he becomes a sacred protector of the land. He is a *pharmakos* made a king and a king made a *pharmakos*. Freud, Girard thinks, saw something real here but misread it. What is repressed is "not the desire for patricide or incest but the violence that lurked behind these all-too-visible motifs".
+
+Euripides' *Bacchae* presents the Dionysian festival as a sacrificial crisis staged on purpose. Differences dissolve, men and beasts merge, and the maenads tear Pentheus apart as though he were a beast. Dionysus is the god who directs the whole lynching "from afar". Girard asks whether the role given to women in the myth is itself a mythic displacement, sparing the men who were really responsible. Euripides comes close to exposing the mechanism, for he shows the bacchanal as "pure frenzy, naked violence". The Greek background is discussed further in [[Dionysus, Orpheus and the Mysteries: Dodds and the Irrational]].
+
+## 6. Texts of Persecution
+
+*The Scapegoat* opens (ch. 1–2) with the fourteenth-century poet Guillaume de Machaut, who reports that during the Black Death the Jews poisoned the rivers and were rightly massacred. Modern readers recognise this at once as a **persecution text**: the violence was real, the accusation false, and the narrator shares the mob's illusion. Girard identifies four stereotypes of persecution that such texts share:
+
+1. a crisis, such as plague or social collapse;
+2. crimes that erase differences, such as incest, bestiality, poisoning or sacrilege;
+3. the signs of a victim, such as belonging to a minority or being deformed;
+4. violence.
+
+His wager is that myths have the same structure. The story of Oedipus contains all four stereotypes, and if we read Machaut as a persecution text, we ought to read Oedipus in the same way. Why, then, can we see through Machaut but not through myths? Because, Girard answers, Western culture has learned to read from the victim's side, a skill that came from the Bible. He notes that the end of the witch-hunts roughly coincides with the first scientific revolution, when people stopped looking for guilty human beings behind plagues and began looking for natural causes (ch. 8).
+
+The word "scapegoat" itself has two senses. In the ritual of Leviticus 16, the goat bears the people's sins into the wilderness, and it is notable that the victim there is never human. In the modern sense, a scapegoat is an innocent person who is blamed. That the second meaning exists at all shows, for Girard, that the Bible has already done its work in us.
 
 ## 7. The Bible: Telling It from the Victim's Side
 
-- **Same structure, opposite meaning.** Biblical stories have the same crises and expulsions as myths, but they side with the victim.
-- **Cain and Abel.** Cain founds the first city after a murder (Gen 4:17). The founding murder is right there, but it is called a crime. "The voice of thy brother's blood crieth unto me" (Gen 4:10). God's sevenfold vengeance protects Cain: the first law against killing.
-- **Joseph** (*I See Satan* ch. 9; *Things Hidden* II.1) is a counter-Oedipus. Joseph is accused, by brothers and then by Potiphar's wife and the Egyptian crowd, and is innocent. Oedipus is accused and the myth agrees. Joseph forgives and saves.
-- **Job** is not about the problem of suffering in the abstract. He is the victim of his community, his "friends" speak for the crowd's verdict, and he refuses it: "I know that my redeemer liveth" (Job 19:25). In Girard's reading, his Redeemer is his **defender**.
-- **The Psalms** give the victim a voice for the first time: "They that hate me without a cause are more than the hairs of mine head" (Ps 69:4).
-- **The Suffering Servant**: "he was oppressed, and he was afflicted, yet he opened not his mouth: he is brought as a lamb to the slaughter" (Isa 53:7).
-- **The tenth commandment** goes to the root: "Thou shalt not covet... any thing that is thy neighbour's" (Exod 20:17). The Hebrew means simply "desire". The commandments against killing, adultery, theft and false witness all follow from the rivalrous desire this one forbids.
+Biblical stories, Girard argues, contain the same crises and expulsions as myths, but they side with the victim. The structure is the same and the meaning is opposite. Cain founds the first city after a murder (Gen 4:17), so the founding murder is right there in the text, but it is called a crime: "The voice of thy brother's blood crieth unto me" (Gen 4:10). God's sevenfold vengeance, which protects Cain, is the first law against killing.
+
+Joseph is a counter-Oedipus (*I See Satan* ch. 9; *Things Hidden* II.1). He is accused, first by his brothers and then by Potiphar's wife and the Egyptian crowd, and he is innocent. Oedipus is accused and the myth agrees with the accusers. Joseph forgives and saves. Job, in Girard's reading, is not about the problem of suffering in the abstract. He is the victim of his community, his "friends" voice the crowd's verdict, and he refuses it: "I know that my redeemer liveth" (Job 19:25). His Redeemer, on this reading, is his defender.
+
+The Psalms give the victim a voice for the first time: "They that hate me without a cause are more than the hairs of mine head" (Ps 69:4). So does the Suffering Servant of Isaiah: "he was oppressed, and he was afflicted, yet he opened not his mouth: he is brought as a lamb to the slaughter" (Isa 53:7). And the tenth commandment goes to the root of the matter: "Thou shalt not covet... any thing that is thy neighbour's" (Exod 20:17). The Hebrew word means simply "desire", and the commandments against killing, adultery, theft and false witness all follow from the rivalrous desire that this one forbids.
 
 ## 8. The Gospels and the Passion
 
-**The Passion is the complete mechanism, written down truthfully.**
-- **The crisis**: Jerusalem divided, Herod and Pilate enemies.
-- **The contagion**: the crowd that shouted "Hosanna" now shouts "Crucify him". Peter's denial is mimetic: by the fire he imitates the servants around him (*The Scapegoat* ch. 12).
-- **Unanimity**: even the disciples flee. "The same day Pilate and Herod were made friends together" (Luke 23:12): reconciliation through the victim.
-- **The political logic**, spoken aloud by Caiaphas: "it is expedient for us, that one man should die for the people, and that the whole nation perish not" (John 11:50).
-- **The verdict refused**: "They hated me without a cause" (John 15:25). And the most important line: "Father, forgive them; for they know not what they do" (Luke 23:34). This defines the persecutors' unconscious: they don't know what they are doing.
-- **What's different from myth**: the Resurrection makes a small minority **break from the crowd** and proclaim the victim innocent. In myth, unanimity holds; here it is broken.
+For Girard the Passion is the complete mechanism, written down truthfully. All its elements are present. There is a crisis, with Jerusalem divided and Herod and Pilate enemies. There is contagion: the crowd that shouted "Hosanna" now shouts "Crucify him", and Peter's denial is mimetic, since by the fire he imitates the servants around him (*The Scapegoat* ch. 12). There is unanimity, for even the disciples flee, and "The same day Pilate and Herod were made friends together" (Luke 23:12), a reconciliation achieved through the victim. Caiaphas even states the political logic aloud: "it is expedient for us, that one man should die for the people, and that the whole nation perish not" (John 11:50).
 
-**Satan and the powers**
-- **Satan** is the mimetic process itself (*I See Satan* ch. 3):
-  - he is the **accuser** (that is what the name means);
-  - he is "a murderer from the beginning... a liar, and the father of it" (John 8:44);
-  - his kingdom is founded on the murder and kept going by the lie that the victim was guilty.
-- "**How can Satan cast out Satan?**" (Mark 3:23). Girard takes it literally: the single victim mechanism is violence expelling violence. That is how disorder makes order, and why the kingdom of Satan stands, but only for a while (*The Scapegoat* ch. 14).
-- **The Gerasene demoniac** ("My name is Legion: for we are many", Mark 5:9) lives among tombs and cuts himself with stones, a self-lynching. The demons go into the swine, which rush over the cliff: the expulsion turned back on the mob (ch. 13).
-- **The Paraclete** is the "**advocate for the defence**", the opposite of the accuser (*The Scapegoat* ch. 15).
-- **Powers and principalities** are human institutions founded on a collective murder. They are real and authorized by God (Rom 13), but rooted in a false transcendence (*I See Satan* ch. 8).
-- **The Cross unmasks them**: "having spoiled principalities and powers, he made a shew of them openly, triumphing over them in it" (Col 2:15). Girard: "The powers are not put on display because they are defeated, but they are defeated because they are put on display."
-- **Satan duped by the Cross** (*I See Satan* ch. 11) is the patristic theme Girard rehabilitates. "Had they known it, they would not have crucified the Lord of glory" (1 Cor 2:8). Origen and the Greek Fathers, including Gregory of Nyssa's fish-hook image, say Satan was tricked into a killing that destroyed him. The West grew embarrassed by it as "magical thinking". Girard: it has an essential insight. Satan, thinking he was running one more lynching, set off the one that would reveal all the others.
+What the Gospels add is the refusal of the verdict. "They hated me without a cause" (John 15:25). The most important line is "Father, forgive them; for they know not what they do" (Luke 23:34), which defines the persecutors' unconscious: they do not know what they are doing. And the decisive difference from myth is the Resurrection, which leads a small minority to break from the crowd and proclaim the victim innocent. In myth unanimity holds; here it is broken.
+
+Girard reads the New Testament language of Satan and the powers in the same light. Satan is the mimetic process itself (*I See Satan* ch. 3). He is the accuser, which is what his name means; he is "a murderer from the beginning... a liar, and the father of it" (John 8:44); and his kingdom is founded on the murder and kept going by the lie that the victim was guilty. Girard takes literally the question "How can Satan cast out Satan?" (Mark 3:23). The single victim mechanism is violence expelling violence. That is how disorder produces order, and why the kingdom of Satan stands, though only for a while (*The Scapegoat* ch. 14).
+
+The Gerasene demoniac, who says "My name is Legion: for we are many" (Mark 5:9), lives among the tombs and cuts himself with stones, in a kind of self-lynching. When the demons go into the swine, which rush over the cliff, the expulsion is turned back on the mob (ch. 13). Against the accuser stands the Paraclete, the "advocate for the defence" (*The Scapegoat* ch. 15). The powers and principalities are human institutions founded on a collective murder. They are real and authorised by God (Rom 13), but rooted in a false transcendence (*I See Satan* ch. 8). The Cross unmasks them: "having spoiled principalities and powers, he made a shew of them openly, triumphing over them in it" (Col 2:15). As Girard puts it, "The powers are not put on display because they are defeated, but they are defeated because they are put on display."
+
+Girard also rehabilitates the patristic theme of Satan duped by the Cross (*I See Satan* ch. 11). "Had they known it, they would not have crucified the Lord of glory" (1 Cor 2:8). Origen and the Greek Fathers, including Gregory of Nyssa with his image of the fish-hook, say that Satan was tricked into a killing that destroyed him. The West grew embarrassed by this as "magical thinking", but Girard thinks it holds an essential insight. Satan, believing that he was running one more lynching, set off the one that would reveal all the others.
 
 ## 9. Christ: the Non-Sacrificial Reading and Its Revision
 
-- ***Things Hidden* (1978), II.2–3**: Girard's early claim.
-  - The Gospels never call Jesus's death a sacrifice. Jesus quotes Hosea: "I will have mercy, and not sacrifice" (Matt 9:13).
-  - The "**sacrificial reading**" (the Father demanding the Son's death to satisfy his honour) belongs to Hebrews and medieval theology. It has rebuilt the old sacred on top of the Gospel. Historical **Christendom** depends on it.
-  - **The judgement of Solomon** (1 Kgs 3): the bad mother accepts the sacrifice ("divide it"); the true mother gives up her claim so the child may live. Christ is the true mother, giving himself not as a victim the Father demands but to stop the cycle.
-  - **The apocalypse**: Jesus's warnings about wars and catastrophes are about violence men bring on themselves, not God's wrath. With the sacrificial safety valve gone, violence will either be renounced or escalate. Nuclear weapons make this literal.
-- **The revision**: later (in essays and interviews from the 1990s on) Girard said he was wrong to reject the word "sacrifice" and to scapegoat Hebrews. There are two kinds of sacrifice:
-  - sacrificing **the other** (archaic religion);
-  - sacrificing **oneself** for the other (Christ, and Solomon's true mother).
-  - The Cross is the second kind, done to end the first.
-- **The divinity of Christ** (*Things Hidden* II.2): Christ is not God because he was killed (that would be the mythic pattern). He is the only one who could reveal the mechanism, because it never had a hold on him. The **virgin birth** says the same: he did not come out of the mimetic order.
-- **John's Logos vs Heraclitus's Logos** (II.4):
-  - Heraclitus: "War is the father of all". A Logos of violence, order through strife.
-  - John: "He came unto his own, and his own received him not" (John 1:11). A **Logos expelled**, a Logos of love.
-  - Philosophy, including Heidegger, has never been able to tell them apart. Compare [[John's Gospel and Greek Philosophy]].
+In *Things Hidden* (II.2–3) Girard argued that the Gospels never call Jesus's death a sacrifice. Jesus quotes Hosea: "I will have mercy, and not sacrifice" (Matt 9:13). The "sacrificial reading", in which the Father demands the Son's death to satisfy his honour, belongs on this account to Hebrews and to medieval theology. It rebuilt the old sacred on top of the Gospel, and historical Christendom depends on it. Girard illustrated the alternative with the judgement of Solomon (1 Kgs 3). The bad mother accepts the sacrifice and says "divide it"; the true mother gives up her claim so that the child may live. Christ is the true mother, giving himself not as a victim the Father demands but in order to stop the cycle. Jesus's warnings about wars and catastrophes, in the same reading, concern the violence that men bring on themselves, not the wrath of God. With the sacrificial safety valve gone, violence will either be renounced or escalate, and nuclear weapons make this literal.
+
+Later, in essays and interviews from the 1990s on, Girard said that he had been wrong to reject the word "sacrifice" and to make a scapegoat of Hebrews. There are, he now held, two kinds of sacrifice: the sacrifice of the other, which belongs to archaic religion, and the sacrifice of oneself for the other, which is Christ's and that of Solomon's true mother. The Cross is the second kind, undertaken to end the first.
+
+Girard draws two further conclusions about Christ in *Things Hidden* (II.2). Christ is not God because he was killed, since that would be the mythic pattern. He is the only one who could reveal the mechanism, because it never had a hold on him, and the virgin birth says the same thing: he did not come out of the mimetic order. Girard also contrasts the Logos of John with the Logos of Heraclitus (II.4). Heraclitus said "War is the father of all", which makes his Logos one of violence, order through strife. John says of the Word, "He came unto his own, and his own received him not" (John 1:11), which describes a Logos expelled, a Logos of love. Philosophy, Heidegger included, has never been able to tell the two apart (compare [[John's Gospel and Greek Philosophy]]).
 
 ## 10. Our World: The Concern for Victims
 
-- **Modern concern for victims** (*I See Satan* ch. 13) is a Christian product:
-  - hospitals, which begin as charitable houses;
-  - human rights;
-  - even political correctness.
-  - We can still hate victims, but we can't worship them.
-- The danger is that it becomes a new weapon: "**victim power**". People accuse others of persecution in order to persecute them. Paul: "thou that judgest doest the same things" (Rom 2:1).
-- **Two Nietzschean legacies** (ch. 14):
-  - Nietzsche saw that Dionysus and the Passion are the same kind of violence. He then chose Dionysus, and Girard thinks it broke him.
-  - Hitler's attempt to abolish the concern for victims by force ended in failure.
-  - The **deconstructionist** inheritance (Derrida's *pharmakon* essay) makes the opposite mistake: it sees the double meaning everywhere and refuses to say that the victim is innocent.
+The modern concern for victims is, for Girard, a Christian product (*I See Satan* ch. 13). Hospitals, which began as charitable houses, human rights, and even political correctness all derive from it. We can still hate victims, but we can no longer worship them. The danger is that the concern becomes a new weapon, "victim power", in which people accuse others of persecution in order to persecute them. Paul had already seen this: "thou that judgest doest the same things" (Rom 2:1).
+
+Girard also traces two legacies of Nietzsche (ch. 14). Nietzsche saw that Dionysus and the Passion involve the same kind of violence, and then chose Dionysus, a choice that Girard thinks broke him. Hitler's attempt to abolish the concern for victims by force ended in failure. The deconstructionist inheritance, represented by Derrida's essay on the *pharmakon*, makes the opposite mistake: it sees the double meaning everywhere and refuses to say that the victim is innocent.
 
 ## 11. The Four Books at a Glance
+
+The development of the theory can be summarised book by book.
 
 | book                             | main contribution |
 | -------------------------------- | --- |
@@ -150,24 +102,19 @@ This note is the theory. For how Girard reads Nietzsche against it, see [[Dionys
 | *The Scapegoat* (1982)           | persecution texts and stereotypes, myths as persecution texts, close readings of the Passion, Peter, the Baptist, Gerasa |
 | *I See Satan* (1999)             | the mimetic cycle and Satan, Apollonius of Tyana's lynching as a counter-Gospel, the triumph of the Cross, the modern concern for victims |
 
-**Apollonius of Tyana** is Girard's best illustration (*I See Satan* ch. 4). In Philostratus, the pagan wonder-worker stops a plague at Ephesus by getting the crowd to stone a beggar. When they uncover the body, it is a demonic dog, and a statue of Heracles the Averter is set up on the spot. Put this beside John 8 ("He that is without sin among you, let him first cast a stone at her") and you have the difference between pagan miracle and Gospel.
+Girard's best single illustration is the story of Apollonius of Tyana (*I See Satan* ch. 4). In Philostratus' account, the pagan wonder-worker stops a plague at Ephesus by getting the crowd to stone a beggar. When the body is uncovered it turns out to be a demonic dog, and a statue of Heracles the Averter is set up on the spot. Placed beside John 8, "He that is without sin among you, let him first cast a stone at her", the story shows the difference between a pagan miracle and the Gospel.
 
 ## 12. Assessment
 
-*Mine.*
+Much of Girard's case seems to me convincing. The argument from persecution texts is strong: we do read Machaut as Girard says, and it is genuinely hard to say why Oedipus deserves a different reading. The theory also makes the distinctiveness of the Bible visible without special pleading, in the contrasts between Cain and Romulus, Joseph and Oedipus, Job and his comforters, and the Passion and Apollonius. Girard gives back their weight to Satan as accuser and liar, to the unmasking of the powers and to the patristic theme of the devil deceived. The modern West had largely lost these, while the Orthodox liturgy never did ("by death He trampled down death"). The theory also explains much of the moral psychology of the Fathers: envy as the root of murder ("through envy of the devil came death into the world", Wisdom 2:24), the danger of judging, and the behaviour of crowds (see [[The Virtues and the Eight Passions]]). Finally, the revised account of sacrifice, self-offering set against the sacrifice of the other, fits the Orthodox liturgy well: "Thou art he that offereth and is offered" (the priest's prayer at the Cherubic Hymn). Christ is priest and victim freely, and no crowd seizes him without his consent: "No man taketh it from me, but I lay it down of myself" (John 10:18).
 
-**What's convincing**
-- The **persecution text** argument is strong. We do read Machaut as Girard says, and it really is hard to say why Oedipus deserves a different reading.
-- It makes the Bible's distinctiveness visible without special pleading: Cain vs Romulus, Joseph vs Oedipus, Job vs his comforters, the Passion vs Apollonius.
-- **Satan as accuser and liar, the powers unmasked, the patristic deception of the devil**: Girard gives these back their weight. The modern West had largely lost them, while the Orthodox liturgy never did ("by death He trampled down death").
-- It explains much of the moral psychology of the Fathers: **envy** as the root of murder ("through envy of the devil came death into the world", Wisdom 2:24); the danger of judging; crowds. See [[The Virtues and the Eight Passions]].
-- The **revised** account of sacrifice (self-offering against sacrifice of the other) fits Orthodox liturgy well: "Thou art he that offereth and is offered" (priest's prayer at the Cherubic Hymn). Christ is priest and victim freely; no crowd seizes him without his consent: "No man taketh it from me, but I lay it down of myself" (John 10:18).
+There are also reasons for caution. The theory is a hypothesis about everything. A single founding mechanism behind all religion, kingship, domestication and language is very hard to test, and anthropologists have mostly not accepted it, although the parts that concern the reading of the Bible stand without the full prehistory. The early anti-sacrificial reading was wrong, as Girard himself admitted. Hebrews and the Passover lamb ("Christ our passover is sacrificed for us", 1 Cor 5:7) are not later corruptions. But Orthodoxy never held the Anselmian picture of a Father appeased by the Son's death, which is what Girard was really attacking (see [[Recapitulation Doctrine vs PSA]] and [[Why Jesus' Death and Resurrection Had to Be So Violent]]).
 
-**Where to be careful**
-- **It's a hypothesis about everything.** One founding mechanism behind all religion, kingship, domestication and language is very hard to test, and anthropologists have mostly not accepted it. The Bible-reading parts stand without the full prehistory.
-- **The early anti-sacrificial reading** was wrong, as Girard admitted. Hebrews and the Passover lamb ("Christ our passover is sacrificed for us", 1 Cor 5:7) are not later corruptions. But Orthodoxy also never had the Anselmian "Father appeased by the Son's death" Girard was really attacking. See [[Recapitulation Doctrine vs PSA]], [[Why Jesus' Death and Resurrection Had to Be So Violent]].
-- **Revelation isn't the whole of salvation.** If the Cross mainly **exposes** violence, Christ risks becoming a teacher of anthropology. For the Fathers the problem is also **death and corruption**, which must be destroyed from inside by the incarnate God who rises. The Resurrection in Girard does real work (it breaks the crowd's unanimity), but it has to be more than that. See [[Death and Corruptibility as Privations of Life and the Ability to Sin]].
-- **Christian anti-Judaism**: Girard is clear that the Passion accuses **all** humanity, not "the Jews". The persecution of Jews is exactly a case of Christians falling back into myth.
+Revelation, moreover, is not the whole of salvation. If the Cross mainly exposes violence, Christ risks becoming a teacher of anthropology. For the Fathers the problem is also death and corruption, which must be destroyed from within by the incarnate God who rises. The Resurrection does real work in Girard's account, since it breaks the crowd's unanimity, but it has to be more than that (see [[Death and Corruptibility as Privations of Life and the Ability to Sin]]). On Christian anti-Judaism, finally, Girard is clear that the Passion accuses all humanity, not "the Jews", and that the persecution of Jews is precisely a case of Christians falling back into myth.
+
+### Conclusion
+
+Girard's theory begins with mimetic desire, which breeds rivalry, crisis and the collapse of differences, and it finds the resolution in a community's unanimous turn against a single victim, who is then blamed for the disorder and revered for the peace. Ritual repeats that event, myth tells it from the murderers' side, and institutions from kingship to funeral rites grow out of it. The Bible, in Girard's reading, tells the same story from the victim's side, and the Passion exposes the mechanism completely, breaking the crowd's unanimity through the Resurrection. His early rejection of sacrificial language gave way to a distinction between sacrificing the other and offering oneself. The persecution-text argument and the recovery of patristic themes are the theory's strengths, while its claims about all of prehistory, and its tendency to reduce salvation to revelation, call for caution.
 
 ## Related
 
