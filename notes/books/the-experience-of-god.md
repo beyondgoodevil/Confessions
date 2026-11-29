@@ -3,136 +3,83 @@ id: B-0041
 date: 2026-10-14
 title: The Experience of God
 tags: [philosophy, apologetics, metaphysics, theology]
-summary: Hart's argument that both new atheists and many believers are talking about the wrong "God". God is not a being among beings but the source of being, consciousness and bliss (Sanskrit sat, chit, ananda). Contingency, the irreducibility of mind, and the desire for the transcendentals each point to God, and to the same God in all the great traditions.
+summary: "Hart argues that both the New Atheists and many believers are talking about the wrong 'God'. God is not a being among beings but the source of being, consciousness and bliss (the Sanskrit sat, chit and ananda). The contingency of things, the irreducibility of mind and the desire for the transcendentals each point to God, and to the same God in all the great traditions."
 author: David Bentley Hart
 source: "David Bentley Hart, The Experience of God: Being, Consciousness, Bliss (Yale, 2013)"
 aliases: ["David Bentley Hart: The Experience of God", Being Consciousness Bliss, Hart]
 ---
 
-Not a set of proofs, more a clearing of the ground. Hart's complaint: in current debates "God" usually means a very big, very clever being inside the universe or just outside it, a "demiurge". Atheists reject that God, and they're right to. But it isn't the God of classical theism in any tradition, Christian, Jewish, Muslim, Hindu or Sikh.
+David Bentley Hart's book is not a set of proofs so much as a clearing of the ground. His complaint is that in current debates "God" usually means a very big, very clever being inside the universe or just outside it, a "demiurge". Atheists reject that God, and they are right to. But it is not the God of classical theism in any tradition, whether Christian, Jewish, Muslim, Hindu or Sikh.
 
-- The scholastic distinction between treatises *de Deo uno* ("on the one God", known to many faiths and philosophies) and *de Deo trino* ("on the Trinitarian God"). This book is *de Deo uno*.
-- "The God of faith and the God of the philosophers are in many crucial respects recognisably one and the same." Hart calls his perspective broadly "Platonic": there's a point "where reason and revelation are one and the same".
-- His own position: the "**metaphysics of eminence**": lower realities are contained "more eminently" in higher ones, and the higher are participated in by the lower.
+The scholastics distinguished treatises *de Deo uno* ("on the one God"), whose subject is known to many faiths and philosophies, from treatises *de Deo trino* ("on the Trinitarian God"), and this book is *de Deo uno*. Hart holds that "The God of faith and the God of the philosophers are in many crucial respects recognisably one and the same." He calls his perspective broadly "Platonic", since there is a point "where reason and revelation are one and the same". His own position is a "**metaphysics of eminence**", on which lower realities are contained "more eminently" in higher ones, and the higher are participated in by the lower.
 
-## Structure
-
-| Part      | Chapters |
-| --------- | --- |
-| **One**   | 1. "God" Is Not a Proper Name; 2. Pictures of the World |
-| **Two**   | 3. Being (*sat*); 4. Consciousness (*chit*); 5. Bliss (*ananda*) |
-| **Three** | 6. Conclusion: Being, Consciousness, Bliss; Epilogue: Concerning Rhetoric |
-
-- The three middle chapters borrow the Vedantic triad for the absolute, *sat-chit-ananda*: a venerable Indian definition of the Godhead (Upanishads), and an elegant summary of definitions of God in many traditions. Each names a mystery that "resolutely resists" reduction to nature.
-- *Sat-chit-ananda* is both a metaphysical account of God and a **phenomenology of the human encounter** with God.
+The book has three parts. Part One contains two chapters, *"God" Is Not a Proper Name* and *Pictures of the World*. Part Two contains the three central chapters, on Being (*sat*), Consciousness (*chit*) and Bliss (*ananda*). Part Three is a concluding chapter, "Being, Consciousness, Bliss", with an epilogue "Concerning Rhetoric". The central chapters borrow the Vedantic triad for the absolute, *sat-chit-ananda*, a venerable Indian definition of the Godhead going back to the Upanishads and an elegant summary of the definitions of God in many traditions. Each term names a mystery that "resolutely resists" reduction to nature. *Sat-chit-ananda* is at once a metaphysical account of God and a **phenomenology of the human encounter** with God.
 
 ## 1. "God" Is Not a Proper Name
 
-- Hart is "more than willing to acknowledge that the God described by the new atheists definitely does not exist": "an altogether painless concession".
-- "God" is not a proper name. Most languages write it with a capital as if it were, "which it is not". Gods (devas, angels, Olympians) are "much nearer to man than to God".
-- God isn't one more thing in the inventory of reality, however large. He is the **source and ground** of all things: "being itself", infinite, simple, not one item among others. He's "beyond being" if being means the totality of finite things, and "being itself" as their source.
-- The New Atheists' God, and the God of **intelligent design**, is a **demiurge**: a craftsman who works on material already there, one cause among causes. Disproving him doesn't touch classical theism.
-    - ID makes the same mistake as Hawking: "the universe can create itself from nothing" only seems relevant to God because design arguments already treat God as a cosmic engineer.
-    - Dawkins's "who designed the designer?" only works against a demiurge. It doesn't apply to what is uncaused because it's not a composite thing at all.
-    - Dawkins thought Aquinas's First Way was about **local motion** (movement in space), not the movement from potency to act.
-- The Euthyphro dilemma is usually given "in badly garbled form": it assumes God is a being alongside the Good.
-- Atheism and fundamentalism share the same small picture. Reading the Bible as a science textbook is absurd, "no more absurd than thinking that 'science shows that God does not exist'", and it's not how the ancient or medieval Church read it.
-- Naturalism is a metaphysical (extra-natural) conclusion that "neither reason nor experience legitimately warrants". The one thing it can't explain is **nature's very existence**.
+Hart is "more than willing to acknowledge that the God described by the new atheists definitely does not exist", which he calls "an altogether painless concession". "God" is not a proper name. Most languages write it with a capital as if it were, "which it is not", and the gods, whether devas, angels or Olympians, are "much nearer to man than to God". God is not one more thing in the inventory of reality, however large. He is the **source and ground** of all things, "being itself", infinite and simple, not one item among others. He is "beyond being" if being means the totality of finite things, and "being itself" as their source.
+
+The God of the New Atheists, and equally the God of **intelligent design**, is a **demiurge**, a craftsman who works on material already there, one cause among other causes. Disproving him does not touch classical theism. Intelligent design makes the same mistake as Hawking, whose claim that "the universe can create itself from nothing" seems relevant to God only because design arguments already treat God as a cosmic engineer. Dawkins's question "who designed the designer?" works only against a demiurge, and does not apply to what is uncaused because it is not a composite thing at all. Dawkins also thought that Aquinas's First Way was about **local motion**, movement in space, and not about the movement from potency to act. The Euthyphro dilemma is likewise usually given "in badly garbled form", since it assumes that God is a being alongside the Good.
+
+Atheism and fundamentalism, on Hart's view, share the same small picture. Reading the Bible as a science textbook is absurd, but "no more absurd than thinking that 'science shows that God does not exist'", and it is not how the ancient or medieval Church read Scripture. Naturalism is a metaphysical, and so extra-natural, conclusion that "neither reason nor experience legitimately warrants", and the one thing it cannot explain is **nature's very existence**.
 
 ## 2. Pictures of the World
 
-- **Naturalism** isn't a scientific result but a **metaphysical picture**: that the physical order is all there is, and is self-explanatory.
-    - Weaker answers often win "simply because they are in keeping with the prejudices of the age".
-    - Materialism prevailed not because science needs it but "because it determines in advance which problems of interpretation we can all safely avoid confronting".
-- The **mechanical** picture of nature (17th century) took out formal and final causes. Since then it has been assumed, not proved.
-    - The old picture combined Dennett's "**cranes**" (causes from below) and "**skyhooks**" (causes from above). Modern method dropped skyhooks for practical, not logical, reasons.
-    - Modern method excludes **emergent** properties in the strong sense: everything must reduce "geometrically" to its ingredients.
-- Science, by its method, studies how things behave, not why anything exists. It can't settle the question.
-    - The sciences are "**commendably fragmentary**": their glory is their focus on the particular, which makes them "utterly inconsequential" for many important questions.
-    - Neither the Newtonian nor the quantum level of reality explains the other, or itself.
-    - Simpson (all definitions of humanity before 1859 are worthless) and Atkins (science "has never encountered a barrier") are "self-parodying".
-- "To know anything is already, however faintly, to know the act of God", both in the thing and in the self.
+**Naturalism** is not a scientific result but a **metaphysical picture**, according to which the physical order is all there is and explains itself. Weaker answers often win "simply because they are in keeping with the prejudices of the age", and materialism prevailed not because science needs it but "because it determines in advance which problems of interpretation we can all safely avoid confronting".
+
+The **mechanical** picture of nature that arose in the seventeenth century removed formal and final causes, and since then it has been assumed, not proved. The older picture combined what Dennett calls "**cranes**", causes working from below, with "**skyhooks**", causes working from above. Modern method dropped the skyhooks for practical, not logical, reasons, and it excludes **emergent** properties in the strong sense, since everything must reduce "geometrically" to its ingredients.
+
+Science, by its method, studies how things behave, not why anything exists, and so it cannot settle the question of God. The sciences are "**commendably fragmentary**". Their glory is their focus on the particular, which also makes them "utterly inconsequential" for many important questions. Neither the Newtonian nor the quantum level of reality explains the other, or itself. Simpson's claim that all definitions of humanity before 1859 are worthless, and Atkins's that science "has never encountered a barrier", are in Hart's word "self-parodying". Against them he holds that "To know anything is already, however faintly, to know the act of God", both in the thing known and in the self that knows.
 
 ## 3. Being (Sat)
 
-- **Wonder**: as a child you sense, without concepts, the miracle that anything exists. Angelus Silesius: "the rose is without 'why'; it blooms because it blooms." There's nothing particular to hold on to in this experience, because its object is "the pure eventuality of the world as such".
-- **The question of existence**: why is there anything at all? Every physical thing is **contingent**: it doesn't account for its own existence.
-- The ultimate explanation can't be another contingent thing, or a law (laws describe how things behave; they don't make anything exist), or a "quantum vacuum" (which is still something).
-    - The **"pleonastic fallacy"**: believing an absolute qualitative difference (nothing → something; matter → mind) can be crossed by many tiny quantitative steps. It can't.
-    - **Against the "empty world" argument** (that nothingness is just one of infinitely many possible worlds, so unlikely): an empty world isn't **nothing**, just an existing thing without qualities. "Fundamental and incorrigible conceptual confusion."
-- So reality depends on what is not contingent: **being itself**, which gives existence without receiving it. That is what the traditions mean by God.
-    - **Avicenna**: even with an eternal cosmos, all contingent things depend on one uncaused cause with "necessary being of itself" (*wajib al-wujud bi-dhatihi*).
-    - God's necessity must be **logical**, not just metaphysical: something that explains everything else without needing explanation.
-    - God is creator "not as the first temporal agent in cosmic history" (that would make Him just the first **secondary** cause) but as "the eternal reality in which all things live, and move, and have their being", "the **actuality of all actualities**".
-- The Thomistic **real distinction** between essence and existence: what a thing *is* doesn't include *that* it is. See [[The Leibnizian Cosmological Argument]].
-- **Divine simplicity**: God has no parts or distinct properties, not even a distinction of essence and existence. The more real attributes a creature shares, the fuller its participation in actuality.
-- **Against Plantinga's modal ontological argument**: it treats God as "a being" with a property ("maximal greatness") existing in possible worlds. Such a being would be necessary only derivatively. Existence isn't a property of things: "Basilisks do not exist" can't be about basilisks (it would mean "those basilisks that exist do not exist"). See [[The Ontological Argument]].
-- **Impassibility** doesn't mean God is unfeeling, like a stone; it means His love and bliss don't involve change, since they're not reactions based on lack but wholly creative.
-- Hart: this isn't a proof in the modern sense but the recognition of the **mystery** of existence, the shock that anything exists. Augustine: "*Si comprehendis, non est deus*": if you comprehend it, it isn't God.
+The chapter on being begins with **wonder**. As a child one senses, without concepts, the miracle that anything exists at all. Angelus Silesius wrote that "the rose is without 'why'; it blooms because it blooms." There is nothing particular to hold on to in this experience, because its object is "the pure eventuality of the world as such". It gives rise to the question of existence: why is there anything at all? Every physical thing is **contingent**, in that it does not account for its own existence.
+
+The ultimate explanation cannot be another contingent thing. Nor can it be a law, since laws describe how things behave and do not make anything exist, nor a "quantum vacuum", which is still something. Hart names a **"pleonastic fallacy"**, the belief that an absolute qualitative difference, such as that between nothing and something or between matter and mind, can be crossed by many tiny quantitative steps. It cannot. He also rejects the "empty world" argument, which holds that nothingness is just one of infinitely many possible worlds and therefore unlikely. An empty world is not **nothing** but an existing thing without qualities, and the argument rests on "Fundamental and incorrigible conceptual confusion."
+
+Reality therefore depends on what is not contingent: **being itself**, which gives existence without receiving it, and this is what the traditions mean by God. Avicenna argued that even if the cosmos were eternal, all contingent things would depend on one uncaused cause with "necessary being of itself" (*wajib al-wujud bi-dhatihi*). God's necessity must be **logical**, not merely metaphysical: He is something that explains everything else without needing explanation. God is creator "not as the first temporal agent in cosmic history", which would make Him only the first **secondary** cause, but as "the eternal reality in which all things live, and move, and have their being", "the **actuality of all actualities**".
+
+Hart draws on the Thomistic **real distinction** between essence and existence, according to which what a thing *is* does not include *that* it is (see [[The Leibnizian Cosmological Argument]]). **Divine simplicity** means that God has no parts or distinct properties, not even a distinction of essence and existence, and the more real attributes a creature shares, the fuller its participation in actuality. This is why Hart rejects Plantinga's modal ontological argument. It treats God as "a being" with a property, "maximal greatness", existing in possible worlds, and such a being would be necessary only derivatively. Existence is not a property of things: "Basilisks do not exist" cannot be about basilisks, or it would mean "those basilisks that exist do not exist" (see [[The Ontological Argument]]).
+
+**Impassibility**, on this view, does not mean that God is unfeeling, like a stone. It means that His love and bliss involve no change, since they are not reactions arising from lack but wholly creative. Hart insists that all this is not a proof in the modern sense but the recognition of the **mystery** of existence, the shock that anything exists. As Augustine says, "*Si comprehendis, non est deus*": if you comprehend it, it is not God.
 
 ## 4. Consciousness (Chit)
 
-The longest chapter. Mind is the hardest thing for materialism. Consciousness is "the very phenomenon of the 'first person' as such, the sole act whereby someone is anyone at all", with no third-person aspect, and it can't be reduced to physics "without subtracting something". Each of these resists reduction:
+This is the longest chapter, because mind is the hardest thing for materialism to explain. Consciousness is "the very phenomenon of the 'first person' as such, the sole act whereby someone is anyone at all". It has no third-person aspect, and it cannot be reduced to physics "without subtracting something". Hart examines five features of mind that resist reduction.
 
-| Feature                    | Problem for materialism |
-| -------------------------- | --- |
-| **Qualia**                 | subjective experience: why is there *something it is like*? |
-| **Abstraction**            | grasping universals, mathematics |
-| **Reason**                 | inferring because of logical relations, not just physical causes. The argument from reason; see [[The Argument from Reason]] |
-| **Intentionality**         | thoughts are *about* things; matter isn't about anything |
-| **Unity of consciousness** | one subject holding many experiences together |
+The first is **qualia**, subjective experience, and the question why there is *something it is like* to have it. The brain does not merely "represent" the world, and the claim that we see only a mental "portrait" of the rose leads to absurdities. **Dennett** denies that qualia exist, and his "Multiple Drafts" model denies a "Cartesian theatre". Hart replies that subjective consciousness is an "indubitable primordial datum", and that denying it is meaningless.
 
-- **Qualia**: the brain doesn't just "represent" the world; the claim that we see only a mental "portrait" of the rose leads to absurdities. **Dennett** denies qualia exist; his "Multiple Drafts" model denies a "Cartesian theatre". Hart: subjective consciousness is an "indubitable primordial datum"; denying it is meaningless.
-- **Abstraction**: the world appears to us only as formally abstracted, by types that "cannot just be gathered from physical reality, like pollen from flowers".
-- **Reason**: neurons are related **physically**, not **conceptually**: "the brain cannot produce the actual contents of reasoning". Even if two thoughts are physical events, the claim that they're linked **logically** rather than just electrochemically is what needs explaining.
-- **Intentionality** (from *intendere*, to direct toward): the mind's power to direct itself to something.
-    - **Evolution and intentionality**: a light-sensitive skin patch can be selected and become the first step toward the eye; but there's **no "meaning-sensitive patch"** that could become the first step toward intentionality, because meanings aren't physical things a neural capacity could detect.
-    - Against "memes" and the mind as "software": ideas aren't selected by nature; they're chosen by a mind.
-- **Unity**: even in split-personality cases, each "identity" has a unified perspective.
-- **Supervenience** makes sense only between distinct orders of causality (form supervening on matter), not as a way to get mind out of matter.
-- **McGinn's "new mysterianism"** (we're not built to understand thought) and **panpsychism** are the naturalist's last options.
-- Mind seems to point to a **source** of intelligibility: the world is intelligible, and our minds are open to it. The two match because both come from infinite mind.
-    - **Lonergan**: the search for truth is implicitly a search for God: the mind moves toward a level where intelligibility and intelligence are the same. The highest power to act is rational mind, so being in its fullness is also consciousness. Hart calls his position "a kind of total rationalism".
-- God as **infinite consciousness**, in whom being and knowing are one. See [[Mind and Body: Dualism, Materialism, Emergence]], [[Divine Illumination]].
+The second is **abstraction**, the grasping of universals and of mathematics. The world appears to us only as formally abstracted, by types that "cannot just be gathered from physical reality, like pollen from flowers". The third is **reason**, inferring because of logical relations and not merely because of physical causes, which is the argument from reason (see [[The Argument from Reason]]). Neurons are related **physically**, not **conceptually**, so that "the brain cannot produce the actual contents of reasoning". Even if two thoughts are physical events, what needs explaining is that they are linked **logically** and not just electrochemically.
+
+The fourth is **intentionality**, from *intendere*, to direct toward: the mind's power to direct itself to something, so that thoughts are *about* things while matter is not about anything. Evolution cannot account for it. A light-sensitive patch of skin can be selected and become the first step toward the eye, but there is **no "meaning-sensitive patch"** that could become the first step toward intentionality, because meanings are not physical things that a neural capacity could detect. For the same reason Hart rejects "memes" and the picture of the mind as "software": ideas are not selected by nature but chosen by a mind. The fifth feature is the **unity of consciousness**, one subject holding many experiences together. Even in cases of split personality, each "identity" has a unified perspective.
+
+**Supervenience** makes sense only between distinct orders of causality, as form supervenes on matter, not as a way of getting mind out of matter. The naturalist's last options are **McGinn's "new mysterianism"**, the view that we are not built to understand thought, and **panpsychism**. Hart thinks instead that mind points to a **source** of intelligibility. The world is intelligible and our minds are open to it, and the two match because both come from infinite mind. Here he follows Lonergan, for whom the search for truth is implicitly a search for God, since the mind moves toward a level where intelligibility and intelligence are the same. The highest power to act is rational mind, so being in its fullness is also consciousness, and Hart calls his position "a kind of total rationalism". God is **infinite consciousness**, in whom being and knowing are one (see [[Mind and Body: Dualism, Materialism, Emergence]] and [[Divine Illumination]]).
 
 ## 5. Bliss (Ananda)
 
-- In all experience there's an **ecstasy** of the mind, a "standing forth" toward an end not in nature. **Brentano**: the directedness of consciousness sets it apart from mechanism. The mind reaches toward an ultimate "object" that is neither concrete nor immediate, and only so judges the world.
-- Every act of the mind is driven by **desire** for the transcendentals: **truth, goodness, beauty**. These are the only desires not reducible to others.
-    - We can force ourselves to accept an unwelcome truth "because we are driven by a deeper devotion to truth as such".
-    - Plotinus's and Gregory of Nyssa's eros for the divine, Sufi *'ishq*, Jewish *devekut*, Hindu *bhakti*, Sikh *pyaar*: names for the love underlying all knowledge.
-- We never stop at a finite good; the will always reaches past it. So the mind's natural end is the infinite.
-- The transcendentals are not just ideas in us; they are **names of God**. Our longing for them is already a relation to God. They are **autotelic**: ends in themselves. God's love "has no purpose but to be loved, as all who love Him are made happy by their love."
-- Ethics and ontology are one science: "the desire for being is inseparable from the desire for the good".
-    - Naturalised ethics is usually **evolutionary utilitarianism**: (1) reduce morality to adaptive traits, then (2) assert they should have authority anyway. The second step doesn't follow.
-    - **Spandrels**: some traits may be accidental by-products. But why should we have moral expectations of ourselves at all?
-    - Against the "**selfish gene**": a "profoundly foolish metaphor". Species with love don't love because of a gene "for" love; they have a genetic heritage **because** they love. True altruism comes into being at levels genes can't determine.
-    - **Kin selection** depends on a more basic generous propensity. Asking whether altruism is "really" selfish is like asking whether light shines because it is light, or is light because it shines.
-- **Beauty**: immediate, indefinable ("it never makes sense to say 'This is beautiful because...'"), and marked by **completeness**: a missing eye, a crack in a vase, an off-key note detract from it. Beauty gives our most perfect experience of the wonder that begins all wisdom; "the love of beauty is, by its nature, a rational yearning for the transcendent".
-- Augustine: "our heart is restless until it rests in Thee." Gregory of Nyssa's *epektasis*: endless progress into God. See [[Beauty as a Way to God]].
+In all experience, Hart argues, there is an **ecstasy** of the mind, a "standing forth" toward an end that is not found in nature. Brentano held that the directedness of consciousness sets it apart from mechanism. The mind reaches toward an ultimate "object" that is neither concrete nor immediate, and only in that light does it judge the world. Every act of the mind is driven by **desire** for the transcendentals, **truth, goodness and beauty**, which are the only desires not reducible to others. We can force ourselves to accept an unwelcome truth "because we are driven by a deeper devotion to truth as such". The eros for the divine in Plotinus and Gregory of Nyssa, Sufi *'ishq*, Jewish *devekut*, Hindu *bhakti* and Sikh *pyaar* are all names for the love that underlies all knowledge. We never stop at a finite good, because the will always reaches past it, and so the mind's natural end is the infinite.
 
-## 6. Conclusion
+The transcendentals are not merely ideas in us; they are **names of God**, and our longing for them is already a relation to God. They are **autotelic**, ends in themselves. God's love "has no purpose but to be loved, as all who love Him are made happy by their love." Ethics and ontology are therefore one science, since "the desire for being is inseparable from the desire for the good".
 
-- **Being, consciousness and bliss** are one in God. In us they're distinct; in God, to be is to know is to love: "infinite being knows itself in infinite consciousness and therefore infinitely rejoices".
-- We experience God constantly, in the fact that anything exists, that we know, that we desire. He isn't hidden at the edge of the universe but present in every act of existence and mind.
-- **Illusion and reality**:
-    - "**Causal closure of the physical**" is "an entirely tautological formula, warranted by neither reason nor science."
-    - Modern science's inductive ideal worked by **excluding** purpose, meaning, value, subjectivity: consciousness and all its products. It can't then turn around and judge them. All third-person knowledge depends on first-person insight.
-    - After Darwin, most people (believers and unbelievers) took natural selection as a **replacement** for an "Intelligent Designer", missing the classical idea of creation.
-    - Materialism rests on what Carl Sagan (of another faith) called "a deep-seated need to believe". The belief that we're only biological machines doesn't necessarily lead to engineering a master race, but its consequences have "at times proved quite terrible".
-    - If there's no God, truth isn't an ultimate good, and the merciful course might be "noble lies".
-    - "Late modernity is a condition of wilful spiritual deafness."
-- **Contemplation** is the proper response. The question of God is finally a matter of attention, of seeing what's already there.
-    - The proper "empirical" test of God is **contemplative practice**: Sufi *muraqaba* (watchful attention), Evagrius's and Maximus's examination of thoughts. Someone wanting "experimental" proof should try it. See [[Nous]].
-    - The **"God Helmet"** (Persinger) claims about inducing religious experience were overblown.
+Naturalised ethics, by contrast, is usually **evolutionary utilitarianism**. It first reduces morality to adaptive traits and then asserts that those traits should have authority anyway, and the second step does not follow from the first. Some traits may be **spandrels**, accidental by-products, but that leaves open why we should have moral expectations of ourselves at all. Hart calls the "**selfish gene**" a "profoundly foolish metaphor". Species capable of love do not love because of a gene "for" love; they have a genetic heritage **because** they love, and true altruism comes into being at levels that genes cannot determine. **Kin selection** depends on a more basic generous propensity, and asking whether altruism is "really" selfish is like asking whether light shines because it is light, or is light because it shines.
 
-## Notes
+**Beauty** is immediate and indefinable: "it never makes sense to say 'This is beautiful because...'". It is marked by **completeness**, so that a missing eye, a crack in a vase or an off-key note detracts from it. Beauty gives us our most perfect experience of the wonder that begins all wisdom, and "the love of beauty is, by its nature, a rational yearning for the transcendent". Augustine's "our heart is restless until it rests in Thee" and Gregory of Nyssa's *epektasis*, endless progress into God, express the same longing (see [[Beauty as a Way to God]]).
 
-*Mine.*
+## 6. Hart's Conclusion: Being, Consciousness, Bliss
 
-- The demiurge point is the most useful takeaway for debates: clarify which "God" is in question before arguing. Same move as Feser.
-- Hart's "all traditions mean the same God" will bother Orthodox readers: the God of the Upanishads is not the Trinity. Hart accepts the metaphysical overlap but is a Christian; the book just isn't about the Trinity.
-- His God is very close to the absolute simplicity of Thomism: God *as* being itself. The Orthodox would add the essence–energies distinction: God beyond being in essence, present in His energies. See [[Divine Simplicity: Western and Orthodox Views]], [[Heidegger and the God Beyond Being]].
+In the final chapter Hart argues that **being, consciousness and bliss** are one in God. In us they are distinct, but in God to be is to know and to know is to love: "infinite being knows itself in infinite consciousness and therefore infinitely rejoices". We experience God constantly, in the fact that anything exists, that we know and that we desire. He is not hidden at the edge of the universe but present in every act of existence and of mind.
+
+Under the heading of illusion and reality, Hart turns on the modern picture. The "**causal closure of the physical**" is "an entirely tautological formula, warranted by neither reason nor science." Modern science's inductive ideal succeeded by **excluding** purpose, meaning, value and subjectivity, that is, consciousness and all its products, and it cannot then turn round and judge them, since all third-person knowledge depends on first-person insight. After Darwin most people, believers and unbelievers alike, took natural selection as a **replacement** for an "Intelligent Designer", and so missed the classical idea of creation. Materialism rests on what Carl Sagan, writing in another cause, called "a deep-seated need to believe". The belief that we are only biological machines does not necessarily lead to engineering a master race, but its consequences have "at times proved quite terrible". If there is no God, truth is not an ultimate good, and the merciful course might be "noble lies". "Late modernity is a condition of wilful spiritual deafness."
+
+The proper response, for Hart, is **contemplation**. The question of God is finally a matter of attention, of seeing what is already there. The proper "empirical" test of God is **contemplative practice**, such as Sufi *muraqaba* (watchful attention) or the examination of thoughts in Evagrius and Maximus, and anyone who wants "experimental" proof should try it (see [[Nous]]). Persinger's claims that his **"God Helmet"** could induce religious experience, by contrast, were overblown.
+
+## 7. Notes
+
+*These are mine.* The point about the demiurge is the most useful lesson for debates: before arguing, clarify which "God" is in question. It is the same move Feser makes. Hart's claim that all traditions mean the same God will bother Orthodox readers, since the God of the Upanishads is not the Trinity. Hart accepts the metaphysical overlap but is a Christian, and the book is simply not about the Trinity. His God is very close to the absolute simplicity of Thomism, God *as* being itself. The Orthodox would add the distinction between essence and energies: God is beyond being in His essence and present in His energies (see [[Divine Simplicity: Western and Orthodox Views]] and [[Heidegger and the God Beyond Being]]).
+
+## Conclusion
+
+Hart's book argues that the God whom the New Atheists reject, a demiurge among beings, is not the God of any classical tradition. God is being itself, the non-contingent source on which every contingent thing depends; infinite consciousness, the source of the intelligibility that mind finds in the world and that matter cannot explain; and infinite bliss, the end toward which every desire for truth, goodness and beauty reaches. Because these are present in every act of existence, knowing and desire, God is experienced constantly, and the fitting response is contemplation, not proof. For an Orthodox reader the book's value lies in its clarification of what "God" means, though its identification of the God of all traditions and its Thomistic simplicity need qualifying.
 
 ## Related
 

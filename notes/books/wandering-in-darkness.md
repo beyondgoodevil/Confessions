@@ -3,163 +3,92 @@ id: B-0044
 date: 2026-10-14
 title: Wandering in Darkness
 tags: [philosophy, apologetics, theology, ethics]
-summary: "Stump's Thomistic defense on the problem of suffering, built through narrative. Why stories give a kind of knowledge (second-personal) that arguments can't, Aquinas on love, union and presence, willed loneliness, the stories of Job, Samson, Abraham and Mary of Bethany, and the defense that suffering is allowed only for a greater good to the sufferer: closeness to God and the \"desires of the heart\"."
+summary: "Stump's Thomistic defence on the problem of suffering is built through narrative, because stories convey a second-personal knowledge of persons that arguments cannot. Drawing on Aquinas on love, union and presence, on willed loneliness, and on the stories of Job, Samson, Abraham and Mary of Bethany, she argues that God allows suffering only for a greater good to the sufferer: closeness to God, and the desires of the heart given back."
 author: Eleonore Stump
 source: "Eleonore Stump, Wandering in Darkness: Narrative and the Problem of Suffering (Oxford, 2010)"
 aliases: ["Eleonore Stump: Wandering in Darkness", Stump, Eleonore Stump]
 ---
 
-A long book (over 600 pages) and one of the most important modern works on the problem of evil. Stump doesn't give a **theodicy** (God's actual reasons) but a **defense**: a possible world, consistent with Christian theology, in which God allows suffering for good reasons. Her distinctive move is to argue through **stories**, not only arguments.
+Eleonore Stump's *Wandering in Darkness* is a long book, over 600 pages, and one of the most important modern works on the problem of evil. Stump does not offer a **theodicy**, an account of God's actual reasons, but a **defense**: a description of a possible world, consistent with Christian theology, in which God allows suffering for good reasons. A defense does not claim that its possible world is the actual one, whereas a theodicy does. An atheist can therefore accept her conclusions without giving up atheism, since a defense only wards off an attack and does not prove theism. Stump frames the problem in terms of **suffering**, not evil, because suffering is "the salient thing". Her distinctive move is to argue through **stories** and not only through arguments.
 
-- A **defense** doesn't claim its possible world is the actual one; a **theodicy** does. An atheist can accept her conclusions without giving up atheism: a defense only wards off an attack; it doesn't prove theism.
-- She frames the problem in terms of **suffering**, not evil, because suffering is "the salient thing".
-
-## Structure
-
-| Part                                           | Chapters |
-| ---------------------------------------------- | --- |
-| **1. The Nature of the Project**               | 1. Suffering, Theodicy, and Defense; 2. Philosophy and Narrative; 3. Narrative as a Means of Knowledge: Francis and Dominic; 4. Narrative and the Knowledge of Persons |
-| **2. The World at Large: Love and Loneliness** | 5. The Nature of Love; 6. Union, Presence, and Omnipresence; 7. Willed Loneliness; 8. Other-Worldly Redemption |
-| **3. The World of the Stories**                | 9. Job; 10. Samson; 11. Abraham; 12. Mary of Bethany |
-| **4. Other-Worldly Theodicy**                  | 13. Theodicy in Another World; 14. The Desires of the Heart; 15. The Defense of the Defense |
+The book has four parts. Part 1, "The Nature of the Project", covers suffering, theodicy and defense, philosophy and narrative, narrative as a means of knowledge (illustrated by Francis and Dominic), and narrative and the knowledge of persons. Part 2, "The World at Large: Love and Loneliness", treats the nature of love, union, presence and omnipresence, willed loneliness, and other-worldly redemption. Part 3, "The World of the Stories", reads Job, Samson, Abraham and Mary of Bethany. Part 4, "Other-Worldly Theodicy", contains the chapters on theodicy in another world, the desires of the heart, and the defense of the defense.
 
 ## 1. Why Narrative
 
-- Analytic philosophy works in the style of St. **Dominic**: propositions and arguments. But there's also **Franciscan knowledge**: knowledge of **persons**, which can't be turned into propositions without loss.
-    - St. **Francis**: the crucifix at San Damiano says "go and rebuild my church". His holiness is a kind of "spiritual luminescence" from love of a person.
-    - St. **Dominic** and the Dominicans: argument, analysis. Analytic philosophy is "Dominican": organised around arguments, tight, orderly. Narrative sacrifices some of that orderliness for a different kind of knowledge.
-- **Franciscan knowledge** is knowledge **not reducible to knowledge that**: what pain is like, what loneliness is like, recognising a face. Knowledge by acquaintance is just one species of it.
-    - **Mary in the black-and-white room** (Jackson), adapted: if Mary had every third-person fact about her mother but had never met her, meeting her would give knowledge no description could.
-    - Even desire isn't always "desire that": Odysseus could want "that he sleep with Kalypso" for strategic reasons, without wanting **her**. Against Kraut, who says all "good for S" claims reduce to "it is good for S that P".
-- **Second-personal experience**: knowing someone as "you", face to face, not "that he is such and such". Like the difference between knowing facts about your mother and knowing her. You are aware of another person as a person, attending to you, directly. Different from first- and third-person.
-- Stories convey second-personal knowledge in a way arguments can't. The problem of suffering is about persons, so it needs both. A **second-person account** is the report of such an experience that conveys some of it: stories do this best.
-- Autism research shows the difference: someone can know all the facts about others' minds and still lack this kind of knowledge. An autistic child can know **that** his mother is sad without knowing her sadness.
-    - **Mirror neurons** (1990s, Italian researchers): fire when you act and when you see another act. A neural basis for knowing other minds directly.
-    - Lopes on pictures: knowledge **about** a picture vs knowledge **in** it.
-- On using biblical stories: she reads them as **coherent wholes** (like the medieval "harmonizers"), not as layers of sources the way historical-critical scholars do, for whom the text "becomes a pretext for reconstructing" earlier stages.
+Stump contrasts two kinds of knowledge through two saints. Analytic philosophy works in the style of St. **Dominic** and the Dominicans, through propositions, argument and analysis. It is "Dominican" in being organised around arguments, tight and orderly. But there is also a **Franciscan knowledge**, the knowledge of **persons**, which cannot be turned into propositions without loss. When St. **Francis** heard the crucifix at San Damiano say "go and rebuild my church", his response grew from love of a person, and his holiness was a kind of "spiritual luminescence". Narrative sacrifices some of the orderliness of argument for this different kind of knowledge.
+
+Franciscan knowledge is knowledge **not reducible to knowledge that**: knowing what pain or loneliness is like, or recognising a face. Knowledge by acquaintance is just one species of it. Stump adapts Jackson's thought experiment of Mary in the black-and-white room. If Mary had every third-person fact about her mother but had never met her, meeting her would give her knowledge that no description could. Even desire is not always "desire that". Odysseus could want "that he sleep with Kalypso" for strategic reasons without wanting **her**, which tells against Kraut's view that all claims about what is "good for S" reduce to "it is good for S that P".
+
+The central notion is **second-personal experience**, knowing someone as "you", face to face, and not merely knowing "that he is such and such". It is like the difference between knowing facts about your mother and knowing her. In it one is aware of another person directly, as a person attending to oneself, and it differs from both first-person and third-person experience. Stories convey this knowledge in a way arguments cannot. A **second-person account** is the report of such an experience that conveys some of it, and stories do this best. Since the problem of suffering concerns persons, it needs both stories and arguments.
+
+Research on autism shows the difference. Someone can know all the facts about other minds and still lack this kind of knowledge, as an autistic child can know **that** his mother is sad without knowing her sadness. The discovery of **mirror neurons** by Italian researchers in the 1990s, neurons that fire both when one acts and when one sees another act, suggests a neural basis for knowing other minds directly. Lopes's distinction between knowledge **about** a picture and knowledge **in** it makes a similar point. In using biblical stories, Stump reads them as **coherent wholes**, as the medieval "harmonizers" did, and not as layers of sources in the manner of historical-critical scholars, for whom the text "becomes a pretext for reconstructing" earlier stages.
 
 ## 2. Love and Union
 
-**Aquinas on love**: two desires:
-1. desire for the **good of the beloved**, objectively understood (what really serves her flourishing)
-2. desire for **union** with the beloved
+Stump takes her account of love from Aquinas, for whom love involves two desires.
 
-- Against the "**responsiveness**" account (we love people for their valuable qualities: then we'd trade up for someone better) and Kolodny's "**relational**" account (we love because we value the relationship).
-- **Offices of love**: the kind of union fitting depends on the relationship (wife, mother, colleague, student, priest). Loves in different offices are **incommensurable**, so each beloved can be unrivalled in her own office.
-- Ultimately being united with someone requires being united with them **in union with God**.
-- **Forgiveness**: Paula can desire union with an unrepentant or untrustworthy Jerome without returning to the old companionship. Forgiveness and reconciliation aren't the same.
+1. The desire for the **good of the beloved**, objectively understood, that is, for what really serves her flourishing.
+2. The desire for **union** with the beloved.
 
-**Union** needs:
-- **personal presence**: significant personal presence = second-personal connection plus shared attention
-    - Being **present** to someone needs more than causal and cognitive contact (God has that with everything).
-    - **Dyadic shared attention** (mutual gaze between infant and mother) comes before triadic joint attention (looking at something together).
-    - Zeus can affect the Trojans without being **present** to them: he's absent from the fighting.
-- **internal integration**: a person divided against himself (wanting and not wanting the same thing) can't be fully present to anyone, even God. Catullus's "*odi et amo*" (I hate and I love).
-- So union with God requires the person to be integrated around the good.
+She sets this against the "**responsiveness**" account, on which we love people for their valuable qualities (in which case we would trade up for someone better), and against Kolodny's "**relational**" account, on which we love because we value the relationship. Love also has **offices**: the kind of union that is fitting depends on the relationship, whether with a wife, a mother, a colleague, a student or a priest. Loves in different offices are **incommensurable**, so each beloved can be unrivalled in her own office. Ultimately, being united with someone requires being united with them **in union with God**. Stump's account also clarifies **forgiveness**. Paula can desire union with an unrepentant or untrustworthy Jerome without returning to the old companionship, for forgiveness and reconciliation are not the same.
 
-**Omnipresence**: God is always present to everything, but **personal** presence, being *with* someone, requires that they be open to Him.
+Union needs two things. The first is **personal presence**. Being **present** to someone requires more than causal and cognitive contact, which God has with everything. Significant personal presence is second-personal connection together with shared attention. **Dyadic shared attention**, such as the mutual gaze between infant and mother, comes before triadic joint attention, in which two people look at something together. Zeus can affect the Trojans without being **present** to them; he is absent from the fighting. The second requirement is **internal integration**. A person divided against himself, wanting and not wanting the same thing, cannot be fully present to anyone, even to God, as in Catullus's "*odi et amo*" (I hate and I love). Union with God therefore requires that the person be integrated around the good. God's **omnipresence** means that He is always present to everything, but **personal** presence, being *with* someone, requires that they be open to Him.
 
-**Willed loneliness**: the sinful will refuses integration and so refuses union. Suffering can break this. It's "a ubiquitous condition".
-- **Frankfurt**: an agent acting against his own second-order desires ("I wish I didn't want this") isn't free, even if responsible.
-- Freedom, closeness, union and love each have an "ordinary" and a "strenuous" mode.
-- A person can be integrated around an evil will (Frankfurt allows this; Aquinas doesn't, since evil fragments).
-- **Shame** vs guilt: guilt is about what I did; shame is the conviction that something about **me** warrants others' rejecting a desire for me. Marilyn Adams on the "devaluation" of persons.
-- **Joseph Merrick**, the "Elephant Man": shame closes a person off to avoid the risk of trust.
+The obstacle is **willed loneliness**, in which the sinful will refuses integration and so refuses union. It is "a ubiquitous condition", and suffering can break it. Stump draws on Frankfurt, who holds that an agent acting against his own second-order desires ("I wish I didn't want this") is not free, even if he is responsible. Freedom, closeness, union and love each have an "ordinary" and a "strenuous" mode. Frankfurt allows that a person can be integrated around an evil will; Aquinas does not, since evil fragments. Stump distinguishes **shame** from guilt. Guilt concerns what I did, while shame is the conviction that something about **me** warrants others' rejecting a desire for me, which Marilyn Adams discusses as the "devaluation" of persons. **Joseph Merrick**, the "Elephant Man", shows how shame closes a person off to avoid the risk of trust.
 
-**Other-worldly redemption**
-- The human proneness to wrongdoing (whatever its explanation: original sin or evolution) can't by itself be an argument against God.
-- Even the most shamed person can find a "deeper standard of beauty" by which he is lovely; a person can also reject it. Any standard by which a person is shamed is "trumped" by the standard of being loved by God.
-- **Augustine**: God is "everywhere present", calling the one turned away, teaching the believer, consoling the hoping, helping the striving, hearing the praying.
-- **Justification** (Aquinas reworked): the person, unable to will the good, at least **stops resisting** grace: a second-order desire for God's help. "The impetus for the regeneration has to come from without", but **control** stays with the person. That answers what **Augustine** wrestled with: why doesn't God cause the justifying act in everyone?
-- **Sanctification**: progressive internal integration around the good.
-- Both are **relational**: they aim at a second-personal union of love with God.
+The part ends with **other-worldly redemption**. The human proneness to wrongdoing, whatever its explanation, whether original sin or evolution, cannot by itself be an argument against God. Even the most shamed person can find a "deeper standard of beauty" by which he is lovely, though a person can also reject it, and any standard by which a person is shamed is "trumped" by the standard of being loved by God. Augustine speaks of God as "everywhere present", calling the one turned away, teaching the believer, consoling the hoping, helping the striving and hearing the praying.
+
+Stump reworks Aquinas's account of **justification**. The person who is unable to will the good can at least **stop resisting** grace, which amounts to a second-order desire for God's help. "The impetus for the regeneration has to come from without", but **control** stays with the person. This answers the question Augustine wrestled with, why God does not cause the justifying act in everyone. **Sanctification** is the progressive internal integration of the person around the good. Both justification and sanctification are **relational**, aiming at a second-personal union of love with God.
 
 ## 3. The Stories
 
-| Story               | What it shows |
-| ------------------- | --- |
-| **Job**             | God's answer from the whirlwind isn't an explanation but His **presence**: a second-personal encounter. "I have heard of thee by the hearing of the ear: but now mine eye seeth thee" (Job 42:5). Job's suffering ends in a closeness to God he didn't have before |
-| **Samson**          | self-destroying evil: his own choices ruin him. Suffering in captivity, blind, he finally turns to God. Suffering as the means of **internal integration** |
-| **Abraham**         | the desires of the heart: God promises Isaac, then asks for him. Abraham trusts God's goodness, and gets the desire of his heart back, now as gift. The binding of Isaac |
-| **Mary of Bethany** | **heartbreak and shame**: Jesus delays and Lazarus dies (John 11). She is crushed; Jesus weeps with her, raises Lazarus. Earlier: she anoints His feet and is defended against shame (John 12) |
+The four stories each show something different. In Job, God's answer from the whirlwind is not an explanation but His **presence**, a second-personal encounter, so that Job's suffering ends in a closeness to God he did not have before: "I have heard of thee by the hearing of the ear: but now mine eye seeth thee" (Job 42:5). Samson shows self-destroying evil, a man ruined by his own choices who, suffering in captivity and blind, finally turns to God, so that suffering becomes the means of **internal integration**. Abraham, in the story culminating in the binding of Isaac, shows the desires of the heart: God promises Isaac and then asks for him, and Abraham, trusting God's goodness, receives the desire of his heart back, now as a gift. Mary of Bethany shows **heartbreak and shame**. Jesus delays and Lazarus dies (John 11); she is crushed, and Jesus weeps with her and raises Lazarus. Earlier she had anointed His feet and been defended against shame (John 12).
 
-**Job**
-- God's speeches from the whirlwind are **second-person**: God talks to the sea, the wild animals, as a parent to children ("Hitherto shalt thou come, but no further", Job 38:11), not by impersonal decree. They show God's **loving care** for each creature.
-- The question "but why did Job suffer?" asks to translate a second-person account into third-person; something is lost.
-- God rebukes the comforters: "ye have not spoken of me the thing that is right, as my servant Job hath" (42:7).
-- The **framing story**: God's question to Satan, "Whence comest thou?", brings out Satan's restlessness and estrangement. Satan is **cynical**: he sees others through his own divided character. God's attention to Satan is an offer of love to the alienated; a cynic "wards off the love of others".
-- So the framing story does explain Job's suffering, but not in the "primitive and morally offensive" way critics mock: it's part of God's dealing with Satan.
+### Job
 
-**Samson**
-- Compared with **Oedipus** ("more of suffering than of violence in my deeds"): self-destroying evil.
-- Samson's familiar prayers show a real relationship with God at first.
-- With Delilah: he lies to her, so her betrayals can't hurt him. He hasn't invested himself in her: willed loneliness.
-- His strength leaves "not because his strength is in his hair but because the Lord departs from him when Samson does not care that his hair is cut".
-- Blinded and made entertainment at the Philistines' feast, he prays for strength (even though his hair has grown) and dies destroying the temple. His suffering brings him back to God.
-- If he'd died earlier, "Samson would have been the poorer for it". The Greek tragic view is "right but incomplete".
+God's speeches from the whirlwind are **second-person** speech. God talks to the sea and the wild animals as a parent to children ("Hitherto shalt thou come, but no further", Job 38:11), not by impersonal decree, and the speeches show God's **loving care** for each creature. To ask "but why did Job suffer?" is to ask for a second-person account to be translated into a third-person one, and something is lost in the translation. God rebukes the comforters: "ye have not spoken of me the thing that is right, as my servant Job hath" (42:7).
 
-**Abraham**
-- **Kierkegaard's** reading: the "**knight of faith**" vs "**infinite resignation**" (the young man in love with an unattainable princess). Abraham gives up Isaac and yet expects to have him.
-- Stump traces **seven** divine visitations across 25 years. God doesn't answer Abraham's "how do I know?" with an indignant "because I promised": He builds trust gradually.
-- **Hagar and Ishmael**: God names Ishmael ("God heard"). The expulsion: "In all that Sarah says to you, listen to her voice", plus a promise about Ishmael that God keeps. Did Abraham trust God or protect his own domestic peace?
-- The binding of Isaac: Abraham's silence is his struggle to trust Isaac to God. If raising the knife were the admirable thing, **Jephthah** (who actually killed his daughter) would be greater.
-- **Euthyphro**: Job's comforters say whatever God wills is good because He wills it; Abraham takes the other side: God wills what is good, and Abraham trusts His goodness.
-- "The desires of thy heart" means what it says: not some general good the person doesn't want.
+Stump also reads the **framing story**. God's question to Satan, "Whence comest thou?", brings out Satan's restlessness and estrangement. Satan is **cynical**, seeing others through his own divided character, and a cynic "wards off the love of others". God's attention to Satan is an offer of love to the alienated. The framing story therefore does explain Job's suffering, but not in the "primitive and morally offensive" way critics mock, since it is part of God's dealing with Satan.
 
-**Mary of Bethany**
-- **John 11**: Jesus delays; Lazarus dies. His plan is motivated by love for them, so He doesn't share it.
-- **Martha** tells Mary "The Master is come, and calleth for thee", and says it "secretly" (11:28): Stump argues it **wasn't true**, a kind lie to bring her withdrawn sister out.
-- Mary's words are the same as Martha's ("if thou hadst been here, my brother had not died") and that's all she says: heartbreak and estrangement.
-- Jesus **weeps**, not for Lazarus (whom He's about to raise) but **with Mary**.
-- **Luke 7**: the sinful woman ("Sinner") anoints Jesus' feet at Simon's house; Simon takes it as proof Jesus isn't a prophet; Jesus defends her and sends her away: "Go in peace". Stump reads her as Mary of Bethany, and the later anointing (John 12) as a quiet, deliberate repetition of that first act.
+### Samson
+
+Stump compares Samson with **Oedipus** ("more of suffering than of violence in my deeds") as a case of self-destroying evil. Samson's familiar prayers show that at first he had a real relationship with God. With Delilah he lies, so that her betrayals cannot hurt him; he has not invested himself in her, which is willed loneliness. His strength leaves him "not because his strength is in his hair but because the Lord departs from him when Samson does not care that his hair is cut". Blinded and made entertainment at the Philistines' feast, he prays for strength, even though his hair has grown back, and dies destroying the temple. His suffering brings him back to God. Had he died earlier, "Samson would have been the poorer for it". The Greek tragic view of such a life is "right but incomplete".
+
+### Abraham
+
+Stump begins from Kierkegaard's reading, which contrasts the "**knight of faith**" with "**infinite resignation**", exemplified by the young man in love with an unattainable princess. Abraham gives up Isaac and yet expects to have him. Stump traces **seven** divine visitations across twenty-five years. God does not answer Abraham's "how do I know?" with an indignant "because I promised", but builds trust gradually. The episode of **Hagar and Ishmael** belongs to this story. God names Ishmael ("God heard"), and at the expulsion tells Abraham, "In all that Sarah says to you, listen to her voice", adding a promise about Ishmael that He keeps. The question is whether Abraham trusted God or protected his own domestic peace.
+
+In the binding of Isaac, Abraham's silence is his struggle to trust Isaac to God. If raising the knife were the admirable thing, **Jephthah**, who actually killed his daughter, would be greater. The story also bears on the **Euthyphro** question. Job's comforters say that whatever God wills is good because He wills it, whereas Abraham takes the other side: God wills what is good, and Abraham trusts His goodness. "The desires of thy heart" means what it says, and not some general good that the person does not want.
+
+### Mary of Bethany
+
+In John 11 Jesus delays and Lazarus dies. His plan is motivated by love for the family, and so He does not share it. **Martha** tells Mary, "The Master is come, and calleth for thee", and says it "secretly" (11:28). Stump argues that this **wasn't true**, but was a kind lie to bring her withdrawn sister out. Mary's words to Jesus are the same as Martha's ("if thou hadst been here, my brother had not died"), and that is all she says, which shows her heartbreak and estrangement. Jesus **weeps**, not for Lazarus, whom He is about to raise, but **with Mary**.
+
+Stump connects this with Luke 7, where the sinful woman (the "Sinner") anoints Jesus' feet at Simon's house. Simon takes this as proof that Jesus is not a prophet, but Jesus defends her and sends her away with "Go in peace". Stump reads this woman as Mary of Bethany, and the later anointing (John 12) as a quiet, deliberate repetition of that first act.
 
 ## 4. The Defense
 
-**Suffering**
-- People voluntarily take on pain they could avoid (training, surgery), so pain isn't the same as suffering. Suffering is what **undermines** something: either a person's **flourishing**, or the **desires of the heart** (the Psalmist's phrase, Ps 37:4).
-- "Web of desire", like a web of belief: some desires are peripheral, some central. A person can be heartbroken because something he "put his heart into" is taken, even when his flourishing isn't threatened.
-- Two scales of value: objective value, and the value a thing has for a particular person **because she loves it**.
-- So a person can suffer without knowing it, and think she suffers when she doesn't.
-- The "**Martian in the hospital**": a Martian sees doctors cutting people open and thinks they're torturers. We'd have to argue through every disagreement to show him otherwise. Our relation to God's permission of suffering may be like that.
-- Even without skeptical theism, the stories show we often can't see a sufferer's morally sufficient reason because their **inner life is opaque** to us.
+Stump first clarifies what suffering is. People voluntarily take on pain they could avoid, in training or surgery, so pain is not the same as suffering. Suffering is what **undermines** something: either a person's **flourishing**, or the **desires of the heart**, in the Psalmist's phrase (Ps 37:4). Desires form a "web of desire", like a web of belief, in which some are peripheral and some central. A person can be heartbroken because something he "put his heart into" is taken from him, even when his flourishing is not threatened. There are thus two scales of value, the objective value of a thing and the value it has for a particular person **because she loves it**. It follows that a person can suffer without knowing it, and can think she suffers when she does not.
 
-**The constraint and the good**
-- God permits suffering to a person only if it is **for that person's own good**, not merely for the world's or someone else's. Otherwise He'd use people as means. This is the strong constraint Stump accepts.
-- Aquinas's theodicy concerns suffering that's neither just punishment nor fully voluntary.
-    - Suffering **involuntary *simpliciter*** vs involuntary only ***secundum quid***: a person of faith, who has generally assented to God's will, suffers involuntarily only in a qualified sense.
-    - It's not permitted to cause **moral evil** as a means to good (unlike pain).
-    - **Molinism** (middle knowledge) and the "best possible world" (ambiguous for Aquinas) discussed.
-    - The **dark night of the soul** (John of the Cross): consolation blocked without any fault in the sufferer.
-- The good is **union with God**: the greatest good for a person. Suffering can:
-    - break **willed loneliness** and move toward internal integration (Samson)
-    - make possible a deeper closeness than was there before (Job)
-    - ward off something worse (alienation from God for ever)
-- An afterlife is "central to any attempt at theodicy".
+We are often badly placed to judge. Stump's "**Martian in the hospital**" sees doctors cutting people open and thinks they are torturers, and we would have to argue through every disagreement to show him otherwise. Our relation to God's permission of suffering may be like that. Even without skeptical theism, the stories show that we often cannot see a sufferer's morally sufficient reason, because the sufferer's **inner life is opaque** to us.
 
-**The desires of the heart**
-- Things we care about besides the greatest good: a child, a vocation, a life's work. Suffering often destroys them. Stump: God gives them back, transformed, or in the deeper good that **includes** them (Abraham, Mary). "Delight thyself also in the LORD; and he shall give thee the desires of thine heart" (Ps 37:4).
-- Aquinas largely ignores the desires of the heart; Stump adds them to his theodicy.
-- The "**stern-minded attitude**": only flourishing (union with God) matters; if God gives that, the rest should be indifferent. Stump rejects it.
-    - Trying to desire whatever happens as good because God wills it is like Mao's "**Whatever Faction**", a "Whatever Faction for God".
-    - Flourishing itself requires setting your heart on particular things, not the same for everyone: "someone who is everyone's friend is no one's friend".
-- When the deepest heart's desire is **God**, other heart's desires can be held as **gifts** within that relationship: Abraham holds on to both God and Isaac and harmonises them; Lazarus is loved as gift. That explains Job getting "double" back.
-- A heart's desire for a project (say, writing a book) can be taken into the deeper desire for God. For Aquinas any hunger for justice and goodness is "a nascent love of God".
-- **Heartbreak** is the hardest case: suffering that's real loss, not just pain. The defense has to cover that.
+The defense rests on a strong constraint, which Stump accepts. God permits suffering to a person only if it is **for that person's own good**, not merely for the good of the world or of someone else, since otherwise He would be using people as means. Aquinas's theodicy concerns suffering that is neither just punishment nor fully voluntary. He distinguishes suffering that is involuntary ***simpliciter*** from suffering that is involuntary only ***secundum quid***: a person of faith, who has generally assented to God's will, suffers involuntarily only in a qualified sense. It is not permitted to cause **moral evil** as a means to good, as it may be with pain. Stump also discusses **Molinism**, the theory of middle knowledge, and the idea of the "best possible world", which is ambiguous in Aquinas, as well as the **dark night of the soul** described by John of the Cross, in which consolation is blocked without any fault in the sufferer.
 
-**The defense of the defense**
-- The defense targets premise (3) of the argument from evil: "there is no morally sufficient reason for God to allow suffering".
-- **Libertarian free will**, and grace isn't efficient causation on the will: so suffering can lead to growth but can't **guarantee** it.
-- For the protagonists in the stories, suffering really was "the best available means" to let God be close.
-- **Hagar** rejected by Abraham, **God** rejected by Satan: another's rejection can't take away the goodness of union with God.
-- Against Susan Neiman ("any form of theodicy involves bad faith"): that would mean every life with serious suffering isn't a good for the person.
+The good in question is **union with God**, the greatest good for a person. Suffering can serve it in three ways. It can break **willed loneliness** and move a person toward internal integration, as with Samson. It can make possible a deeper closeness than was there before, as with Job. And it can ward off something worse, namely alienation from God for ever. An afterlife is therefore "central to any attempt at theodicy".
 
-## Notes
+Stump's most distinctive addition concerns the **desires of the heart**, the things we care about besides the greatest good, such as a child, a vocation or a life's work. Suffering often destroys them. Stump holds that God gives them back, transformed, or within the deeper good that **includes** them, as with Abraham and Mary: "Delight thyself also in the LORD; and he shall give thee the desires of thine heart" (Ps 37:4). Aquinas largely ignores the desires of the heart, and Stump adds them to his theodicy.
 
-*Mine.*
+She therefore rejects what she calls the "**stern-minded attitude**", on which only flourishing, that is, union with God, matters, so that if God gives that, the rest should be indifferent. Trying to desire whatever happens as good because God wills it is like Mao's "**Whatever Faction**", a "Whatever Faction for God". Flourishing itself requires setting one's heart on particular things, which are not the same for everyone, for "someone who is everyone's friend is no one's friend". When the deepest desire of the heart is **God**, other desires of the heart can be held as **gifts** within that relationship. Abraham holds on to both God and Isaac and harmonises them, and Lazarus is loved as a gift. This explains why Job gets "double" back. A heart's desire for a project, such as writing a book, can be taken up into the deeper desire for God, and for Aquinas any hunger for justice and goodness is "a nascent love of God". **Heartbreak**, suffering that is real loss and not just pain, is the hardest case, and the defense has to cover it.
 
-- Close to Orthodox ascetic theology: suffering as the healing of a divided soul, union with God as the goal. Stump is Catholic and Thomist but this part reads like the Philokalia.
-- Weak point: the "for the sufferer's own good" constraint seems too strong for infants and animals. She mostly limits the defense to adult persons.
-- The second-personal knowledge point fits the Orthodox stress that God is known as person, not concept. See [[Apophatic and Cataphatic Theology]], [[Religious Experience as Evidence]].
+In the final chapter, the defense of the defense, Stump makes clear that she targets premise (3) of the argument from evil, "there is no morally sufficient reason for God to allow suffering". She assumes **libertarian free will**, and holds that grace is not efficient causation acting on the will, so suffering can lead to growth but cannot **guarantee** it. For the protagonists of the stories, suffering really was "the best available means" of letting God be close. The cases of **Hagar**, rejected by Abraham, and of **God**, rejected by Satan, show that another's rejection cannot take away the goodness of union with God. Against Susan Neiman's claim that "any form of theodicy involves bad faith", Stump replies that this would mean that no life with serious suffering in it is a good for the person who lives it.
+
+## 5. Notes
+
+*These are mine.* Much of the book is close to Orthodox ascetic theology, with suffering as the healing of a divided soul and union with God as the goal. Stump is a Catholic and a Thomist, but this part reads like the Philokalia. Its weak point is that the constraint that suffering be for the sufferer's own good seems too strong to cover infants and animals, and she mostly limits the defense to adult persons. The point about second-personal knowledge fits the Orthodox stress that God is known as person, not as concept (see [[Apophatic and Cataphatic Theology]] and [[Religious Experience as Evidence]]).
+
+## Conclusion
+
+Stump argues that the problem of suffering concerns persons and so requires the second-personal knowledge that stories convey. On her Thomistic account, love desires the good of the beloved and union with them, and union requires both personal presence and an integration of the self that willed loneliness refuses. Her readings of Job, Samson, Abraham and Mary of Bethany show suffering breaking that loneliness, deepening closeness to God, and returning the desires of the heart as gifts. The resulting defense holds that God permits suffering only for the sufferer's own good, which is union with Him, together with the heart's desires taken up into that union, though its strict constraint leaves the suffering of infants and animals largely outside its scope.
 
 ## Related
 
