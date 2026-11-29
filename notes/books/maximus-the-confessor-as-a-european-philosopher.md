@@ -3,150 +3,72 @@ id: B-0047
 date: 2026-05-09
 title: Maximus the Confessor as a European Philosopher
 tags: [philosophy, theology, patristics, metaphysics, theosis, christology]
-summary: Essays treating St. Maximus as a philosopher in his own right. His life and the monothelite controversy, the logoi of creation, motion (genesis, movement, rest) and the "ever-moving rest", holomerism (whole and parts), the distinction of logos and tropos and the person, the natural and gnomic will, apophasis and language, and Maximus in dialogue with Aristotle, Plotinus, Heidegger and Kierkegaard.
+summary: "A collection of essays that treats St. Maximus the Confessor as a philosopher in his own right. It covers his life and the monothelite controversy, the logoi of creation, his account of motion and 'ever-moving rest', the relation of whole and parts, the distinction between logos and tropos, and the natural and gnomic will. Later essays set him beside Aristotle, Plotinus, Heidegger, Kierkegaard and others."
 source: "Maximus the Confessor as a European Philosopher, eds. Sotiris Mitralexis, Georgios Steiris, Marcin Podbielski and Sebastian Lalla (Cascade, 2017)"
 aliases: [Maximus the Confessor, St. Maximus, Logoi, Logos and Tropos, Gnomic Will]
 ---
 
-St. Maximus (c. 580–662) is often called the greatest Byzantine theologian. This collection argues he's also a major **philosopher**, with an original metaphysics that offers an alternative to the main line of Western thought. Four parts: ontology, epistemology, anthropology, and Maximus in dialogue.
+St. Maximus (c. 580–662) is often called the greatest Byzantine theologian. This collection, edited by Sotiris Mitralexis, Georgios Steiris, Marcin Podbielski and Sebastian Lalla, argues that he is also a major philosopher, the author of an original metaphysics that offers an alternative to the main line of Western thought. The book is in four parts, on ontology, epistemology, anthropology, and Maximus in dialogue with other thinkers. The account below begins with his life, then follows the main themes of his thought as the contributors present them.
 
 ## 1. Life
 
-- Possibly a civil servant in Constantinople (the Greek *Life*), or a Palestinian monk (a hostile Syriac *Life*). Became a monk; lived in North Africa.
-- Opposed **monoenergism** and **monothelitism** (one energy, one will in Christ), the imperial compromise to reconcile the Miaphysites.
-- Arrested, tried, his **tongue cut out and right hand cut off** so he couldn't speak or write; exiled to Georgia, died 662. Hence "Confessor".
-- Vindicated at the **Sixth Ecumenical Council** (680–681): Christ has two natural wills and two energies. See [[Canons of the Sixth Ecumenical Council]].
-- Main works: *Ambigua* (difficulties in Gregory Nazianzen and Dionysius), *Questions to Thalassius*, *Mystagogy*, *Four Hundred Chapters on Love*, *Disputation with Pyrrhus*.
+The sources for Maximus's early life disagree. The Greek *Life* makes him a civil servant in Constantinople, while a hostile Syriac *Life* makes him a Palestinian monk. What is certain is that he became a monk and lived for a time in North Africa. He came to prominence as an opponent of **monoenergism** and **monothelitism**, the teaching that Christ has one energy and one will, which was the imperial compromise designed to reconcile the Miaphysites. For this he was arrested and tried, and his tongue was cut out and his right hand cut off, so that he could neither speak nor write. He was exiled to Georgia and died there in 662, and his sufferings for the faith are why he is called "Confessor". He was vindicated at the Sixth Ecumenical Council (680–681), which taught that Christ has two natural wills and two energies (see [[Canons of the Sixth Ecumenical Council]]). His main works are the *Ambigua*, on difficulties in Gregory Nazianzen and Dionysius, the *Questions to Thalassius*, the *Mystagogy*, the *Four Hundred Chapters on Love* and the *Disputation with Pyrrhus*.
 
 ## 2. The Logoi
 
-- The **Logos** (the Word) contains the **logoi** (principles, reasons, "words") of all created things: God's will and intention for each thing.
-- "The one Logos is many logoi, and the many logoi are one Logos." The one and the many reconciled in the Word. See [[The Problem of the One and the Many]].
-- The logoi aren't Platonic Forms existing on their own, but **God's wills**, freely chosen. Each creature's logos is its true nature and its end.
-    - God knows creatures "as His own acts of will" (Tanev).
-    - Each being's *logos* is **threefold**: essence, power, energy (Tanev).
-    - "According to nature" means "according to the *logos* of nature": God's intention for the creature.
-- "What was God doing before creation?" (Augustine's question): Maximus answers with the *logoi* (Manoussakis).
-- Knowing creation truly (*natural contemplation*, *theoria physike*) means seeing the logoi in things: the world as a book of the Word.
-    - **Harrington**: Rémi Brague's "**inclusion**": taking in foreign objects (texts, cultures) without absorbing them: distinctively European, and needed for scientific objectivity. In the *Questions to Thalassius*, contemplating the *logoi* of nature is a means to union with God, but Maximus "clears a space for the independent use of intellect that will later become the space of modern science".
+At the centre of Maximus's metaphysics is the claim that the **Logos**, the Word, contains the **logoi** of all created things. The Greek word can mean principles, reasons or "words", and for Maximus the logoi are God's will and intention for each thing. He states the relation in a famous formula: "The one Logos is many logoi, and the many logoi are one Logos." The one and the many are reconciled in the Word (see [[The Problem of the One and the Many]]). The logoi are not Platonic Forms existing on their own. They are **God's wills**, freely chosen, and each creature's logos is both its true nature and its end. Tanev stresses that God knows creatures "as His own acts of will", and that each being's *logos* is threefold, comprising essence, power and energy. To act "according to nature" therefore means to act "according to the *logos* of nature", in line with God's intention for the creature. Manoussakis notes that Maximus answers Augustine's question, what God was doing before creation, by appeal to the *logoi*.
 
-## 3. Motion: Genesis, Movement, Rest (Part I)
+To know creation truly, in what the tradition calls natural contemplation (*theoria physike*), is to see the logoi in things, so that the world becomes a book of the Word. Harrington connects this with Rémi Brague's idea of "inclusion", the capacity to take in foreign objects such as texts and cultures without absorbing them, which Brague regards as distinctively European and as necessary for scientific objectivity. In the *Questions to Thalassius* the contemplation of the *logoi* of nature is a means to union with God, but Harrington argues that Maximus "clears a space for the independent use of intellect that will later become the space of modern science".
 
-- Against **Origenism**, which taught: original rest (*stasis*) of minds in God → movement (*kinēsis*) as a fall → becoming (*genesis*) into bodies. Motion is a fall from unity.
-- Maximus reverses the triad: **genesis → kinesis → stasis**. Creatures are made, then **move** by nature toward God, then come to **rest** in Him. Motion isn't sin; it's the natural desire of a creature for its end.
-- Aristotle's influence: motion as actualising potency (Mantzanas's chapter). See [[Aristotle's Physics: Nature, Change and the Four Causes]].
-    - The key difference from Aristotle: for Maximus motion is primarily a **returning motion**: creation moving back to its source.
-    - Three kinds: motion **according to nature**, **returning** motion, motion **against nature** (sin).
-    - Von Balthasar: Maximus took Gregory of Nyssa's axiom that finite being is characterised by **interval** (*diastēma*) and therefore by motion: "time and space are the expression of finitude itself".
-- "**Nothing that is in motion has stopped before arriving at its object of desire**" (*Amb.* 7). The end of natural activity is "**repose** at the cause of created beings' motion".
-- The triad **being, well-being, ever-well-being**.
-- The end is **"ever-moving rest"** (*stasis aeikinētos*): rest that isn't stillness but endless movement in God. Like Gregory of Nyssa's *epektasis*.
-- Skliris's "three antinomies": **eschatological teleology** (the end comes from the future, God's goal, not from the past); **free dialectic** (the dialectic of being is fulfilled freely, not by necessity, unlike Hegel); **metaphysics of the resurrection** (the final state is bodily and personal).
-    - Maximus offers tools to go beyond Hegelian dialectic: a "**free dialectic**" where the synthesis isn't necessary but freely given.
-    - An "**Oriental voluntarism**" alternative to the Augustinian one that began Western voluntarism: will and energy belong to **nature**, which is good insofar as it is, and so must be saved entire (unlike Plotinus, for whom evil = non-being = matter).
-    - *Logos*, *tropos* and *end* can't be defined alone: each "breaks into" the others. The *tropos* is "a hypostatic response in a dialogue" with God's *logos*.
-    - Maximus's triads have a "**horseshoe**" form: the extremes meet, the centre mediates.
-    - An "**asymmetrical**" synthesis: Christology has the first and last word (the end is present in the beginning: eschatology).
-    - Theology "of God for His own sake" (negation, transcendence) is completed by Christology "of Christ for the sake of beings" (affirmation, presence).
-- Manoussakis puts Maximus between **Anaxagoras** (Mind moving things) and **Kierkegaard** (movement of the self toward God).
-    - ***Kinēsis*** is a nodal point where cosmology, anthropology and theology meet. All Presocratic philosophy is a philosophy of movement.
-    - Anaxagoras's answer to "why is there something?": "because it is best": the world exists because moved toward perfection by *Nous*.
-    - Plato made forms and participants static; Maximus makes participation **dynamic**.
-    - **Kierkegaard**'s "moment" (*Augenblick*) and his idea of "repetition"; Heidegger: Kierkegaard first comprehended the moment. Both Maximus and Kierkegaard reject Origen's account of the fall from rest.
+## 3. Motion: Genesis, Movement and Rest
 
-## 4. Holomerism (Tollefsen)
+The first part of the book is much concerned with motion, and the background is Maximus's argument against **Origenism**. The Origenists taught that minds were originally at rest (*stasis*) in God, that their movement (*kinēsis*) away from him was a fall, and that this fall led to becoming (*genesis*) in bodies. Motion, on this view, is a fall from unity. Maximus reverses the triad to **genesis, kinesis, stasis**. Creatures are made, then move by nature toward God, and then come to rest in him. Motion is not sin but the natural desire of a creature for its end.
 
-- The relation of **whole and parts** runs through everything: the universal and the particulars, the Church and the faithful, Christ and the members.
-- The whole is in each part without being divided, and each part is in the whole. A metaphysics where unity doesn't swallow difference.
-- The **circle** image: God is the centre from which the principles of beings stretch out like radii.
-- Two movements: **expansion** (*diastolē*: from genus to species to individuals) and **contraction** (*systolē*: gathering back).
-- Universals don't have their *logos* of being "by themselves" apart from particulars. All differences are present in the genus **potentially**; each species actualises one.
-- Human beings share with angels and animals, so the human *logos* is delimited by the *logoi* of other creatures too.
+Mantzanas's chapter traces the influence of Aristotle, for whom motion is the actualising of potency (see [[Aristotle's Physics: Nature, Change and the Four Causes]]). The key difference is that for Maximus motion is primarily a returning motion, creation moving back to its source. He distinguishes three kinds: motion according to nature, returning motion, and motion against nature, which is sin. Von Balthasar had already observed that Maximus took over Gregory of Nyssa's axiom that finite being is characterised by interval (*diastēma*) and therefore by motion, so that "time and space are the expression of finitude itself". Maximus puts the principle in the *Ambigua*: "Nothing that is in motion has stopped before arriving at its object of desire" (*Amb.* 7). The end of natural activity is "repose at the cause of created beings' motion". Alongside the triad of genesis, motion and rest he sets another, of being, well-being and ever-well-being. The final state is what he calls **ever-moving rest** (*stasis aeikinētos*), a rest that is not stillness but endless movement in God, much like Gregory of Nyssa's *epektasis*.
 
-**The system of relations** (Markov)
-- God is "immanently active in bringing things together"; the relations among creatures are determined by **divine energy** and belong to their **essences**, not just accidents.
-- "Relation" is the measure of union among beings and finally with God.
-- God isn't intelligible; the soul can reach a "**simple union**" beyond discursive thought only with "limitless movement".
-- Maximus doesn't arrange relations in a hierarchy of being as Dionysius does; even **marriage** becomes part of Christ's hypostatic life.
+Skliris reads Maximus through three "antinomies". The first is an eschatological teleology, in which the end comes from the future, as God's goal, not from the past. The second is a free dialectic: the dialectic of being is fulfilled freely and not by necessity, as it is in Hegel, so that Maximus offers tools for going beyond Hegelian dialectic toward a synthesis that is freely given. The third is a metaphysics of the resurrection, in which the final state is bodily and personal. Skliris also finds in Maximus an "Oriental voluntarism", an alternative to the Augustinian voluntarism with which the Western tradition began. For Maximus will and energy belong to **nature**, which is good insofar as it is, and must therefore be saved entire; this is unlike Plotinus, for whom evil is non-being and non-being is matter. Maximus's three terms *logos*, *tropos* and *end* cannot be defined alone, because each "breaks into" the others, and the *tropos* is "a hypostatic response in a dialogue" with God's *logos*. His triads have a "horseshoe" form, in which the extremes meet and the centre mediates. The synthesis is asymmetrical, since Christology has the first and last word and the end is present in the beginning. Theology "of God for His own sake", which works by negation and speaks of transcendence, is completed by Christology "of Christ for the sake of beings", which works by affirmation and speaks of presence.
 
-## 5. Language and Apophasis (Part II)
+Manoussakis places Maximus between **Anaxagoras**, with his Mind that moves things, and **Kierkegaard**, with his movement of the self toward God. *Kinēsis*, he argues, is a nodal point where cosmology, anthropology and theology meet, and all Presocratic philosophy is a philosophy of movement. Anaxagoras answered the question why there is something with "because it is best": the world exists because it is moved toward perfection by *Nous*. Plato made both the forms and their participants static, whereas Maximus makes participation dynamic. On the modern side, Manoussakis draws on Kierkegaard's "moment" (*Augenblick*) and his idea of "repetition", and on Heidegger's remark that Kierkegaard was the first to comprehend the moment. Both Maximus and Kierkegaard reject Origen's account of a fall from rest.
 
-- Constas: Scripture and the world are both **words** of the Word; language is a mode of incarnation.
-    - For Maximus, language is rooted in logic, and logic in ontology: an "**onto-logic**".
-    - Against readings of Gregory of Nyssa's spirituality as a "mysticism of the gap" (Blowers: Gregory risked grounding rational beings' stability only on their own uncertain moral movement): Maximus grounds it in the *logoi*.
-    - What seems "above" is really "**ahead**": reality coming to us from the future. Scripture's "shadow, image, and truth" (Heb 10:1).
-- Wood: Christ is "**both mere man and naked God**": the Incarnation itself is the logic of apophasis: God is revealed **in** hiddenness, most hidden when most revealed.
-    - "Out of his infinite longing for human beings, he has become truly and according to nature the very thing for which he longed" (*Amb. Th.* 5).
-    - How can the natures stay unmixed yet their activities be "innovated"? The **logos/tropos** distinction (sec. 6).
-    - Tabor: the disciples hadn't "cast off carnal life" but "were raised", their senses supplanted "by the activity of the Spirit".
-    - "When we say the Divine 'exists', we do not say it exists in a certain way." We negate both affirmation and negation, because Christ is **both** by nature. In Christ God is both the symbol and the symbolised.
-- **Depraz**: **negative theology** (God invisible, inexpressible, incomprehensible: negations of predicates) vs **apophaticism** (direct experience beyond concepts toward union).
-    - Maximus gives "form" to Nyssa's distinction between mystical and symbolic theology, and "dialectises" Dionysius's duality of affirmative and negative.
-    - **Yannaras** (*On the Absence and Unknowability of God*) and **Marion** (*God without Being*) radicalise this with Heidegger.
-- See [[Apophatic and Cataphatic Theology]].
+## 4. Holomerism and the System of Relations
 
-## 6. Person, Will and Nature (Part III)
+Tollefsen's chapter is on holomerism, the relation of **whole and parts**, which runs through all of Maximus's thought: the universal and its particulars, the Church and the faithful, Christ and his members. The whole is in each part without being divided, and each part is in the whole, which gives a metaphysics in which unity does not swallow difference. Maximus's favourite image is the circle, in which God is the centre from which the principles of beings stretch out like radii. Two movements structure the whole: an expansion (*diastolē*) from genus to species to individuals, and a contraction (*systolē*) that gathers them back. Universals do not have their *logos* of being "by themselves" apart from particulars. All the differences are present in the genus potentially, and each species actualises one of them. Because human beings share features with angels and with animals, the human *logos* is also delimited by the *logoi* of other creatures.
 
-**Logos and tropos** (Louth)
-- Every nature has a **logos of being** (what it is, fixed) and a **tropos of existence** (how it exists, its mode). Change and newness happen at the level of **mode**, not nature.
-    - *Logos* here means roughly "definition" (as in Plato).
-    - Persons **exist** (*hyparxis*, *hyphistanai*: hence *hypostasis*); natures **are** (*ousia*, *einai*).
-    - "**Every innovation takes place in relation to the mode of what is being innovated, not in relation to its principle of nature, because when a principle is innovated it results in the destruction of the nature.**"
-- In Christ, human nature is unchanged in its **logos**, but exists in a new **mode**: united to the divine Person. That's how deification works: our nature isn't changed into another nature; its **mode** is transformed.
-- The person is where the tropos lives: the ground of a later ontology of the person. See [[Nature and Person Distinction in Christology]], [[Action Is Not Proper to the Person]].
+Markov's chapter on the system of relations develops the point. God is "immanently active in bringing things together", and the relations among creatures are determined by **divine energy** and belong to their essences instead of being mere accidents. Relation becomes the measure of union among beings and finally of union with God. God himself is not intelligible, and the soul can reach a "simple union" beyond discursive thought only through "limitless movement". Unlike Dionysius, Maximus does not arrange relations in a hierarchy of being, and even **marriage** becomes part of Christ's hypostatic life.
 
-**The person** (Kapriev, Podbielski)
-- "**Individual**" (Latin *individuum*, Greek *atomon*, "indivisible") belongs to the **natural** order (division of genus and species), not the hypostatic. Leontius's *enhypostaton* keeps the distinction. Christ can't be called an "individual" because He doesn't fall under the division from genus to species.
-- Hypostasis: what exists "by itself", an essence with unique properties.
-- Two conceptual chains: **essence/nature – necessity – law** (*logos* of nature) vs **hypostasis/person – relation – freedom – love – grace** (*tropos*). Kapriev asks whether these can really be opposed (a debate with **Zizioulas**: see [[Being as Communion]]).
-- Deification is achieved in history: salvation (recovery of nature) is the first level; deification gives a **supernatural mode** of existence.
-- *Prosōpon* never lost its meaning "**face**". "Face to face" (1 Cor 13:12); "beholding with unveiled face the glory of the Lord, we are transformed into the same image" (2 Cor 3:18): seeing God's glory changes who we are.
+## 5. Language and Apophasis
 
-**The natural and gnomic will**
-- **Natural will** (*thelēma physikon*): the nature's inborn desire for its good, for being, for God. Christ has a human natural will.
-- **Gnomic will** (*gnōmē*): deliberation, hesitating between options: the will of a person who doesn't yet clearly see the good. It comes from ignorance after the Fall.
-- Christ has **no gnomic will**: not because He lacks a human will but because He never wavers. So Christ's human will freely and naturally follows the divine.
-- Freedom in the highest sense is **not choice between options** but freely willing the good without hesitation. Harper's chapter compares this to modern **compatibilism**.
-    - *Gnōmē* and *hexis* are both "inner striving" (*orexis endiathetos*): expressions of human freedom (Kapriev).
-    - Maximus pairs the corrupting laws of nature with the "**spiritual laws of nature**" renewed in Christ (Harper).
-    - Departing from Aristotle and Evagrius, he makes **love** the primary virtue and the very means of attaining a consubstantial mode of being (Harper).
-- Gethsemane: "not as I will, but as thou wilt" (Matt 26:39) shows two wills, the human freely aligning with the divine. See [[Synergy: Grace and Free Will]].
+The second part of the book turns to knowledge and language. Constas argues that for Maximus Scripture and the world are both words of the Word, and that language is a mode of incarnation. Language is rooted in logic and logic in ontology, giving what Constas calls an "onto-logic". He sets this against readings of Gregory of Nyssa's spirituality as a "mysticism of the gap"; Blowers had argued that Gregory risked grounding the stability of rational beings only on their own uncertain moral movement, whereas Maximus grounds it in the *logoi*. On Constas's reading, what seems "above" is really "ahead", reality coming to us from the future, in the sequence of "shadow, image, and truth" that Hebrews 10:1 describes.
 
-**Man as mediator** (Tanev, Kochaczyk-Bonińska)
-- Five divisions: uncreated/created, intelligible/sensible, heaven/earth, paradise/inhabited world, male/female. Man was called to unite them; Christ does it, starting from the last (born of a virgin) to the first (uniting creation to God).
-- Man as **co-creator** and priest of creation. See [[Image and Likeness]].
-    - The human vocation: all that is divine in man and the world "is active, and all that is human joins in this activity". Tanev compares this with Actor-Network Theory and innovation studies.
-- **The sexes** (Kochaczyk-Bonińska): two "sins": the first, blameworthy: the fall from good to evil by choice; the second, blameless: the change from incorruption to corruption, which follows.
-    - Sexual reproduction transmits the changed (mortal) nature.
-    - Christ "has done away with the division of nature into male and female, which human nature in no way needed for generation" (*Amb.* 41): in Christ a human is "simply a human person according to the divine purpose".
+Wood takes the Incarnation itself as the logic of apophasis. Christ is "both mere man and naked God", and in him God is revealed in hiddenness, most hidden when most revealed. "Out of his infinite longing for human beings, he has become truly and according to nature the very thing for which he longed" (*Amb. Th.* 5). This raises the question how the natures can remain unmixed while their activities are "innovated", and the answer lies in the distinction between logos and tropos discussed in the next section. Wood also discusses the Transfiguration on Tabor, where the disciples had not "cast off carnal life" but "were raised", their senses supplanted "by the activity of the Spirit". Maximus writes: "When we say the Divine 'exists', we do not say it exists in a certain way." We negate both affirmation and negation, because Christ is both by nature, and in Christ God is both the symbol and the thing symbolised.
 
-## 7. In Dialogue (Part IV)
+Depraz distinguishes **negative theology**, which denies predicates of God and calls him invisible, inexpressible and incomprehensible, from **apophaticism**, a direct experience beyond concepts that leads toward union. Maximus gives "form" to Gregory of Nyssa's distinction between mystical and symbolic theology, and "dialectises" Dionysius's duality of affirmative and negative theology. Yannaras, in *On the Absence and Unknowability of God*, and Marion, in *God without Being*, radicalise this line of thought with the help of Heidegger (see [[Apophatic and Cataphatic Theology]]).
 
-- **Loudovikos**: "analogical ecstasis": Maximus compared with Plotinus, Heidegger and Lacan on desire and the self going out of itself.
-    - Dionysius's **synergy**: "every hierarchical order is elevated toward divine synergy according to its own analogy." A reciprocity of **ecstatic love** between God and man.
-    - Plotinus: individual existence is a loss of Being, "a trace of life and intellect".
-    - Heidegger: man fulfils his essence as ecstasis answering Being's call. Lacan: "it is not really the Other that I love but his Desire for me."
-    - Maximus: God creating means God **wants** the world, opening Himself in incomprehensible ecstatic love and giving creation its own identity.
-- **Coyle**: Maximian echoes in Bonaventure's exemplarism.
-    - To be a creature is to have "a constitutive and determinative difference". Difference isn't from the Fall but the centre of an "**erotics of incarnation**": God wishes "always and in all things to accomplish the mystery of his embodiment" (*Amb.* 7).
-    - "Man will remain wholly man in soul and body... but will become wholly God in soul and body owing to grace."
-    - Bonaventure: the Good is "the first name of God"; in the Incarnation "the Exemplar becomes the Image".
-- **Cvetković**: God's oneness as a **unity of persons**.
-    - Maximus quotes Gregory Nazianzen almost verbatim but avoids identifying hypostases with **properties**.
-    - The analogy between Christ's hypostasis/natures and the Trinity is "the key for understanding the structure of reality".
-- **Steiris**: Maximus and al-Farabi on imagination.
-    - For Maximus, the mind perceives sensibles through **representation** (*phantasia*); mental images aren't certain knowledge.
-    - Imagination is tied to the fragmented **gnomic will**, a post-Fall condition.
-    - Al-Farabi rationalised **prophecy** through a perfected imagination; the difference is the role of imagination and prophecy.
+## 6. Person, Will and Nature
 
-## 8. Notes
+The third part concerns anthropology, and Louth's chapter sets out the distinction on which much of it depends. Every nature has a **logos of being**, what it is, which is fixed, and a **tropos of existence**, the mode in which it exists. Change and newness happen at the level of mode, not of nature. *Logos* here means roughly "definition", as in Plato. Persons **exist** (*hyparxis*, *hyphistanai*, from which comes *hypostasis*), while natures **are** (*ousia*, *einai*). Maximus states the rule plainly: "Every innovation takes place in relation to the mode of what is being innovated, not in relation to its principle of nature, because when a principle is innovated it results in the destruction of the nature." In Christ human nature is unchanged in its logos but exists in a new mode, united to the divine Person. This is also how deification works. Our nature is not changed into another nature; its mode is transformed. The person is where the tropos lives, and this provides the ground for a later ontology of the person (see [[Nature and Person Distinction in Christology]] and [[Action Is Not Proper to the Person]]).
 
-*Mine.*
+Kapriev and Podbielski write on the person. The word "individual" (Latin *individuum*, Greek *atomon*, "indivisible") belongs to the natural order, to the division of genus into species, and not to the hypostatic order. Leontius's concept of the *enhypostaton* preserves this distinction, and Christ cannot be called an "individual" because he does not fall under the division from genus to species. A hypostasis is what exists "by itself", an essence with unique properties. Kapriev identifies two conceptual chains, one running from essence or nature through necessity to law (the *logos* of nature), the other from hypostasis or person through relation, freedom and love to grace (the *tropos*). He asks whether the two can really be opposed, which puts him in debate with **Zizioulas** (see [[Being as Communion]]). Deification is achieved in history: salvation, the recovery of nature, is the first level, and deification gives a supernatural mode of existence. The word *prosōpon* never lost its meaning of "face". Paul speaks of seeing "face to face" (1 Cor 13:12), and of how "beholding with unveiled face the glory of the Lord, we are transformed into the same image" (2 Cor 3:18): seeing God's glory changes who we are.
 
-- **Logos and tropos** is probably the single most useful idea here: it explains theosis without pantheism (nature remains, mode changes), and the Incarnation without confusion.
-- The **genesis–kinesis–stasis** reversal shows how the Fathers used Platonic and Aristotelian material but changed the story: motion is good, the end is ahead, and the body is included. See [[Christian Platonism]].
-- The **gnomic will** idea answers the "free will = ability to choose evil" assumption: the saints and Christ are **more** free, not less, for not wavering.
-- Read with Lossky ch. 7 and Bradshaw ch. 8.
+The distinction between the natural and the gnomic will follows from the same principles. The **natural will** (*thelēma physikon*) is a nature's inborn desire for its good, for being and for God, and Christ has a human natural will. The **gnomic will** (*gnōmē*) is deliberation, hesitation between options, the will of a person who does not yet see the good clearly; it arises from the ignorance that followed the Fall. Christ has no gnomic will, not because he lacks a human will, but because he never wavers, and so his human will freely and naturally follows the divine. Freedom in the highest sense is therefore not a choice between options but the free willing of the good without hesitation. Harper's chapter compares this view to modern compatibilism. Kapriev notes that *gnōmē* and *hexis* are both forms of "inner striving" (*orexis endiathetos*) and so are expressions of human freedom. Harper adds that Maximus pairs the corrupting laws of nature with the "spiritual laws of nature" renewed in Christ, and that, departing from Aristotle and Evagrius, he makes **love** the primary virtue and the very means of attaining a consubstantial mode of being. Gethsemane, with its prayer "not as I will, but as thou wilt" (Matt 26:39), shows the two wills, the human freely aligning itself with the divine (see [[Synergy: Grace and Free Will]]).
+
+Tanev and Kochaczyk-Bonińska write on man as mediator. Maximus lists five divisions in reality: uncreated and created, intelligible and sensible, heaven and earth, paradise and the inhabited world, male and female. Man was called to unite them, and Christ does so, starting from the last, by being born of a virgin, and ending with the first, by uniting creation to God. Man is thus co-creator and priest of creation (see [[Image and Likeness]]). The human vocation is a state in which all that is divine in man and the world "is active, and all that is human joins in this activity", and Tanev compares this with Actor-Network Theory and with innovation studies. Kochaczyk-Bonińska's subject is the sexes. Maximus speaks of two "sins". The first is blameworthy, the fall from good to evil by choice; the second is blameless, the change from incorruption to corruption that follows from it. Sexual reproduction transmits the changed, mortal nature. Christ "has done away with the division of nature into male and female, which human nature in no way needed for generation" (*Amb.* 41), and in him a human being is "simply a human person according to the divine purpose".
+
+## 7. Maximus in Dialogue
+
+The fourth part brings Maximus into conversation with other thinkers. Loudovikos develops the idea of "analogical ecstasis", comparing Maximus with Plotinus, Heidegger and Lacan on desire and on the self's going out of itself. He starts from Dionysius's notion of **synergy**: "every hierarchical order is elevated toward divine synergy according to its own analogy." The result is a reciprocity of ecstatic love between God and man. For Plotinus, by contrast, individual existence is a loss of Being, "a trace of life and intellect". Heidegger has man fulfil his essence as an ecstasis answering the call of Being, and Lacan writes that "it is not really the Other that I love but his Desire for me." For Maximus, God's creating means that God **wants** the world, opening himself in incomprehensible ecstatic love and giving creation its own identity.
+
+Coyle traces Maximian echoes in Bonaventure's exemplarism. To be a creature is to have "a constitutive and determinative difference". Difference does not come from the Fall but stands at the centre of an "erotics of incarnation", for God wishes "always and in all things to accomplish the mystery of his embodiment" (*Amb.* 7). "Man will remain wholly man in soul and body... but will become wholly God in soul and body owing to grace." Bonaventure, for his part, calls the Good "the first name of God" and says that in the Incarnation "the Exemplar becomes the Image".
+
+Cvetković writes on God's oneness as a unity of persons. Maximus quotes Gregory Nazianzen almost verbatim but avoids identifying the hypostases with **properties**, and the analogy between Christ's hypostasis and natures on the one hand and the Trinity on the other is "the key for understanding the structure of reality". Steiris compares Maximus and al-Farabi on imagination. For Maximus the mind perceives sensible things through representation (*phantasia*), and mental images are not certain knowledge. Imagination is tied to the fragmented gnomic will and so belongs to the condition after the Fall. Al-Farabi, by contrast, rationalised **prophecy** as the work of a perfected imagination, and the difference between the two thinkers lies in the role each gives to imagination and prophecy.
+
+## 8. Assessment
+
+The distinction between logos and tropos is probably the single most useful idea in the book. It explains theosis without pantheism, because the nature remains while the mode changes, and it explains the Incarnation without confusion of the natures. The reversal of the Origenist triad into genesis, motion and rest shows how the Fathers used Platonic and Aristotelian material while changing the story: motion is good, the end lies ahead, and the body is included (see [[Christian Platonism]]). The doctrine of the gnomic will answers the common assumption that free will is the ability to choose evil. On Maximus's account the saints and Christ are more free, not less, because they do not waver. The book is best read alongside Lossky's chapter 7 and Bradshaw's chapter 8.
+
+## Conclusion
+
+The contributors present Maximus as a philosopher whose central ideas form a coherent alternative to the main Western line. The logoi make the world a set of divine intentions gathered in the one Logos. The reversed triad of genesis, motion and rest makes motion a creature's natural return to God, ending in an ever-moving rest. Holomerism and the system of relations let unity and difference stand together. The distinction between the logos of nature and the tropos of existence explains how Christ's humanity, and ours in deification, can be renewed without ceasing to be human, and the doctrine of the natural and gnomic will locates true freedom in unwavering love of the good. Set beside Anaxagoras, Plotinus, Kierkegaard, Heidegger, Lacan, Bonaventure and al-Farabi, Maximus emerges as a thinker who still has something distinctive to say.
 
 ## Related
 

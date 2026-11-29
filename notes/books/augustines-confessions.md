@@ -3,131 +3,85 @@ id: B-0007
 date: 2025-02-15
 title: "Augustine's Confessions: Memory, Time and the Restless Heart"
 tags: [philosophy, theology, patristics, epistemology]
-summary: "Augustine's Confessions book by book. The restless heart, the pear theft, Manichaeism, the Platonists, the garden in Milan, Ostia with Monica; then the philosophical books: memory as the \"vast palace\" where God is found (X), time as the distension of the soul (XI), and creation and Genesis (XII–XIII). Plus the Orthodox view of Augustine."
+summary: "A book-by-book reading of Augustine's Confessions, from the restless heart and the pear theft through the Manichees, the Platonists, the garden in Milan and the vision at Ostia. The note then turns to the philosophical books: memory as the 'vast palace' in which God is found (X), time as a distension of the soul (XI), and creation and Genesis (XII–XIII). It ends with the place of Augustine in the Orthodox Church."
 author: St. Augustine of Hippo
 source: Augustine, Confessions; Augustine on Memory; The Cambridge Companion to Augustine's Confessions; Augustine, Confessions, trans. F. J. Sheed
 aliases: ["Confessions: Memory, Time and the Restless Heart", Confessions, Augustine's Confessions, Restless Heart, Augustine on Time, Augustine on Memory]
 ---
 
-Written c. 397–400, when Augustine had become bishop of Hippo. The first autobiography in the Western sense, but it's really one long **prayer**, addressed to God throughout. *Confessio* means three things: confession of **sin**, confession of **praise**, confession of **faith**. Thirteen books: I–IX his life up to his mother's death, X his present state (memory), XI–XIII on Genesis 1 (time, creation).
+Augustine wrote the *Confessions* around 397–400, after he had become bishop of Hippo. It is often called the first autobiography in the Western sense, but it is really one long prayer, addressed to God from beginning to end. The Latin *confessio* carries three meanings at once: the confession of sin, the confession of praise and the confession of faith. The work has thirteen books. Books I–IX tell the story of his life up to his mother's death, Book X examines his present state through the question of memory, and Books XI–XIII comment on the first chapter of Genesis, treating time and creation.
 
-## Books I–IX: The Story
+## 1. The Story, Books I–IX
 
-| Book     | Content |
-| -------- | --- |
-| **I**    | "**Thou hast made us for Thyself, and our heart is restless until it rest in Thee.**" Infancy: already sin (the baby jealous of its foster-brother at the breast). Schooling, Latin and Greek, weeping for Dido |
-| **II**   | Age 16. **The pear theft**: stealing pears he didn't want, just for the sake of doing wrong with friends. Analysing why: love of evil itself, a perverse imitation of God's freedom |
-| **III**  | Carthage: "I came to Carthage, where a cauldron of unholy loves sang all around me." Cicero's *Hortensius* turns him to love wisdom. Joins the **Manichees**: two principles, good and evil, God as a kind of material light |
-| **IV**   | Teaching rhetoric. Living with a concubine (unnamed), a son, Adeodatus. **Death of a friend**: grief because he loved a mortal as if immortal. See [[Friendship and Love in Ancient and Medieval Thought]] |
-| **V**    | Disillusioned with the Manichee bishop Faustus. To Rome, then **Milan**: hears **Ambrose** preach; allegorical reading of the OT removes his objections |
-| **VI**   | Monica follows; his concubine sent away for an arranged marriage. "Give me chastity and continence, but not yet." |
-| **VII**  | **The books of the Platonists** (Plotinus, Porphyry): God is immaterial; evil is privation, not a substance. A glimpse of God "in the flash of a trembling glance". But they didn't tell him that "**the Word was made flesh**". See [[Christian Platonism]] |
-| **VIII** | **The garden in Milan**: torn between two wills. Hears a child's voice: "**tolle, lege**" (take up and read). Opens Paul: Rom 13:13-14, "put ye on the Lord Jesus Christ, and make not provision for the flesh". Converts. "The divided will" |
-| **IX**   | Baptised by Ambrose (Easter 387). **The vision at Ostia** with Monica: together they rise in conversation beyond all creatures to Wisdom itself, touch it for an instant. Monica dies days later. Augustine's grief |
+The first book opens with the sentence that governs the whole work: "Thou hast made us for Thyself, and our heart is restless until it rest in Thee." Augustine finds sin already in infancy, in the baby jealous of its foster-brother at the breast, and then recalls his schooling in Latin and Greek, where he wept for Dido. In Book II, at the age of sixteen, comes the pear theft. He stole pears he did not want, simply for the sake of doing wrong with his friends, and his analysis of why he did it concludes that he loved evil itself, in a perverse imitation of God's freedom.
 
-**Infancy, schooling and ambition**
-- "Since nothing that is could exist without You, You must in some way be in all that is: therefore also in me." (I)
-- His nurses' milk: "it was not my mother or my nurses who stored their breasts for me: it was Yourself, using them" (I).
-- "The innocence of children is in the **helplessness of their bodies** rather than any quality in their minds." (I)
-    - Christ commended "the low stature of childhood": **humility**, not innocence (I).
-- Grammar school: everyone can spell "Aeneas" by agreed convention. A man who "drops an h" and says "'uman being" is more despised than one who **hates** a human being: "thus breaking a law of God" (I).
-- "I make no accusation against the words, which are choice and precious vessels, but against the **wine of error** in them, poured out by teachers already drunk with it." (I)
-- His father's sacrifice for his studies was praised, but from "vain ambition"; Monica thought study would help bring him to God (II).
-- The "**Overturners**" (*eversores*): students who bullied newcomers (III).
-- Carthage students rioted; Rome's students cheated teachers of fees by switching masters together; so Milan (V).
-- The **drunken beggar** in Milan: "he was the happier man": he got wine by wishing luck to all; Augustine by lying got only empty praise (VI).
+Book III takes him to Carthage: "I came to Carthage, where a cauldron of unholy loves sang all around me." There Cicero's *Hortensius* turned him to the love of wisdom, and he joined the Manichees, who taught two principles, good and evil, and thought of God as a kind of material light. In Book IV he is teaching rhetoric and living with an unnamed concubine, by whom he has a son, Adeodatus. The death of a friend brings a grief that he later understands as the consequence of loving a mortal as if he were immortal (see [[Friendship and Love in Ancient and Medieval Thought]]). Book V records his disillusionment with the Manichee bishop Faustus and his move to Rome and then to Milan, where he heard Ambrose preach, and Ambrose's allegorical reading of the Old Testament removed his objections to it. In Book VI Monica follows him, and his concubine is sent away so that an arranged marriage can go ahead; this is the book of the famous prayer, "Give me chastity and continence, but not yet."
 
-**Love, fear and grief**
-- Adolescence: "I did not keep the measure of mind to mind, which is **the luminous line of friendship**; but mists steamed up to cloud my heart so I could not distinguish the white light of love from the fog of lust." (II)
-- The concubine: a woman "not joined to me in lawful marriage" (IV).
-- **Fear** "is the recoil from a sudden threat to something one holds dear... but nothing new or sudden can happen to You... where is safety secure save in You?" (II)
-- Theatre: why do we enjoy watching suffering? "When a man suffers himself it is called **misery**; when he suffers in another's suffering it is called **pity**." He wanted sorrows that only "scratched the surface", which became inflamed like fingernail scratches (III).
-- The friend's death: "I had spilt out my soul upon the sand, in loving a mortal man as if he were never to die." (IV)
-    - "The Word Himself calls you to return; with Him is the place of peace that shall not be broken, where your love will not be forsaken unless it first forsake." (IV)
+Book VII describes the books of the Platonists, Plotinus and Porphyry, from which he learned that God is immaterial and that evil is a privation, not a substance. He glimpsed God "in the flash of a trembling glance", but the Platonists did not tell him that "the Word was made flesh" (see [[Christian Platonism]]). Book VIII is the book of the garden in Milan, where he was torn between two wills, the problem of the divided will. He heard a child's voice saying "tolle, lege" (take up and read), opened Paul at Romans 13:13–14, "put ye on the Lord Jesus Christ, and make not provision for the flesh", and was converted. In Book IX he is baptised by Ambrose at Easter 387. Then comes the vision at Ostia, in which Augustine and Monica rise together in conversation beyond all creatures to Wisdom itself and touch it for an instant. Monica dies a few days later, and the book ends with Augustine's grief.
 
-**Wisdom, the Manichees and the Platonists**
-- Cicero's *Hortensius*: to love "not this or that school but **Wisdom itself**". But it lacked "the name of Your Son, which my infant heart had drunk in with my mother's milk" (III).
-- Scripture at first seemed crude next to Cicero. The Manichees "cried out 'Truth, truth'... but the thing was nowhere in them". Col 2:8: "beware lest any man cheat you by philosophy." (III)
-- He consulted **astrologers** ("mathematicians") since they offered no sacrifices; they make the stars, not man, guilty of sin (IV).
-    - **Firminus** and the slave boy born at the same instant with opposite fates: so horoscopes, when right, are right by chance (VII).
-- His first book, *On the Beautiful and the Fitting*: beauty as what is so of itself, the fitting as what suits another. He couldn't conceive the incorporeal: "because I did not see these things in my mind, I concluded I could not see my mind" (IV).
-- The Manichee bishop **Faustus**: charming, but caught in errors about astronomy; Augustine learned "a thing is not true because eloquently said, nor false because badly said" (V).
-- He wasn't yet Catholic, but no longer thought the Catholic view indefensible (V).
-- He refused to entrust "my sick soul to the philosophers, because they were without the saving name of Christ" (VI).
-- Authority of Scripture: "since men had not the strength to discover truth by pure reason, we needed the authority of Holy Writ." (VI)
-- Epicurus would have won "the palm in my judgment" if Augustine hadn't believed in the soul's life after death and judgement (VI).
-- **Nebridius**'s argument against the Manichees: if the dark power could harm God, God is corruptible; if not, why fight? The Manichees "preferred to hold that Your substance suffered evil than that their own substance committed it" (VII).
-- The incorruptible is greater than the corruptible, so God must be incorruptible (VII).
-- The **books of the Platonists**, "translated from Greek into Latin", given by "an incredibly conceited man". They said "In the beginning was the Word", but not "He came unto His own, and His own received Him not" (VII).
-- He then thought of Christ as an excellent man with "more perfect participation in wisdom", not "the very Person of Truth" (VII).
-- On evil: "Every part is defective that is not in harmony with the whole"; acts can seem blameworthy to men and approved by God, depending on the doer's mind (III).
-    - Evil as discord: some things seem evil because they don't harmonise with others, but harmonise with yet others and are good in themselves (VII).
+## 2. Infancy, Schooling and Ambition
 
-**Conversion, Monica and Ostia**
-- **Alypius**, addicted to gladiator shows (VI).
-- Monica on the sea voyage reassured the **sailors** in a storm (VI).
-- Simplicianus tells the conversion of **Marius Victorinus**, the famous rhetorician with a statue in the Forum, who insisted on professing his faith publicly. "Victory over the enemy is greater when we win from him a man whom he holds more strongly." (VIII)
-- **Two wills**: like a man who wants to get up but sinks back into a doze. "The first course delighted and convinced my mind, the second delighted my body and held it in bondage." "There are two wills in us because neither is entire." (VIII)
-- **Ponticianus** tells of St. **Antony** and of two officials converted by reading his *Life* (VIII).
-- "Take and read": "a boy's voice or a girl's voice, I do not know, a sort of sing-song" (VIII).
-- He resigned his teaching (citing lung trouble) and was baptised with **Alypius** and Adeodatus (IX).
-- Monica as a girl: an old servant kept the girls from drinking water between meals: "now you drink water because you're not allowed wine; when you're mistress of the cellars, you'll despise water but the habit of drinking will remain." Yet Monica developed a secret habit of sipping wine, cured when a maid called her a "wine-bibber" (IX).
-- Ostia: "What am I still doing here?" Monica no longer cared to be buried in her own land. Wisdom "simply is, for it is eternal" (IX).
-- After her death he went to the **bath** "because I had heard it drives anxiety from the mind": it didn't (IX).
+The narrative books are full of reflections that go beyond the story. In Book I Augustine reasons that "Since nothing that is could exist without You, You must in some way be in all that is: therefore also in me." Even his nurses' milk is God's gift: "it was not my mother or my nurses who stored their breasts for me: it was Yourself, using them". He denies that infants are innocent in any moral sense. "The innocence of children is in the helplessness of their bodies rather than any quality in their minds", and when Christ commended "the low stature of childhood", it was humility he meant, not innocence.
 
-## Book X: Memory
+His account of grammar school is an attack on the values of his education. Everyone can spell "Aeneas" because of an agreed convention, yet a man who "drops an h" and says "'uman being" is more despised than one who hates a human being, "thus breaking a law of God" (I). He does not blame literature as such: "I make no accusation against the words, which are choice and precious vessels, but against the wine of error in them, poured out by teachers already drunk with it." (I) In Book II he notes that his father's sacrifices for his studies were praised, though they came from "vain ambition", while Monica hoped that study would help bring him to God. In Carthage he kept company with the "Overturners" (*eversores*), students who bullied newcomers (III). His teaching career moved for similar reasons. The students in Carthage rioted, and those in Rome cheated their teachers of fees by switching masters together, and so he went to Milan (V). There he saw a drunken beggar and judged that "he was the happier man", since the beggar got his wine by wishing luck to all, while Augustine by lying got only empty praise (VI).
 
-- Who am I **now**? "I have become a question to myself."
-    - Why confess to men? "As if it were they who would cure all that is evil in me." "There is something of man that even the spirit of man in him does not know."
-- Where is God found? Not in the earth, sea, sky: "**we are not your God; seek above us**". He turns inward, to **memory**.
-    - He **asks creation**: "I asked the winds... and the whole air answered: 'Anaximenes was wrong; I am not God.' I asked the whole frame of the universe and it answered: 'I am not He, but He made me.'"
-- Memory is a "**vast palace**", "fields and spacious halls": images of things sensed; skills and learning (not as images but the things themselves: numbers, logic); feelings remembered without being felt; even forgetting is remembered.
-    - I distinguish the scent of lilies from violets while smelling nothing; recall joy without being joyful.
-    - Searching for a forgotten **name**, we reject wrong names until the right one comes, which we recognise.
-- We seek the **happy life** (*beata vita*); everyone wants it, so somehow we remember it. Happiness is "**joy in the truth**", and truth is God.
-    - But "the flesh lusts against the spirit", so they settle for what they can.
-- So God is in the memory, though not in any place there: "**Late have I loved Thee, O Beauty so ancient and so new, late have I loved Thee! Thou wast within, and I without.**"
-- The rest of X: his present temptations: the lust of the flesh, of the eyes (curiosity), and the pride of life (1 John 2:16).
-    - **Lust of the flesh**: food: "Who is not carried somewhat beyond the necessary?"
-    - **Lust of the eyes**: curiosity, "experiments with the body's aid cloaked under the name of learning": we say "see how it sounds" for all the senses.
-    - **Pride of life**: "the desire to be feared and loved by men for no other reason than the joy I get from it".
-- Augustine on memory became the basis for his psychological image of the Trinity: memory, understanding, will (*De Trinitate*).
+## 3. Love, Fear and Grief
 
-## Book XI: Time
+Augustine's analysis of his own loves is one of the book's great strengths. Of his adolescence he writes: "I did not keep the measure of mind to mind, which is the luminous line of friendship; but mists steamed up to cloud my heart so I could not distinguish the white light of love from the fog of lust." (II) The concubine of Book IV is a woman "not joined to me in lawful marriage". Fear, too, is traced back to its object. Fear "is the recoil from a sudden threat to something one holds dear... but nothing new or sudden can happen to You... where is safety secure save in You?" (II)
 
-Starts from "In the beginning God created": what was God doing before He made heaven and earth? (One joker's answer: preparing hell for those who ask such questions.) Augustine's answer: there **was no before**: time is a creature; God made time with the world. God is in an eternal present.
+The theatre raises the question why we enjoy watching suffering. "When a man suffers himself it is called misery; when he suffers in another's suffering it is called pity." He wanted sorrows that only "scratched the surface", but they became inflamed like the scratches of fingernails (III). The death of his friend in Book IV shows the same disorder at its worst: "I had spilt out my soul upon the sand, in loving a mortal man as if he were never to die." The remedy is a love that cannot be lost: "The Word Himself calls you to return; with Him is the place of peace that shall not be broken, where your love will not be forsaken unless it first forsake." (IV)
 
-- "We exist because we were made; we did not exist before we existed to give ourselves existence."
-- God didn't create by words sounding in time, or there'd have been a creature before creation.
-- On the joker: "I would much rather say '**I don't know**', when I don't, than ridicule someone who asked a profound question."
+## 4. Wisdom, the Manichees and the Platonists
 
-**What is time?** "If no one asks me, I know; if I want to explain it to one who asks, I don't know."
-- Past is no longer; future not yet; present has no duration (it passes instantly). So how can time be measured, or exist at all?
-- Answer: past, present and future exist **in the soul**:
-    - the present of things past: **memory**
-    - the present of things present: **attention** (*contuitus*)
-    - the present of things future: **expectation**
-- Time is a ***distentio animi***: a **stretching of the mind**. When reciting a psalm, expectation shrinks, memory grows, attention passes the words from one to the other.
-    - Measuring a line of verse: "*Deus creator omnium*", eight syllables, short and long alternately. "It is not the syllables I measure, for they are now no more, but something which remains engraved in my **memory**." A long future is "a long expectation"; a long past "a long memory".
-- Our life is scattered, "distended" through time; we're called to be gathered into the One, to **extension** toward what is ahead (Phil 3:13), not distension.
-- Contrast Aristotle (time is the number of motion). See [[Aristotle's Physics: Nature, Change and the Four Causes]], [[Presentism vs Eternalism]].
+Augustine's intellectual path begins with Cicero's *Hortensius*, which taught him to love "not this or that school but Wisdom itself". But the book lacked "the name of Your Son, which my infant heart had drunk in with my mother's milk" (III). Scripture at first seemed crude to him beside Cicero. The Manichees "cried out 'Truth, truth'... but the thing was nowhere in them", and he applies to them Colossians 2:8: "beware lest any man cheat you by philosophy." (III) He also consulted astrologers, called "mathematicians", because they offered no sacrifices, though their teaching made the stars and not man guilty of sin (IV). He was later cured of this by the story of Firminus, who was born at the same instant as a slave boy, and the two had opposite fates; horoscopes, he concluded, are right by chance when they are right at all (VII).
 
-## Books XII–XIII: Creation
+His first book, *On the Beautiful and the Fitting*, defined beauty as what is so of itself and the fitting as what suits something else. At that stage he could not conceive the incorporeal: "because I did not see these things in my mind, I concluded I could not see my mind" (IV). The Manichee bishop Faustus was charming but was caught in errors about astronomy, and from him Augustine learned that "a thing is not true because eloquently said, nor false because badly said" (V). He was not yet a Catholic, but he no longer thought the Catholic view indefensible (V). Still he refused to entrust "my sick soul to the philosophers, because they were without the saving name of Christ" (VI). He came to accept the authority of Scripture on the ground that "since men had not the strength to discover truth by pure reason, we needed the authority of Holy Writ." (VI) Epicurus, he admits, would have won "the palm in my judgment" if Augustine had not believed in the soul's life after death and in judgement (VI).
 
-- **XII**: "heaven and earth" in Gen 1:1: the **heaven of heaven** (the intellectual creation that contemplates God, outside time) and the **formless matter**. Many interpretations can be true if they're true and fit the faith; Moses may have meant all of them.
-    - Formless matter is "first" not in time, "because the forms of things give rise to time".
-    - When interpreters fight ("Moses meant what I think"): "**Why should he not have meant both, if both are true**... why should we not believe that Moses saw them all?"
-- **XIII**: allegory of the days of creation as the creation of the **Church**: the firmament is Scripture, the waters are the nations, the lights are the saints. The seventh day, without evening: eternal rest in God. "Thou wilt rest in us, as now Thou workest in us."
-    - "I call Thee into my soul, which Thou dost make ready to receive Thee by the desire Thou dost inspire in it."
+The break with Manichaeism came through argument. Nebridius put a dilemma to the Manichees: if the dark power could harm God, then God is corruptible, and if it could not, there was no reason to fight it. The Manichees, Augustine says, "preferred to hold that Your substance suffered evil than that their own substance committed it" (VII). He also reasoned that the incorruptible is greater than the corruptible, and so God must be incorruptible (VII). Then came the books of the Platonists, "translated from Greek into Latin" and given to him by "an incredibly conceited man". They said "In the beginning was the Word", but not "He came unto His own, and His own received Him not" (VII). At this stage he thought of Christ as an excellent man with "more perfect participation in wisdom", not as "the very Person of Truth" (VII).
 
-## Notes
+His thinking about evil develops across the narrative. In Book III he already holds that "Every part is defective that is not in harmony with the whole", and that acts can seem blameworthy to men and yet be approved by God, depending on the mind of the doer. In Book VII he understands evil as discord: some things seem evil because they do not harmonise with certain others, but they harmonise with yet others and are good in themselves.
 
-*Mine.*
+## 5. Conversion, Monica and Ostia
 
-- The book shows **conversion** as a reorientation of desire, not just a change of opinions: the "restless heart" and the divided will. Very close to the Orthodox view of repentance (*metanoia*). See [[Repentance as Metanoia: A Change of Mind, Not a Payment]].
-- The theory of time is still discussed (Husserl and Heidegger build on it).
-- **Augustine and Orthodoxy**: he's a saint in the Orthodox Church (Blessed Augustine; *The Place of Blessed Augustine in the Orthodox Church*, Fr. Seraphim Rose). But the Orthodox reject the later Augustinian doctrines that came to dominate the West: inherited guilt, predestination, the psychological Trinity grounding the Filioque, created grace. See [[Ancestral Sin vs Original Sin]], [[Augustine's Christology: Possible Heresies]], [[Divine Illumination]].
-- The *Confessions* itself is the least controversial part of him: the Orthodox read it as spiritual literature.
+The road to conversion runs through other people's stories. His friend Alypius was addicted to the gladiator shows (VI), and Monica, on the sea voyage to Italy, reassured the sailors in a storm (VI). Simplicianus told Augustine of the conversion of Marius Victorinus, the famous rhetorician with a statue in the Forum, who insisted on professing his faith publicly. "Victory over the enemy is greater when we win from him a man whom he holds more strongly." (VIII)
+
+Augustine's analysis of the two wills is the philosophical centre of Book VIII. He was like a man who wants to get up but sinks back into a doze. "The first course delighted and convinced my mind, the second delighted my body and held it in bondage." The division is not between two natures but within a single incomplete will: "There are two wills in us because neither is entire." (VIII) Ponticianus then told of St. Antony and of two officials converted by reading his *Life* (VIII), and in the garden came the voice that said "Take and read", "a boy's voice or a girl's voice, I do not know, a sort of sing-song" (VIII). Afterwards he resigned his teaching, citing lung trouble, and was baptised with Alypius and Adeodatus (IX).
+
+Book IX also contains a portrait of Monica. As a girl she was brought up by an old servant who kept the girls from drinking water between meals, telling them: "now you drink water because you're not allowed wine; when you're mistress of the cellars, you'll despise water but the habit of drinking will remain." Monica nonetheless developed a secret habit of sipping wine, and she was cured of it when a maid called her a "wine-bibber" (IX). At Ostia she asked, "What am I still doing here?", and she no longer cared to be buried in her own land. The Wisdom they touched together "simply is, for it is eternal" (IX). After her death Augustine went to the bath "because I had heard it drives anxiety from the mind", but it did not (IX).
+
+## 6. Book X: Memory
+
+With Book X Augustine turns from the past to the question of who he is now. "I have become a question to myself." He asks why he should confess to men at all, "As if it were they who would cure all that is evil in me", and observes that "There is something of man that even the spirit of man in him does not know."
+
+The search for God begins outside. Earth, sea and sky all answer, "we are not your God; seek above us". He asks creation directly: "I asked the winds... and the whole air answered: 'Anaximenes was wrong; I am not God.' I asked the whole frame of the universe and it answered: 'I am not He, but He made me.'" So he turns inward, to memory. Memory is a "vast palace", with "fields and spacious halls". It holds images of things sensed. It holds skills and learning, such as numbers and logic, and these are present not as images but as the things themselves. It holds feelings that are remembered without being felt, and even forgetting is remembered. I can distinguish the scent of lilies from that of violets while smelling nothing, and recall joy without being joyful. When we search for a forgotten name, we reject the wrong names until the right one comes, and we recognise it.
+
+Memory leads to God through desire. Everyone seeks the happy life (*beata vita*), and since everyone wants it, we must somehow remember it. Happiness is "joy in the truth", and truth is God. But "the flesh lusts against the spirit", and so men settle for what they can get. God is therefore in the memory, though not in any place there, and this discovery prompts the book's most famous lines: "Late have I loved Thee, O Beauty so ancient and so new, late have I loved Thee! Thou wast within, and I without."
+
+The rest of Book X examines his present temptations under the three heads of 1 John 2:16: the lust of the flesh, the lust of the eyes and the pride of life. The lust of the flesh appears in eating: "Who is not carried somewhat beyond the necessary?" The lust of the eyes is curiosity, "experiments with the body's aid cloaked under the name of learning", and its hold on all the senses shows in the way we say "see how it sounds". The pride of life is "the desire to be feared and loved by men for no other reason than the joy I get from it". Augustine's account of memory later became the basis of his psychological image of the Trinity in *De Trinitate*, as memory, understanding and will.
+
+## 7. Book XI: Time
+
+Book XI starts from the words "In the beginning God created" and from the question of what God was doing before He made heaven and earth. One joker answered that He was preparing hell for those who ask such questions. Augustine refuses the joke: "I would much rather say 'I don't know', when I don't, than ridicule someone who asked a profound question." His own answer is that there was no before. Time is a creature, God made time together with the world, and God himself is in an eternal present. "We exist because we were made; we did not exist before we existed to give ourselves existence." Nor did God create by words sounding in time, for then there would have been a creature before creation.
+
+This leads to the famous question of what time is. "If no one asks me, I know; if I want to explain it to one who asks, I don't know." The past is no longer, the future is not yet, and the present has no duration, since it passes instantly. It is then hard to see how time can be measured, or how it can exist at all. Augustine's answer is that past, present and future exist in the soul. The present of things past is memory, the present of things present is attention (*contuitus*), and the present of things future is expectation. Time is a ***distentio animi***, a stretching of the mind. When I recite a psalm, expectation shrinks, memory grows, and attention passes the words from the one to the other. He illustrates this by measuring a line of verse, "*Deus creator omnium*", eight syllables, alternately short and long. "It is not the syllables I measure, for they are now no more, but something which remains engraved in my memory." A long future is therefore "a long expectation", and a long past "a long memory".
+
+The theory of time has a spiritual meaning. Our life is scattered, "distended" through time, and we are called to be gathered into the One, to an extension toward what is ahead (Philippians 3:13) instead of a distension. The view stands in contrast to Aristotle's, for whom time is the number of motion (see [[Aristotle's Physics: Nature, Change and the Four Causes]] and [[Presentism vs Eternalism]]).
+
+## 8. Books XII–XIII: Creation
+
+Book XII interprets "heaven and earth" in Genesis 1:1 as the heaven of heaven, the intellectual creation that contemplates God outside time, and the formless matter. Formless matter is "first" not in time, "because the forms of things give rise to time". Augustine allows that many interpretations can be true, provided they are true and fit the faith, and Moses may have meant all of them. When interpreters fight, each insisting "Moses meant what I think", he asks: "Why should he not have meant both, if both are true... why should we not believe that Moses saw them all?"
+
+Book XIII reads the days of creation as an allegory of the creation of the Church. The firmament is Scripture, the waters are the nations and the lights are the saints. The seventh day, which has no evening, is eternal rest in God: "Thou wilt rest in us, as now Thou workest in us." The book ends as it began, in prayer: "I call Thee into my soul, which Thou dost make ready to receive Thee by the desire Thou dost inspire in it."
+
+## 9. Assessment
+
+The *Confessions* presents conversion as a reorientation of desire, not merely a change of opinions. The restless heart and the divided will are the book's real subjects, and in this it comes very close to the Orthodox understanding of repentance as *metanoia* (see [[Repentance as Metanoia: A Change of Mind, Not a Payment]]). Its theory of time is still discussed, and Husserl and Heidegger both build on it.
+
+Augustine's standing in Orthodoxy is more complicated. He is a saint of the Orthodox Church, where he is called Blessed Augustine, and Fr. Seraphim Rose wrote *The Place of Blessed Augustine in the Orthodox Church*. But the Orthodox reject the later Augustinian doctrines that came to dominate the West: inherited guilt, predestination, the psychological Trinity that grounds the Filioque, and created grace (see [[Ancestral Sin vs Original Sin]], [[Augustine's Christology: Possible Heresies]] and [[Divine Illumination]]). The *Confessions* itself is the least controversial part of his work, and the Orthodox read it as spiritual literature.
+
+## Conclusion
+
+The *Confessions* is a prayer that tells the story of a restless heart: a child already marked by sin, a student and teacher drawn by ambition, a Manichee who could not conceive the incorporeal, a reader of the Platonists who still lacked the incarnate Word, and a divided will healed in the garden at Milan and lifted for a moment at Ostia. The later books turn the story into philosophy. Memory proves to be a palace in which God is found, though in no place there, and time proves to be the soul's own stretching between memory and expectation, from which it is called to be gathered into the One. The creation books read Genesis as the making of the Church and end in the hope of God's rest in us. For the Orthodox, whatever their reservations about Augustine's later doctrines, the book remains spiritual literature.
 
 ## Related
 
