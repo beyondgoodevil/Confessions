@@ -3,133 +3,93 @@ id: B-0008
 date: 2026-03-09
 title: The Ontological Argument
 tags: [philosophy, metaphysics, logic, apologetics, theology]
-summary: Proving God from the concept of God. Anselm, Descartes and Leibniz, the modal versions (Malcolm, Hartshorne, Plantinga), Gödel, and Maydole's own. What parodies show, Kant's objection, and why it all comes down to one premise. Plus my notes on how the East has treated it.
+summary: "Ontological arguments try to prove that God exists from the concept of God alone. Following Maydole's chapter, this note covers Anselm, Descartes and Leibniz, the modal versions of Malcolm, Hartshorne and Plantinga, Gödel's proof and Maydole's own. It explains what parodies show, Kant's objection, and why everything comes down to the premise that God's existence is possible, and ends with my notes on how the East has treated the argument."
 author: Robert E. Maydole
 source: "The Blackwell Companion to Natural Theology, eds. Craig and Moreland (2009), ch. 10"
 ---
 
-**Ontological arguments** try to prove God exists from general principles plus what God *is*, with no premise about the world. Maydole's chapter reconstructs six historical versions in symbolic logic and adds two of his own. Most of it is formal derivations I didn't work through. I read the prose around them. Background needed: [[Modal Logic: Necessity and Possibility]].
+**Ontological arguments** try to prove that God exists from general principles together with what God *is*, without any premise about the world. Robert Maydole's chapter in *The Blackwell Companion to Natural Theology* reconstructs six historical versions in symbolic logic and adds two of his own. Most of the chapter consists of formal derivations, which I did not work through; I read the prose around them. The background needed is in [[Modal Logic: Necessity and Possibility]].
 
 ## 1. How Maydole Tests an Argument
 
-Four tests, applied to each version:
+Maydole applies four tests to each version.
 
 1. **Valid?**
 2. **Premises true?**
 3. **Question-begging?**
 4. **Can it be parodied?**
 
-On parodies. A parody = same form, absurd conclusion. It refutes the original in one of two ways:
-
-- same form + true premises + false conclusion → the form is **invalid**
-- both valid, and the parody's premises are *at least as justifiable* → the original must have an unjustified premise
-
-So to beat a parody you show it's invalid, or that one of its premises is worse than yours.
+The last test needs explaining, because parodies have been the commonest reply to the ontological argument. A parody has the same form as the original but an absurd conclusion, and it refutes the original in one of two ways. If it has the same form, true premises and a false conclusion, then the form is **invalid**. If both arguments are valid and the parody's premises are *at least as justifiable* as the original's, then the original must contain an unjustified premise. To defeat a parody, therefore, one must show either that it is invalid or that one of its premises is worse than one's own.
 
 ## 2. Anselm
 
-*Proslogion* 2 (c. 1078). God = "that than which nothing greater can be conceived".
+In *Proslogion* 2, written about 1078, Anselm defines God as "that than which nothing greater can be conceived", and argues as follows.
 
-1. Even the fool (Ps 14:1) understands the phrase. So this being exists **in the understanding**.
+1. Even the fool (Ps 14:1) understands the phrase, so this being exists **in the understanding**.
 2. Suppose it exists *only* in the understanding.
-3. Then it can be conceived to exist in reality too, which is greater.
-4. So something greater than "that than which nothing greater can be conceived" can be conceived. Contradiction.
+3. Then it can be conceived to exist in reality as well, which is greater.
+4. So something greater than "that than which nothing greater can be conceived" can be conceived, which is a contradiction.
 5. So it exists in reality.
 
-Maydole's notes:
+Maydole makes several observations. "Greater" means objectively better or more worthy, and the argument assumes a **great chain of being**, in which a horse is better than a tree and a man than a horse; Anselm argues that the chain has a top. Strictly, it is the *concept* that is in the understanding, not the being, and Maydole tidies this up. The argument also needs to quantify over **possible** things that may not exist. With those repairs, his reconstruction comes out valid.
 
-- "Greater" = objectively better, more worthy. Assumes a **great chain of being**: a horse is better than a tree, a man than a horse. Anselm argues for a top.
-- Strictly the *concept* is in the understanding, not the being. He tidies that.
-- Needs quantifying over **possible** things that may not exist.
-- With those repairs his reconstruction comes out valid.
-
-**Gaunilo's island.** A monk, same century: by the same reasoning, the greatest conceivable island exists.
-
-- Maydole's reply: whichever way you formalise it, either a premise is false (for any island a greater is conceivable: there's no maximum number of palm trees) or the parody is invalid.
-- Anselm's own reply was the same idea: the argument only works for what can't be thought not to exist.
+The first parody was Gaunilo's island. Gaunilo, a monk of the same century, argued that by the same reasoning the greatest conceivable island must exist. Maydole replies that however one formalises the parody, either a premise is false, because for any island a greater one can be conceived (there is no maximum number of palm trees), or the parody is invalid. Anselm's own reply rested on the same idea: the argument works only for what cannot be thought not to exist.
 
 ## 3. Descartes and Leibniz
 
-*Meditation V*:
+Descartes' version, in the fifth *Meditation*, is shorter.
 
-1. God = a supremely perfect being.
-2. Existence (really: **necessary** existence) is a perfection.
+1. God is a supremely perfect being.
+2. Existence (really, **necessary** existence) is a perfection.
 3. So God has it, as surely as a triangle has angles summing to two right angles.
 
-- Maydole: Descartes can't mean bare existence is in the concept, or he begs the question. What's in the concept is "exists necessarily *if at all*".
-- **Leibniz's addition**: the argument only shows God exists *if God is possible*. A "greatest number" sounds fine and is contradictory. So first prove **all perfections are compatible**. His proof: perfections are simple and positive, so they can't conflict.
+Maydole argues that Descartes cannot mean that bare existence is contained in the concept, or he would beg the question. What the concept contains is existing necessarily *if at all*. **Leibniz** added that the argument shows only that God exists *if God is possible*. A "greatest number" sounds coherent and is in fact contradictory, so one must first prove that **all perfections are compatible**. His proof was that perfections are simple and positive, and so cannot conflict.
 
-**Kant's objection**: "existence is not a real predicate".
-
-- A hundred real thalers contain no more *in concept* than a hundred possible ones. Saying a thing exists adds nothing to what it is.
-- Maydole: Kant is "half right". Existence can't be part of a thing's concept (that would beg the question). But it's still a property things have: real thalers improve my finances and possible ones don't.
-- And the modal versions don't use *existence* as the perfection. They use **necessary existence**, which clearly does distinguish kinds of thing.
+**Kant's objection** was that "existence is not a real predicate". A hundred real thalers contain no more *in concept* than a hundred possible ones, and to say that a thing exists adds nothing to what it is. Maydole thinks Kant is "half right". Existence cannot be part of a thing's concept, since that would beg the question, but it is still a property that things have: real thalers improve my finances and possible ones do not. In any case, the modal versions do not use *existence* as the perfection. They use **necessary existence**, which clearly does distinguish kinds of thing.
 
 ## 4. The Modal Versions
 
-Twentieth century. Malcolm and Hartshorne noticed a second argument in *Proslogion* 3.
-
-Core form (Hartshorne):
+In the twentieth century Malcolm and Hartshorne noticed a second argument in *Proslogion* 3. Hartshorne gives its core form.
 
 1. Possibly, a perfect being exists. ◇G
 2. Necessarily, if a perfect being exists, it exists necessarily. □(G → □G) ("Anselm's principle")
 3. So a perfect being exists.
 
-In S5, 1 and 2 give □G.
+In the modal system S5, premises 1 and 2 yield □G.
 
-**Plantinga's "victorious" version** (1974):
+**Plantinga's "victorious" version** of 1974 works with two defined notions. **Maximal excellence** is being omniscient, omnipotent and morally perfect, and **maximal greatness** is being maximally excellent in *every* possible world. The premise is that maximal greatness is possibly exemplified. Since a property that is had in every world or in none must be had if it is possibly had, maximal greatness is exemplified in every world, including this one.
 
-- **Maximal excellence** = omniscient, omnipotent, morally perfect.
-- **Maximal greatness** = maximally excellent in *every* possible world.
-- Premise: maximal greatness is possibly exemplified.
-- A property that's had in every world or none, if possibly had, is had. So it's exemplified in every world, including this one.
+All three arguments are valid, and everything hangs on the first premise. Hartshorne proposed using the other proofs to show that a perfect being is conceivable. Malcolm argued that the concept has a place in people's lives and so is not self-contradictory. Plantinga holds that the premise is rational to accept, though he does not claim that the argument is a proof; Maydole remarks drily that this is "hardly the highest standard for what counts as rational!"
 
-All three are valid. Everything hangs on premise 1. What they say for it:
-
-- Hartshorne: use the other proofs to show it's conceivable.
-- Malcolm: the concept has a place in people's lives, so it's not self-contradictory.
-- Plantinga: it's rational to accept, though he doesn't claim it's a proof. (Maydole, drily: "hardly the highest standard for what counts as rational!")
-
-**The reverse parody.** This is the real problem:
+The real problem is the reverse parody.
 
 1. Possibly, a perfect being does **not** exist. ◇¬G
-2. Same Anselm's principle.
+2. Anselm's principle, as before.
 3. So a perfect being does not exist.
 
-Equally valid. So whoever starts decides the outcome. "Possibly God exists" is not the modest premise it sounds like: for a necessary being, possible = actual. And "I can conceive it" doesn't establish possibility either way.
-
-So the ontological argument at least proves this: **God's existence is either necessary or impossible**. There's no "happens to exist" or "happens not to". That's worth having.
+This is equally valid, so whoever moves first decides the outcome. "Possibly God exists" is not the modest premise it sounds like, because for a necessary being what is possible is actual. Nor does "I can conceive it" establish possibility either way. The ontological argument does at least prove that **God's existence is either necessary or impossible**. There is no question of God happening to exist or happening not to, and that conclusion is worth having.
 
 ## 5. Gödel
 
-- Two handwritten pages, 1970, shown to Dana Scott. Published after his death.
-- An axiom system about **positive properties** (roughly: pure perfections, involving no privation).
-    - a property or its negation is positive, not both
-    - what a positive property entails is positive
-    - being **God-like** (having every positive property) is positive
-    - necessary existence is positive
-- Theorem: a God-like being necessarily exists.
-- The possibility premise is *derived* here, not assumed: positive properties can't entail a contradiction, so being God-like is possible. This is Leibniz's compatibility proof done rigorously.
-- Known problem (Sobel): the axioms as given imply **modal collapse**, everything true is necessarily true. Later versions (Anderson and others) repair it.
+Gödel's version survives in two handwritten pages from 1970, which he showed to Dana Scott and which were published after his death. It is an axiom system about **positive properties**, roughly the pure perfections that involve no privation. Its axioms state that a property or its negation is positive, but not both; that whatever a positive property entails is positive; that being **God-like**, which means having every positive property, is positive; and that necessary existence is positive. The theorem is that a God-like being necessarily exists.
+
+What is distinctive here is that the possibility premise is *derived* and not assumed: positive properties cannot entail a contradiction, so being God-like is possible. This is Leibniz's compatibility proof done rigorously. There is a known problem, identified by Sobel: the axioms as given imply **modal collapse**, so that everything true is necessarily true. Later versions, by Anderson and others, repair this.
 
 ## 6. Maydole's Own: The Modal Perfection Argument
 
-- A **perfection** = a property it's necessarily better to have than not.
-- **Supreme** = nothing could be greater, and it's greater than everything else.
+Maydole's own argument defines a **perfection** as a property that it is necessarily better to have than not to have, and calls a being **supreme** if nothing could be greater and it is greater than everything else. Its premises are these.
 
 1. If a property is a perfection, its negation isn't.
 2. Perfections entail only perfections.
 3. Being supreme is a perfection.
 
-From these: possibly a supreme being exists. Then by modal logic: one does, and only one.
+From these it follows that a supreme being possibly exists, and then, by modal logic, that one does exist, and only one. The advantage, as with Gödel, is that the possibility premise is proved from other premises, so the reverse parody has nothing to take hold of. Maydole argues that parodies built on being "almost supreme" fail, because being almost supreme is not a perfection. He admits the costs: the argument uses the Barcan formula, which is controversial, and premise 3 carries a great deal of weight.
 
-- Advantage: like Gödel, the possibility premise is proved from other premises, so the reverse parody has nothing to grab.
-- He argues "almost supreme" parodies fail because being almost supreme isn't a perfection.
-- Costs he admits: it uses the Barcan formula (controversial), and premise 3 carries a lot.
-
-His conclusion is restrained: some ontological arguments are sound, non-question-begging and parody-proof. "Good logic does convince sometimes. Other times, something else is needed."
+His conclusion is restrained. Some ontological arguments, he holds, are sound, do not beg the question and resist parody. "Good logic does convince sometimes. Other times, something else is needed."
 
 ## 7. Where It Stands
+
+The versions can be compared on their validity and their weak points.
 
 | Version                          | Valid?                | Weak point |
 | -------------------------------- | --------------------- | --- |
@@ -139,30 +99,29 @@ His conclusion is restrained: some ontological arguments are sound, non-question
 | Gödel                            | yes                   | what "positive" means; modal collapse |
 | Maydole                          | yes                   | Barcan formula; premise 3 |
 
-General worries:
-
-- **S5.** Needed throughout. See [[Modal Logic: Necessity and Possibility]] sec. 5.
-- **Conceivable ≠ possible.**
-- **Begging the question?** In a valid argument the conclusion is always "in" the premises. The question is whether you could reasonably accept the premises without already believing the conclusion. For the possibility premise that's doubtful.
-- Aquinas rejected Anselm's argument: God's existence is self-evident *in itself* but not *to us*, since we don't know His essence. Feser doesn't include an ontological argument among his five either.
+Some worries apply to all of them. They need S5 throughout (see [[Modal Logic: Necessity and Possibility]] sec. 5). What is conceivable is not necessarily possible. And there is the charge of begging the question. In any valid argument the conclusion is in some sense "in" the premises, so the real question is whether one could reasonably accept the premises without already believing the conclusion, and for the possibility premise that is doubtful. Aquinas rejected Anselm's argument on the ground that God's existence is self-evident *in itself* but not *to us*, since we do not know His essence. Feser, likewise, does not include an ontological argument among his five proofs.
 
 ## 8. The East and the Ontological Argument
 
-*Mine.*
+*These are my own notes.*
 
-- It's a Western argument. Anselm, 1070s, Latin. I don't know of any Eastern Father who argues this way, and there's a reason.
-- **We don't have a concept of God's essence.** The argument starts from *what God is* and reads existence off it. Orthodox theology says what God is, is unknowable: we know *that* He is and know Him in His energies, not the definition of His essence. If so there's nothing to run the argument on. This is close to Aquinas's objection, and the East would press it harder. See [[Essence-Energies Distinction]].
-- "That than which nothing greater can be conceived" is, to be fair, a *negative* description. It doesn't claim to grasp God. Anselm even says in ch. 15 that God is greater than can be conceived. So it's nearer to apophatic theology than it looks, and it's written as a prayer ("faith seeking understanding"), not as a proof for atheists.
-- **"I AM."** Exodus 3:14, ὁ ὤν, on every icon of Christ. God as the one whose very name is being. The ontological argument is a philosopher's way of saying God can't be thought of as possibly not existing. As an argument it may fail; as an expression of what "God" means it's right.
-- **What it gets right for apologetics**: God isn't one more thing that might or might not be there, like a planet. Either necessary or impossible. That changes what counts as evidence. "There's no evidence for God, like there's none for unicorns" misunderstands the kind of claim. Same lesson as the cosmological arguments: see [[The Leibnizian Cosmological Argument]] sec. 5.
-- **Perfect-being theology** as a *method* (work out God's attributes by asking what's greatest) is riskier. It can produce a God of the philosophers who's too great to become incarnate or to suffer. The Cross isn't what anyone would have deduced. See [[God Being Pure Act Makes Incarnation Impossible]].
-- Link to TAG: both say God's existence isn't a contingent matter to be settled by sampling the world. But TAG argues from what reasoning presupposes, not from a definition. See [[TAG]], [[Philosophy of Logic: What Grounds the Laws of Logic]] sec. 6.
+The ontological argument is a Western argument, Latin and from the 1070s. I know of no Eastern Father who argues this way, and there is a reason. The argument starts from *what God is* and reads His existence off it, but Orthodox theology holds that what God is cannot be known. We know *that* He is, and we know Him in His energies, but we have no definition of His essence, and so there is nothing for the argument to run on. This is close to Aquinas's objection, and the East would press it harder (see [[Essence-Energies Distinction]]).
+
+To be fair to Anselm, "that than which nothing greater can be conceived" is a *negative* description, which does not claim to grasp God. In chapter 15 Anselm even says that God is greater than can be conceived. The argument is therefore nearer to apophatic theology than it looks, and it is written as a prayer, in the spirit of "faith seeking understanding", not as a proof for atheists. The name "I AM" in Exodus 3:14, ὁ ὤν, written on every icon of Christ, presents God as the one whose very name is being. The ontological argument is a philosopher's way of saying that God cannot be thought of as possibly not existing. As an argument it may fail, but as an expression of what "God" means it is right.
+
+For apologetics, what the argument gets right is that God is not one more thing that might or might not be there, like a planet. He is either necessary or impossible, and that changes what counts as evidence. The complaint that there is no evidence for God, just as there is none for unicorns, misunderstands the kind of claim being made. The cosmological arguments teach the same lesson (see [[The Leibnizian Cosmological Argument]] sec. 5).
+
+Perfect-being theology as a *method*, working out God's attributes by asking what is greatest, is riskier. It can produce a God of the philosophers who is too great to become incarnate or to suffer, and the Cross is not what anyone would have deduced (see [[God Being Pure Act Makes Incarnation Impossible]]). There is also a link with the transcendental argument (TAG). Both say that God's existence is not a contingent matter to be settled by sampling the world, but TAG argues from what reasoning presupposes, not from a definition (see [[TAG]] and [[Philosophy of Logic: What Grounds the Laws of Logic]] sec. 6).
 
 ## 9. To Do
 
 - Read *Proslogion* 2–4 and 15, and Gaunilo and Anselm's reply. Short.
 - Plantinga, *The Nature of Necessity* ch. 10, or the simpler version in *God, Freedom, and Evil*.
 - Find out exactly what the "modal collapse" in Gödel's proof is and whether it's the same thing as the collapse worry about the PSR.
+
+### Conclusion
+
+Every ontological argument tries to read God's existence off His concept. Anselm's and Descartes' versions can be made valid, but they depend on contested claims about greatness and about existence as a perfection, and Kant's objection is at least half right. The modal versions avoid treating bare existence as a perfection, but they stand or fall with the premise that God's existence is possible, which the reverse parody shows to be no more modest than its denial. Gödel and Maydole try to prove that premise from others, at the price of controversial axioms. What the arguments do establish is that God's existence is either necessary or impossible. From the Orthodox side, the deeper difficulty is that we have no grasp of God's essence from which to reason, though Anselm's own description is more apophatic than it first appears.
 
 ## Related
 

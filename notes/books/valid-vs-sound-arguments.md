@@ -3,27 +3,26 @@ id: B-0021
 date: 2026-09-06
 title: Valid vs Sound Arguments
 tags: [philosophy, logic]
-summary: The basic vocabulary. Argument, valid, sound, logical form, the three ways to attack an argument, deductive vs inductive.
+summary: "The basic vocabulary of logic from the first chapter of Gensler's Introduction to Logic. It explains what an argument is, what it means for one to be valid or sound, why validity depends on form, the three ways of attacking an argument, and the difference between deductive and inductive reasoning."
 author: Harry J. Gensler
 source: "Introduction to Logic, 2nd ed. (Routledge, 2010), ch. 1"
 ---
 
-First-chapter stuff from Gensler, but everything else depends on it and people (me included) mix the words up constantly.
+This is first-chapter material from Harry Gensler's *Introduction to Logic*, but everything else in logic depends on it, and people (me included) mix the words up constantly. The chapter sets out what an argument is, what it means for an argument to be valid and what more it takes to be sound, why validity is a matter of form, and how an argument can be attacked. It ends by separating deductive from inductive reasoning, to which the word "valid" does not apply.
 
-## 1. Argument
+## 1. Arguments
 
-- An **argument** = premises + a conclusion. Premises are the evidence, the conclusion is what they're supposed to support.
-- **Logic** = analysing and appraising arguments.
-- ∴ means "therefore".
+An **argument** is a set of premises together with a conclusion. The premises are the evidence, and the conclusion is what they are supposed to support. **Logic** is the analysis and appraisal of arguments. In setting arguments out, the sign ∴ means "therefore".
 
-## 2. Valid
+## 2. Validity
+
+The central idea of the chapter is validity, which Gensler defines as follows.
 
 > **Valid**: it would be contradictory (impossible) for the premises to be all true and the conclusion false.
 
-- Says *nothing* about whether the premises are true. Only that the conclusion follows.
-- Assumes the words mean the same thing all the way through. (If they shift, that's equivocation.)
+The definition says nothing at all about whether the premises are in fact true. It says only that the conclusion follows from them. It also assumes that the words keep the same meaning all the way through the argument; if a word shifts its sense between premise and conclusion, the argument commits equivocation.
 
-Gensler's test question, which about half his students get wrong:
+Gensler offers a test question which about half his students get wrong. The two arguments below look almost the same.
 
 |                                   |                                   |
 | --------------------------------- | --------------------------------- |
@@ -32,11 +31,11 @@ Gensler's test question, which about half his students get wrong:
 | ∴ You didn't oversleep.           | ∴ You aren't late.                |
 | **valid**                         | **invalid**                       |
 
-Second one fails because you could be late for some other reason (car wouldn't start).
+The first is valid. The second fails because you could be late for some other reason, for instance because your car wouldn't start, so the premises can be true while the conclusion is false.
 
 ## 3. Form
 
-Validity comes from **form**, not content. Swap in letters:
+Validity comes from the **form** of an argument, not from its content. This can be seen by replacing the particular statements with letters.
 
 | Valid       | Invalid     |
 | ----------- | ----------- |
@@ -44,17 +43,15 @@ Validity comes from **form**, not content. Swap in letters:
 | Not-B       | Not-A       |
 | ∴ Not-A     | ∴ Not-B     |
 
-- Any argument with the left form is valid, whatever A and B are. "If you're in France you're in Europe; you're not in Europe; so you're not in France."
-- Same content in the right-hand form: "you're not in France; so you're not in Europe." You might be in Italy.
-- Left = modus tollens. Right = denying the antecedent. See [[Propositional Logic Cheat Sheet]].
-- This is why logic is "topic-neutral". The same forms work for cooking, physics, theology.
+Any argument with the form on the left is valid, whatever A and B stand for: "If you're in France you're in Europe; you're not in Europe; so you're not in France." Put the same content into the form on the right and the argument breaks down, for from "you're not in France" it does not follow that "you're not in Europe", since you might be in Italy. The valid form is called modus tollens and the invalid one denying the antecedent (see [[Propositional Logic Cheat Sheet]]). Because validity depends only on form, logic is "topic-neutral": the same forms work for cooking, physics and theology alike.
 
-## 4. Sound
+## 4. Soundness
+
+Validity is not enough to make an argument good, because a valid argument can start from false premises. Soundness adds the missing condition.
 
 > **Sound**: valid **and** every premise true.
 
-- Conclusion of a sound argument is always true.
-- Two ways to be unsound:
+The conclusion of a sound argument is always true. An argument can therefore be unsound in two ways: it can be valid but have a false premise, or its conclusion can fail to follow.
 
 | False premise                   | Doesn't follow              |
 | ------------------------------- | --------------------------- |
@@ -63,37 +60,34 @@ Validity comes from **form**, not content. Swap in letters:
 | ∴ Gensler is a millionaire.     | ∴ Gensler is a millionaire. |
 | valid, unsound                  | invalid                     |
 
-So the combinations:
+Putting the two conditions together gives four combinations.
 
 |             | premises all true                   | a premise false                     |
 | ----------- | ----------------------------------- | ----------------------------------- |
 | **valid**   | sound, conclusion must be true      | unsound, conclusion could be either |
 | **invalid** | unsound, conclusion could be either | unsound, conclusion could be either |
 
-Only the top-left box guarantees anything.
+Only the top-left box guarantees anything about the conclusion. In the other three it may be true or false.
 
 ## 5. How to Attack an Argument
 
-Three options, and only three:
+It follows from these definitions that there are three ways, and only three, of attacking an argument.
 
-1. Show a **premise is false**.
-2. Show the **conclusion doesn't follow** (invalid).
-3. Show a premise is **very uncertain**. Weaker, but arguments are only as strong as their premises.
+1. Show that a **premise is false**.
+2. Show that the **conclusion doesn't follow**, so that the argument is invalid.
+3. Show that a premise is **very uncertain**. This is weaker, but an argument is only as strong as its premises.
 
-Things to remember:
+Two consequences are worth remembering. First, refuting an argument **doesn't refute its conclusion**. The conclusion might still be true, and there might be a better argument for it; to show that a view is false you need an argument of your own against it. Second, once someone has given a valid argument, "well, my opinion is different" is no reply. You have to pick out a premise and challenge it. Gensler's example is Michelle Obama on the "Bradley effect" in 2008: her argument was valid, so the only question was whether premise 2 was true.
 
-- Refuting an argument **doesn't refute its conclusion**. The conclusion might still be true and there might be a better argument for it. To show a view is false you need your own argument against it.
-- Once someone gives a valid argument, "well, my opinion is different" isn't a reply. You have to pick a premise. (Gensler's example is Michelle Obama on the "Bradley effect" in 2008. Valid, so the only question was whether premise 2 was true.)
-
-This is useful for the apologetics notes. Most of the listed fallacies are really ways of failing 1 or 2 while looking like you haven't.
+This is useful for the apologetics notes. Most of the fallacies usually listed are really ways of failing the first or second test while appearing not to.
 
 ## 6. Usage
 
-- **Statements** are true or false.
-- **Arguments** are valid or invalid, sound or unsound.
-- "That's a valid point", "a false argument": fine in ordinary speech, wrong in logic.
+Logic uses these words more strictly than ordinary speech does. **Statements** are true or false, while **arguments** are valid or invalid, sound or unsound. Phrases such as "that's a valid point" or "a false argument" are fine in ordinary speech but wrong in logic.
 
-## 7. Deductive vs Inductive
+## 7. Deductive and Inductive Arguments
+
+The vocabulary so far belongs to deductive arguments. A deductive argument claims that its conclusion follows necessarily, while an inductive argument claims only that it follows probably, and the two are judged by different standards.
 
 | Deductive | Inductive |
 | --- | --- |
@@ -101,13 +95,15 @@ This is useful for the apologetics notes. Most of the listed fallacies are reall
 | All who live in France live in Europe. Pierre lives in France. ∴ Pierre lives in Europe. | Most who live in France speak French. Pierre lives in France. That's all we know. ∴ Pierre (probably) speaks French. |
 | valid / invalid | strong / weak |
 
-- An inductive argument can have true premises and a false conclusion without anything having gone wrong (Pierre is the Polish ambassador's son).
-- "Valid" only applies to the left column.
+An inductive argument can have true premises and a false conclusion without anything having gone wrong: Pierre might turn out to be the Polish ambassador's son. For this reason "valid" applies only to deductive arguments.
 
-## 8. To Follow Up
+## 8. Questions to Follow Up
 
-- Gensler says untrained intuitions about validity are unreliable but trainable. Interesting next to the question of what makes the laws valid at all. See [[Philosophy of Logic: What Grounds the Laws of Logic]].
-- Circular arguments are technically *valid* (if P then P). So why are they bad? Because they don't give anyone a reason. See [[The Fallacy of Circular Reasoning]].
+Two questions lead on from the chapter. Gensler says that untrained intuitions about validity are unreliable but can be trained, which is interesting alongside the question of what makes the laws of logic valid in the first place (see [[Philosophy of Logic: What Grounds the Laws of Logic]]). And circular arguments are technically *valid*, since "if P then P" cannot have a true premise and a false conclusion. Why, then, are they bad? Because they give no one a reason to accept the conclusion (see [[The Fallacy of Circular Reasoning]]).
+
+### Conclusion
+
+An argument is valid when its premises could not all be true with its conclusion false, and sound when it is valid and its premises are in fact true. Validity depends on form, which is why logic applies to any subject. An argument can be attacked only by challenging a premise or by showing that the conclusion does not follow, and defeating an argument does not by itself show its conclusion false. The terms valid and sound belong to deductive arguments; inductive arguments are instead strong or weak.
 
 ## Related
 

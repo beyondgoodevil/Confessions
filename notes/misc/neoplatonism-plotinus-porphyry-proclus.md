@@ -3,21 +3,23 @@ id: M-0321
 date: 2026-10-14
 title: "Neoplatonism: Plotinus, Porphyry, Proclus"
 tags: [philosophy, metaphysics, neoplatonism, theology]
-summary: The last great pagan philosophy and the background to the Cappadocians, Augustine, Dionysius and Maximus. The figures and works, the One, Intellect and Soul, procession and return, matter and evil, the ascent, theurgy, Proclus's henads and triads, and what the Fathers took and refused.
+summary: "Neoplatonism was the last great pagan philosophy and the background to the Cappadocians, Augustine, Dionysius and Maximus. This note sets out its main figures and works, the One, Intellect and Soul, procession and return, matter and evil, the ascent, theurgy, and Proclus's henads and triads. It ends with what the Fathers took from it and what they refused."
 ---
 
-The dominant philosophy from the mid-3rd to the mid-7th century. "Neoplatonism" is a modern label. They called themselves Platonists, and aimed at one synthesis of Plato, Aristotle, Pythagoras and Greek religion (but not Epicureans or Stoic materialism).
-
-Background I keep needing for [[St. Dionysius the Areopagite]], [[The Logoi of Creation in St. Maximus]], [[Emanationism]] and [[Neoplatonic Idea of Divine Simplicity]].
+Neoplatonism was the dominant philosophy from the middle of the third century to the middle of the seventh. The name is a modern label: its adherents called themselves Platonists, and they aimed at a single synthesis of Plato, Aristotle, Pythagoras and Greek religion, though not of the Epicureans or of Stoic materialism. It is background I keep needing for [[St. Dionysius the Areopagite]], [[The Logoi of Creation in St. Maximus]], [[Emanationism]] and [[Neoplatonic Idea of Divine Simplicity]].
 
 ## 1. Two Basic Ideas
 
-1. **Mind before matter.** Consciousness (*nous*) is more real than the physical world, and prior to it. A form of idealism.
-2. **One first principle.** Everything depends on one source: "the First", "the One", "the Good".
+Neoplatonism rests on two ideas.
 
-The problem that follows: how does a physical, many-sided world come from one principle that's neither physical nor many?
+1. **Mind before matter.** Consciousness (*nous*) is more real than the physical world, and prior to it. This is a form of idealism.
+2. **One first principle.** Everything depends on a single source, called "the First", "the One" or "the Good".
 
-## 2. Who
+The problem that follows from these is how a physical, many-sided world can come from one principle that is neither physical nor many.
+
+## 2. The Figures
+
+The school's main figures and works can be set out as follows.
 
 | Who             | Dates       | Main works | Note |
 | --------------- | ----------- | --- | --- |
@@ -30,84 +32,47 @@ The problem that follows: how does a physical, many-sided world come from one pr
 | Simplicius      | 6th c.      | commentaries on Aristotle | preserved much of the Presocratics |
 | John Philoponus | 6th c.      | *Against Proclus on the Eternity of the World* | Christian; attacked the eternal world |
 
-**529**: Justinian's law closes the Academy in Athens. Philosophy continues in Alexandria and Constantinople, taught by Christians.
+In 529 a law of Justinian closed the Academy in Athens. Philosophy continued in Alexandria and Constantinople, but it was now taught by Christians.
 
 ## 3. The Three Hypostases
 
-*Enneads* V.1, "On the Three Primary Hypostases".
+Plotinus's answer to the problem of the one and the many is set out in *Enneads* V.1, "On the Three Primary Hypostases". At the top is **the One**, also called the Good, which is absolute unity beyond being and thought. It cannot strictly be described at all; one cannot even say that it "thinks" or that it "is". Next comes **Intellect** (*Nous*), the One's first "outer activity", which is pure thinking and contains the Forms. In turning back to know its source, Intellect becomes two, thinker and thought, and with that duality the categories arise, although knower and known remain one activity. Third is **Soul** (*Psyche*), Intellect's own outer activity, which carries the Forms down into the world. The World Soul animates the cosmos, and individual souls are parts of it. Below Soul lies **Nature**, an unconscious life that is a dim kind of contemplation, and below that **matter**.
 
-|                        | What it is | Note |
-| ---------------------- | --- | --- |
-| **The One** (the Good) | absolute unity, beyond being and thought | can't strictly be described. Not even "thinks" or "is" |
-| **Intellect** (*Nous*) | the One's first "outer activity"; pure thinking, containing the Forms | turning back to know its source, it becomes two (thinker and thought), and the categories arise. Knower and known are one activity |
-| **Soul** (*Psyche*)    | Intellect's outer activity; carries the Forms down into the world | the World Soul animates the cosmos; individual souls are parts of it |
-
-Below Soul: **Nature** (unconscious life, a dim contemplation), then **matter**.
-
-So everything natural has something divine in it, and the material world is good and worth reverence. Not Gnostic.
-
-Compare Perl on Plato's demiurge: intellect and forms as one. See [[The Forms and the Demiurge]].
+It follows that everything natural has something divine in it, and that the material world is good and worthy of reverence. In this Neoplatonism is not Gnostic. Perl's reading of Plato's demiurge, in which intellect and the forms are one, offers a comparison (see [[The Forms and the Demiurge]]).
 
 ## 4. Procession and Return
 
-- **Procession** (*proodos*) and **return** (*epistrophe*). Proclus adds **remaining** (*mone*): every cause stays in itself, goes out, and its effect turns back.
-- Principle: every activity has an inner side and an outer effect. The outer effect isn't intended; it's a by-product, already contained in the cause.
-- **Not emanation in a crude sense**. No stuff flows out, nothing is manufactured. The sun-and-light image is admitted to be only an image.
-- **Eternal**, not an event in time. The Neoplatonists weren't creationists: the world always proceeds from the One.
+The movement from the One downward is called **procession** (*proodos*), and the movement back **return** (*epistrophe*). Proclus adds a third moment, **remaining** (*mone*): every cause stays in itself, goes out, and its effect turns back to it. The principle behind this is that every activity has an inner side and an outer effect. The outer effect is not intended but is a by-product, already contained in the cause.
+
+This is **not emanation in a crude sense**. No stuff flows out and nothing is manufactured, and the image of the sun and its light is admitted to be only an image. The procession is also **eternal**, not an event in time. The Neoplatonists were not creationists: the world always proceeds from the One.
 
 ## 5. Matter and Evil
 
-- **Plotinus**: matter is where the outflow runs out, like darkness at the edge of light. Formless, passive. And evil comes "from below": souls turning their attention down to matter instead of up (*Enneads* I.8).
-- **Proclus** disagreed. Evil isn't matter. It's "parasitic" on good: a by-product of aims that miss (*On the Existence of Evils*). And the soul can be really corrupt, not just distracted.
-- Dionysius took Proclus's version almost word for word, and through him it reached Aquinas. See [[The Problem of Evil and Theodicy]].
+**Plotinus** held that matter is where the outflow runs out, like darkness at the edge of light, formless and passive. Evil, on his view, comes "from below", from souls turning their attention down to matter instead of up (*Enneads* I.8). **Proclus** disagreed. Evil is not matter but is "parasitic" on the good, a by-product of aims that miss their mark (*On the Existence of Evils*), and the soul can be genuinely corrupt, not merely distracted. Dionysius took over Proclus's version almost word for word, and through him it reached Aquinas (see [[The Problem of Evil and Theodicy]]).
 
 ## 6. The Ascent
 
-- Man contains every level (body, soul, intellect, and something of the One): a microcosm who "came from above".
-- Goal: return. *Eudaimonia* understood as **becoming like god**.
-- The virtues matter mainly as purifications that free the soul for union.
-- Plotinus's last words (in Porphyry): "try to bring back the god in you to the divine in the All."
-- The famous end of the *Enneads*: "the flight of the alone to the Alone".
+Man contains every level of reality, body, soul, intellect and something of the One, and is thus a microcosm who "came from above". The goal of life is return, and *eudaimonia* (happiness) is understood as **becoming like god**. The virtues matter mainly as purifications that free the soul for union. Porphyry reports Plotinus's last words: "try to bring back the god in you to the divine in the All." The famous end of the *Enneads* speaks of "the flight of the alone to the Alone".
 
 ## 7. Theurgy
 
-|                     | Route to the divine |
-| ------------------- | --- |
-| Plotinus, Porphyry  | **philosophy**: contemplation. The highest part of the soul never fully fell |
-| Iamblichus, Proclus | **ritual** (theurgy, "god-work"): the soul descended fully into the body, so it can't think its way back; it needs divinely given rites |
-
-Proclus: theurgy has three levels; the highest is union with the One through negation, silence and faith (*pistis*).
-
-That's where Dionysius gets the word "theurgy", but he turns it into God's work in the sacraments. See [[St. Dionysius the Areopagite]] sec. 5.
+The Neoplatonists divided over how that return is achieved. For Plotinus and Porphyry the route to the divine was **philosophy**, that is, contemplation, because the highest part of the soul never fully fell. For Iamblichus and Proclus it was **ritual**, theurgy or "god-work". The soul, they held, had descended fully into the body and so cannot think its way back; it needs divinely given rites. Proclus distinguished three levels of theurgy, the highest of which is union with the One through negation, silence and faith (*pistis*). This is where Dionysius found the word "theurgy", but he turned it into God's own work in the sacraments (see [[St. Dionysius the Areopagite]] sec. 5).
 
 ## 8. Proclus's System
 
-*Elements of Theology*: 211 propositions, proved in order like Euclid, starting from the One.
+Proclus's *Elements of Theology* consists of 211 propositions, proved in order like Euclid, starting from the One. **Triads** appear everywhere in it: remaining, procession and return; **unparticipated, participated and participating**, that is, the Form itself, its presence in things, and the things; **Being, Life and Intellect**, a refinement of Plotinus; and limit, unlimited and mixed, taken from Plato's *Philebus*. Between the One and the many Proclus places the **henads**, divine unities which he identifies with the traditional gods.
 
-- **Triads** everywhere:
-    - remaining – procession – return
-    - **unparticipated – participated – participating** (the Form itself, its presence in things, the things)
-    - **Being – Life – Intellect** (a refinement of Plotinus)
-    - limit – unlimited – mixed (from Plato's *Philebus*)
-- **Henads**: divine unities between the One and the many; Proclus identifies them with the traditional gods.
-
-Dionysius's ordered ranks and triads clearly come from here. What he drops: the henads as gods, and the chain of intermediaries. For him each thing depends on God directly.
+Dionysius's ordered ranks and triads clearly come from here. What he drops is the identification of the henads with gods and the chain of intermediaries, since for him each thing depends on God directly.
 
 ## 9. The Fathers and Neoplatonism
 
-*Mine.*
+*These are my own notes.*
 
-**Contact was close.** The Cappadocians studied in Athens. Augustine read "the books of the Platonists" (Plotinus and Porphyry) and said they brought him close to the Trinity. By 500 the Alexandrian lecture halls were mostly Christian.
+Contact between the Fathers and Neoplatonism was close. The Cappadocians studied in Athens. Augustine read "the books of the Platonists", Plotinus and Porphyry, and said that they brought him close to the Trinity. By 500 the lecture halls of Alexandria were mostly Christian.
 
-**What was taken**
+Much was taken over: God beyond being and beyond names, which is the apophatic way; creation as good, with every creature having something of God in it; ascent and return, through purification, illumination and union; evil as privation; and a vocabulary that included *hypostasis*, *energeia*, *ousia* and procession.
 
-- God beyond being and beyond names: the apophatic way.
-- Creation as good, and every creature having something of God in it.
-- Ascent and return; purification, illumination, union.
-- Evil as privation.
-- The vocabulary: *hypostasis*, *energeia*, *ousia*, procession.
-
-**What was refused**
+But much was refused, and the differences can be set side by side.
 
 | Neoplatonism | Christianity |
 | --- | --- |
@@ -120,15 +85,13 @@ Dionysius's ordered ranks and triads clearly come from here. What he drops: the 
 | Incarnation absurd: the One can't become body | the Word became flesh |
 | body as something to escape | resurrection of the body |
 
-- **Emanation and the Trinity**: the danger was reading the Father → Son → Spirit as One → Intellect → Soul: descending, each less. That's subordinationism. See [[Emanationism]], [[Monarchical Trinitarianism]].
-- **Origenism**: pre-existent souls falling from contemplation into bodies is the Plotinian story. Condemned in 553. Maximus reverses it. See [[Thomism and the Originist Problematic]].
-- **Simplicity**: the Neoplatonic One is the model for absolute divine simplicity. The Orthodox charge is that Western scholasticism imported it. See [[Neoplatonic Idea of Divine Simplicity]], [[The Problem of the One and the Many]] sec. 6.
+Three points of danger stand out. The first concerns emanation and the Trinity: the temptation was to read Father, Son and Spirit as One, Intellect and Soul, a descending series in which each is less than the one before. That is subordinationism (see [[Emanationism]] and [[Monarchical Trinitarianism]]). The second is Origenism. The story of pre-existent souls falling from contemplation into bodies is the Plotinian story; it was condemned in 553, and Maximus reverses it (see [[Thomism and the Originist Problematic]]). The third is simplicity. The Neoplatonic One is the model for absolute divine simplicity, and the Orthodox charge is that Western scholasticism imported it (see [[Neoplatonic Idea of Divine Simplicity]] and [[The Problem of the One and the Many]] sec. 6).
 
-**Later**
+Neoplatonism also had a long later life. In Islam it passed through the so-called "Theology of Aristotle", which is really Plotinus, and through al-Farabi and Avicenna. In the Renaissance it was revived by Plethon, Bessarion and Ficino (see [[Emergence of Magic and Neoplatonism in the Renaissance]]). And it fed into idealism through the Cambridge Platonists, Hegel and Schelling.
 
-- Islam: the "Theology of Aristotle" (really Plotinus), al-Farabi, Avicenna.
-- Renaissance: Plethon, Bessarion, Ficino. See [[Emergence of Magic and Neoplatonism in the Renaissance]].
-- Idealism: the Cambridge Platonists, Hegel, Schelling.
+### Conclusion
+
+Neoplatonism answered the question of how a many-sided physical world comes from one immaterial principle with a hierarchy of One, Intellect and Soul, through which everything eternally proceeds and to which it returns. Its thinkers disagreed over matter and evil and over whether the soul returns by philosophy or by ritual, and Proclus systematised the whole in triads and henads. The Fathers took from it the apophatic way, the goodness of creation, the pattern of ascent and much of their vocabulary. They refused its necessary and eternal procession, its hierarchy of lesser principles, its subordination of the second and third principles to the first, and its contempt for the body, putting in their place free creation from nothing, the equality of the Persons, and the Word made flesh.
 
 ## Related
 
