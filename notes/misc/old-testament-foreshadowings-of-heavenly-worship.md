@@ -1,6 +1,6 @@
 ---
-id: M-0110
-date: 2026-05-02
+id: M-0029
+date: 2025-02-20
 title: Old Testament Foreshadowings of Heavenly Worship
 tags: [theology, scripture, liturgy, typology]
 summary: Six Old Testament patterns of worship that anticipate the heavenly worship of Revelation.

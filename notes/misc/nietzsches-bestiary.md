@@ -1,6 +1,6 @@
 ---
-id: M-0374
-date: 2026-10-20
+id: M-0198
+date: 2025-10-19
 title: "Nietzsche's Bestiary: Camel, Lion, Ape, Ass and Blond Beast"
 tags: [philosophy, nietzsche, literature]
 summary: "Nietzsche's animals as philosophy, not decoration. Man 'placed back among the animals' (A 14), the cattle and forgetting (UM II 1), animals as critics (GS 224). Acampora's 'feral philosophy' (neither tame nor wild) and Lemm's animal philosophy: forgetting, memory and promise as animal, human and overhuman; culture (cultivation) against civilisation (taming and breeding); the 'over-animal' versus the overhuman; the sovereign individual's promise; gift-giving against Christian forgiveness; counterhistory; animal silence and 'intuited metaphors'. Then the whole menagerie: camel, lion and child (with Perkins's source in Falcón's fable of the ass, dog and ape), ape and mimesis, polyp psychology, dog and ego, spider and web-spinning metaphysicians, snake, halcyon bird, cow and Cadmus, the ass and the Feast of the Ass (with Apuleius' Golden Ass), mole, cat, lizard and satyr. The beasts of prey: Loeb's laughing lions, Schank's survey of 'blond beast', Conway's predators as unconscious artists who domesticate themselves, and the priest as a new beast of prey. Women as animals (Brobjer, Ham) and the whip. Acampora on paws, claws and jaws. With a table and an Orthodox assessment."

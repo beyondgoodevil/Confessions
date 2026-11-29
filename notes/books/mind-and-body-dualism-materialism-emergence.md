@@ -1,6 +1,6 @@
 ---
-id: B-0018
-date: 2026-07-18
+id: B-0041
+date: 2026-01-17
 title: "Mind and Body: Dualism, Materialism, Emergence"
 tags: [philosophy, metaphysics, mind, theology]
 summary: "Notes on three chapters of the Oxford Handbook of Metaphysics on persons and minds. Zimmerman asks which material thing I could be, Robinson argues that sensation and thought resist reduction, and Kim explains supervenience, emergence, realization and reduction and why the middle positions are unstable. The last section gives my notes on soul and body in Orthodox teaching."

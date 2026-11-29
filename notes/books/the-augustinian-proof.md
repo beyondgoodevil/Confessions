@@ -1,7 +1,7 @@
 ---
-id: B-0025
+id: B-0021
 title: The Augustinian Proof
-date: 2026-10-08
+date: 2025-07-12
 tags: [philosophy, theology, apologetics, metaphysics]
 summary: Feser's argument from abstract objects. Numbers, propositions, universals and possibilities are real; they can't be reduced to physical things or human thoughts, and they can't float free in a Platonic heaven, so they exist in an eternal, necessary intellect. Close cousin of TAG.
 author: Edward Feser

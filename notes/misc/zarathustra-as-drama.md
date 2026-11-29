@@ -1,6 +1,6 @@
 ---
-id: M-0373
-date: 2026-10-20
+id: M-0078
+date: 2025-04-28
 title: "Thus Spoke Zarathustra as Drama: Plot, Tragedy and Parody"
 tags: [philosophy, nietzsche, literature]
 summary: "Reading Zarathustra as a story instead of a book of doctrines. Its form (the only dramatic narrative N. wrote, 'music', Luther-Bible style, 'Incipit tragoedia' / 'incipit parodia'), the plot act by act from the Prologue to 'The Sign', and the cast (saint, tightrope walker, jester, dwarf, animals, Life, the higher men). Then the readings: Lampert (the education of a philosopher, from 'All' to 'None'), Rosen (double rhetoric, a handbook of revolution that confesses revolutions fail), Meier (philosopher or prophet, Counter-Jesus, tragedy and parody), Meyer (tragic trilogy plus satyr play), Jung (the tightrope walker as N.'s shadow) and Strauss. With a Gospel/Zarathustra comparison table and an Orthodox assessment."

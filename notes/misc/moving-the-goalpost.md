@@ -1,6 +1,6 @@
 ---
-id: M-0172
-date: 2026-06-24
+id: M-0139
+date: 2025-07-21
 title: Moving the Goalpost
 tags: [philosophy, fallacies]
 summary: The fallacy of changing the criteria of an argument after they have been met.

@@ -1,6 +1,6 @@
 ---
-id: M-0404
-date: 2026-10-30
+id: M-0395
+date: 2026-09-11
 title: "The Logic of Palamism: Swinburne and Rojek"
 tags: [theology, philosophy, logic]
 summary: "Two analytic philosophers on whether St Gregory Palamas's theology is rational. Richard Swinburne asks how Palamas thought we know God (by natural reason, public revelation and direct awareness in prayer) and argues that his 'demonstration free from deceit' is really an inductive argument to the best explanation, that his essence–energies distinction says what Aquinas meant without Aquinas's paradox, and that hesychast experience is justified by the Principle of Credulity. Paweł Rojek challenges the view that the essence–energies distinction is an antinomy: he corrects Florensky's 1913 formalization with modal logic and order theory, treats the energies as dependent entities like the scholastic formal distinction, and models deification as a sharing of numerically identical energies, not mere likeness. Both are read with equal weight."

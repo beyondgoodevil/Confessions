@@ -1,6 +1,6 @@
 ---
-id: M-0049
-date: 2026-03-18
+id: M-0076
+date: 2025-04-27
 title: "Romans 8:18-24: Creation Corruption"
 tags: [theology, scripture, the-fall]
 summary: Romans 8:18-25 on creation's bondage to corruption and its coming deliverance.

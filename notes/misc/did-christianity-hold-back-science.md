@@ -1,6 +1,6 @@
 ---
-id: M-0428
-date: 2026-11-17
+id: M-0378
+date: 2026-08-16
 title: "Did Christianity Hold Back Science? The Handmaiden Formula from Augustine to 1277"
 tags: [history, science, christianity, middle-ages, aristotle, theology]
 summary: "Did the church suppress science? This note sets the 'warfare thesis' of Draper, White and Freeman against the work of David Lindberg and Edward Grant, and against the church fathers themselves, especially Basil's homilies on the six days of creation. It follows the handmaiden formula from Tertullian and Augustine through the reception of Aristotle, the Paris bans and the condemnation of 1277, and compares the Latin West with Islam and Byzantium. It concludes that the church was the main patron of natural philosophy, though its patronage came with real if loose conditions."

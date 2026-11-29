@@ -1,6 +1,6 @@
 ---
-id: B-0059
-date: 2026-10-14
+id: B-0004
+date: 2025-01-30
 title: Thomistic Metaphysics
 tags: [philosophy, metaphysics, thomism, aristotle]
 summary: "An outline of the core of Aquinas's metaphysics, following Michael Gorman's introduction: substance and accidents, change, form and matter, act and potency, essence and existence, analogy and the transcendentals. It includes the argument for God from De Ente et Essentia and ends with the points at which Orthodox theology disagrees."

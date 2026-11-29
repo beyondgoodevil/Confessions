@@ -1,6 +1,6 @@
 ---
-id: B-0005
-date: 2026-02-01
+id: B-0030
+date: 2025-11-06
 title: "Natural Theology: Is It Legitimate"
 tags: [philosophy, apologetics, epistemology, theology]
 summary: "Taliaferro's introduction to the Blackwell Companion defines natural theology, sets out five objections to the whole project and replies to them, beginning with the nature of mind and ending with the cumulative case. The note adds the theological objections that come from inside Christianity, what Scripture and the Fathers say, and how the transcendental argument relates to the classical proofs."

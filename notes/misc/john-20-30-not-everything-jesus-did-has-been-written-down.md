@@ -1,6 +1,6 @@
 ---
-id: M-0238
-date: 2026-08-16
+id: M-0341
+date: 2026-06-15
 title: "John 20:30: Not Everything Jesus Did Has Been Written Down"
 tags: [theology, scripture, tradition]
 summary: John 20:24-31, with "which are not written in this book" highlighted.

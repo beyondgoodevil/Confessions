@@ -1,6 +1,6 @@
 ---
-id: M-0349
-date: 2026-10-15
+id: M-0234
+date: 2025-12-14
 title: "Alchemy: Spiritual Art or Early Chemistry?"
 tags: [history-of-science, esotericism, psychology, religion]
 summary: "Was alchemy really about the soul? This note sets Jung's reading of alchemy as projection and individuation, and Eliade's reading of it as initiation, against Lawrence Principe's history of how the idea of 'spiritual alchemy' was invented in the nineteenth century and the recent 'chymistry' scholarship that decodes the texts, replicates the experiments and recovers Newton's alchemy. It notes where real religious ideas did enter alchemy and ends with an Orthodox assessment."

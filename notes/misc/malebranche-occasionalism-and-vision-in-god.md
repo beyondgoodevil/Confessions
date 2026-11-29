@@ -1,6 +1,6 @@
 ---
-id: M-0365
-date: 2026-10-19
+id: M-0245
+date: 2026-01-13
 title: "Malebranche: Occasionalism and Seeing All Things in God"
 tags: [philosophy, early-modern, causation, epistemology, theology]
 summary: "Nicolas Malebranche (1638–1715), the Oratorian Cartesian, held that we see all things in God and that God alone is a true cause, creatures being only the occasions of His acting. This note follows his arguments for both doctrines in the Search after Truth, his replies to the Scholastic proofs of secondary causes in Elucidation 15, and the theodicy of general volitions that goes with them. It then shows how Hume turned the same arguments against God, sets out Aquinas' earlier reply, and ends with an Orthodox assessment."

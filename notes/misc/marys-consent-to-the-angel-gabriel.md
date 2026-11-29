@@ -1,6 +1,6 @@
 ---
-id: M-0178
-date: 2026-06-28
+id: M-0307
+date: 2026-04-19
 title: Mary's Consent to the Angel Gabriel
 tags: [theology, mary, scripture]
 summary: Luke 1:38 and the significance of Mary's "let it be".

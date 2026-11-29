@@ -1,6 +1,6 @@
 ---
-id: M-0286
-date: 2026-09-12
+id: M-0434
+date: 2026-11-19
 title: Jesus Fulfills Prophecies 3
 tags: [theology, scripture, prophecy]
 summary: Prophecies 13 to 15 — burial, resurrection and ascension.

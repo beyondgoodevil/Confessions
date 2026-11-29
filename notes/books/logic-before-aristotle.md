@@ -1,6 +1,6 @@
 ---
-id: B-0001
-date: 2026-01-19
+id: B-0006
+date: 2025-02-09
 title: Logic Before Aristotle
 tags: [philosophy, logic]
 summary: "Was there logic before Aristotle? Moravcsik argues that there was no system, but that a set of concepts had to be in place first: truth, falsehood, negation, consequence and the predicate. The note sets out those concepts, the routes that did not lead to logic, and, from Woods and Irvine, the pre-Socratic crisis of logos that Aristotle was reacting to."

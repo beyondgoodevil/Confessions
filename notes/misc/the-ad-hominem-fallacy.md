@@ -1,6 +1,6 @@
 ---
-id: M-0308
-date: 2026-10-01
+id: M-0051
+date: 2025-03-25
 title: The Ad Hominem Fallacy
 tags: [philosophy, fallacies]
 summary: Attacking the person instead of the argument, with five types.

@@ -1,6 +1,6 @@
 ---
-id: B-0062
-date: 2026-10-21
+id: B-0027
+date: 2025-08-29
 title: "Achilles and Hector: The Homeric Hero"
 tags: [literature, greeks, homer, philosophy, tragedy]
 summary: "Seth Benardete's 1955 Chicago dissertation on the Iliad, which argues that the hero wants to be a god and the nearest he can come is to become a thing. Its first half, on style, reads the epithets and similes as meaningful 'stage directions' that set out the heroic world: men and human beings, silent Achaeans and noisy Trojans, authority and power, armour, fire and Hephaistos. Its second half, on plot, reads the poem through Coriolanus and Diotima's ladder, from Helen to fame to Patroclus, and follows Achilles' guilt, his 'death' in Book 18, Hector as a 'civil Achilles' and the meeting with Priam. The note ends with Benardete's later self-criticism, a general assessment and an Orthodox one."

@@ -1,6 +1,6 @@
 ---
-id: M-0367
-date: 2026-10-19
+id: M-0344
+date: 2026-06-21
 title: "Joyce's Ulysses Against Homer: Bloom, Stephen and the Parody of the Mass"
 tags: [literature, joyce, homer, modernism, theology, ireland]
 summary: "Joyce's Ulysses (1922) read against the Odyssey, episode by episode. Stephen is a Telemachus without a father, haunted by remorse for his mother and by heresies about fatherhood; Bloom is a peaceful Odysseus who answers hatred with love, and Molly ends the book with 'Yes'. The note draws on Flynn's centenary edition and Nussbaum's essay on Bloom and disgust, and closes with a comparison and an Orthodox assessment."

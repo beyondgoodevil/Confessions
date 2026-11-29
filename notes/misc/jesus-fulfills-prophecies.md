@@ -1,6 +1,6 @@
 ---
-id: M-0088
-date: 2026-04-14
+id: M-0108
+date: 2025-06-04
 title: Jesus Fulfills Prophecies
 tags: [theology, scripture, prophecy]
 summary: Fifteen Old Testament prophecies and their fulfilment in Christ, from the virgin birth to the ascension.

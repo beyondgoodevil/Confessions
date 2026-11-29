@@ -1,6 +1,6 @@
 ---
 id: B-0024
-date: 2026-09-17
+date: 2025-07-15
 title: Deviant Logics
 tags: [philosophy, logic]
 summary: "A survey, following Gensler's Introduction to Logic, of logics that drop one standard assumption of classical logic: many-valued logic (more than true and false), paraconsistent logic (some contradictions true), intuitionist logic (no excluded middle) and relevance logic (a stricter if-then). For each it sets out what is rejected, why, and the standard replies. It ends with Gensler's verdict and my own, which bears on how the apologetics notes should speak of 'the laws of logic'."

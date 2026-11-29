@@ -1,6 +1,6 @@
 ---
-id: M-0208
-date: 2026-07-23
+id: M-0400
+date: 2026-09-15
 title: Double Standard Fallacy
 tags: [philosophy, fallacies]
 summary: Applying different standards to comparable situations or people without justification.

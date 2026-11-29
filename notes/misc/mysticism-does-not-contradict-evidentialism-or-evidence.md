@@ -1,6 +1,6 @@
 ---
-id: M-0074
-date: 2026-04-01
+id: M-0361
+date: 2026-07-17
 title: Mysticism Does Not Contradict Evidentialism or Evidence
 tags: [theology, epistemology, theosis]
 summary: Eastern Orthodox mysticism transcends reason and evidence without rejecting them.

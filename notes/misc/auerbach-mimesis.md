@@ -1,6 +1,6 @@
 ---
-id: M-0360
-date: 2026-10-19
+id: M-0035
+date: 2025-03-08
 title: "Auerbach's Mimesis: Odysseus' Scar, Peter's Denial and Figural Realism"
 tags: [literature, scripture, homer, typology, incarnation, style]
 summary: "Erich Auerbach's argument that the serious representation of everyday reality in Western literature began with the Bible and not with the Greeks. Homer's evenly lit foreground is set against Genesis 22, which is 'fraught with background', and the lofty view of Petronius and Tacitus against Peter's denial, told from below. The note follows Auerbach through Augustine's humble style, figural interpretation, the Mystère d'Adam and Dante, where 'the image of man eclipses the image of God', and ends with an Orthodox assessment."

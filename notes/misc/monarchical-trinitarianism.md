@@ -1,6 +1,6 @@
 ---
-id: M-0063
-date: 2026-03-26
+id: M-0352
+date: 2026-07-03
 title: Monarchical Trinitarianism
 tags: [theology, scripture, trinity]
 summary: A biblical and patristic defence of the Father as the sole source of divinity in the Trinity.

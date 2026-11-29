@@ -1,6 +1,6 @@
 ---
-id: M-0294
-date: 2026-09-21
+id: M-0441
+date: 2026-11-28
 title: It Is Impossible to Have a Coherent Worldview Without Objective Truths
 tags: [philosophy, apologetics, logic]
 summary: What collapses without objective truth, with ten examples.

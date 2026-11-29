@@ -1,6 +1,6 @@
 ---
-id: M-0142
-date: 2026-05-30
+id: M-0144
+date: 2025-07-27
 title: "Apostles Have the Authority to Forgive Sins: Book of John"
 tags: [theology, scripture, ecclesiology, sacraments]
 summary: John 20:22-23 as the basis for the apostles' authority to forgive sins and for confession.

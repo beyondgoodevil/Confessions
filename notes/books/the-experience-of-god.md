@@ -1,6 +1,6 @@
 ---
-id: B-0041
-date: 2026-10-14
+id: B-0011
+date: 2025-03-26
 title: The Experience of God
 tags: [philosophy, apologetics, metaphysics, theology]
 summary: "Hart argues that both the New Atheists and many believers are talking about the wrong 'God'. God is not a being among beings but the source of being, consciousness and bliss (the Sanskrit sat, chit and ananda). The contingency of things, the irreducibility of mind and the desire for the transcendentals each point to God, and to the same God in all the great traditions."

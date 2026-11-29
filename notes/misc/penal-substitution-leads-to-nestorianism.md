@@ -1,6 +1,6 @@
 ---
-id: M-0245
-date: 2026-08-23
+id: M-0338
+date: 2026-06-07
 title: Penal Substitution Leads to Nestorianism
 tags: [theology, salvation, christology, trinity]
 summary: How penal substitution splits the Trinity and parallels the Nestorian division of Christ.

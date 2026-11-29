@@ -1,6 +1,6 @@
 ---
-id: M-0422
-date: 2026-11-17
+id: M-0290
+date: 2026-03-19
 title: "The Iliad as Politics: Assemblies, Thersites and Dissent"
 tags: [literature, greeks, homer, iliad, politics, political-theory, assembly, dissent, thersites, kingship, authority, deliberation, euboulia, polis]
 summary: "The Iliad opens with a quarrel in an assembly and is full of debates, councils and challenges to the king. This note follows five readers of its politics: van Wees, who finds a real system of princes, elders and a people with passive sovereignty; Hammer, who finds a plebiscitary politics; Barker, who reads the poem as founding institutional dissent; Schofield, who defends good counsel as a heroic virtue against Finley; and Nagy, who reads Thersites as the figure of blame poetry. Thersites, Diomedes and Polydamas receive a close look."

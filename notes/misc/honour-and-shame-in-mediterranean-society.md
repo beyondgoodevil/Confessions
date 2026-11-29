@@ -1,6 +1,6 @@
 ---
-id: M-0433
-date: 2026-11-17
+id: M-0262
+date: 2026-02-04
 title: "Honour and Shame in Mediterranean Society: Peristiany, Pitt-Rivers, Campbell, Bourdieu and Keen"
 tags: [anthropology, ethics, history, mediterranean, middle-ages]
 summary: "A reading, essay by essay, of J. G. Peristiany's Honour and Shame (1965), the founding volume of the anthropology of honour. Pitt-Rivers defines honour as a claim to worth that society must ratify and shows how it lets power pass for virtue, Caro Baroja traces the history of Spanish honour, and four ethnographies describe Greek shepherds, a Cypriot village, the Kabyles of Algeria and the Bedouin of Egypt. Maurice Keen's account of the medieval debate over whether nobility comes from blood or virtue is set beside them."

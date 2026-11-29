@@ -1,6 +1,6 @@
 ---
-id: M-0301
-date: 2026-09-26
+id: M-0152
+date: 2025-08-07
 title: Mary Referred to as The Woman in the Bible
 tags: [theology, mary, scripture]
 summary: Six passages where Mary is called or identified as "the woman".

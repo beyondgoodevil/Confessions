@@ -1,6 +1,6 @@
 ---
-id: M-0419
-date: 2026-11-17
+id: M-0440
+date: 2026-11-26
 title: "Who Was Homer? The Homeric Question from Antiquity to Today"
 tags: [literature, greeks, homer, homeric-question, iliad, odyssey, oral-tradition, philology, epic, writing, reception]
 summary: "An account of the Homeric Question: who made the Iliad and the Odyssey, when and where, and how they came to be written down. It runs from the ancient Lives and the rhapsodes through Wolf and the Analysts, Neoanalysis, Milman Parry's oral formula and the coming of the alphabet, to the rival modern answers of Kirk, Adam Parry, Nagy, Powell, Burkert, Fowler, West and Lane Fox. It ends with James Porter's argument that 'Homer' has always been an idea as much as a person."

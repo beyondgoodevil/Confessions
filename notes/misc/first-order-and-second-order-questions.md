@@ -1,6 +1,6 @@
 ---
-id: M-0164
-date: 2026-06-14
+id: M-0221
+date: 2025-11-19
 title: First-Order and Second-Order Questions
 tags: [philosophy, epistemology]
 summary: Questions about a subject versus questions about how we know the answers.

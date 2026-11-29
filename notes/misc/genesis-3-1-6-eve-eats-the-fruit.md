@@ -1,6 +1,6 @@
 ---
-id: M-0177
-date: 2026-06-27
+id: M-0202
+date: 2025-10-24
 title: "Genesis 3:1-6: Eve Eats the Fruit"
 tags: [theology, scripture, the-fall]
 summary: Genesis 3:1-6 outlined, with the temptation, the threefold desire and the act.

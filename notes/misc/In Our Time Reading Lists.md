@@ -1,6 +1,6 @@
 ---
-id: M-0145
-date: 2026-06-02
+id: M-0351
+date: 2026-07-01
 tags: [philosophy, kant, reading-lists]
 summary: Recommended reading given by academics from the BBC podcast In Our Time.
 ---

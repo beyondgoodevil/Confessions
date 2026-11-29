@@ -1,6 +1,6 @@
 ---
-id: M-0391
-date: 2026-10-21
+id: M-0298
+date: 2026-04-07
 title: "Xenia: The Homeric Hospitality Scene"
 tags: [literature, greeks, homer, oral-poetry, ethics]
 summary: "Guest-friendship (xenia) in Homer, read mainly through Steve Reece's The Stranger's Welcome (1993), with M. I. Finley's account of gift and counter-gift beside it. The note covers the ambivalent word xenos, the protection of strangers by Zeus Xenios, and Reece's grid of the conventional elements of a hospitality scene. It then follows the Odyssey's visits one by one, from Athena at Ithaca to the Cyclops, Eumaeus and the suitors, shows how they shape the architecture of the poem, and traces the disguised visiting god down to Ovid's Baucis and Philemon."

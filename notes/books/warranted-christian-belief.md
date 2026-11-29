@@ -1,6 +1,6 @@
 ---
-id: B-0045
-date: 2026-10-14
+id: B-0014
+date: 2025-03-30
 title: Warranted Christian Belief
 tags: [philosophy, epistemology, apologetics]
 summary: "Plantinga argues that Christian belief can be rational and warranted without being based on arguments. He clears away the Kantian claim that we cannot refer to God and the classical foundationalism behind evidentialism, defines warrant as the proper function of faculties aimed at truth, and shows that the Freud-and-Marx objection assumes atheism. His Aquinas/Calvin model, extended by Scripture and the witness of the Holy Spirit, shows how belief could be warranted, and he argues that biblical criticism, pluralism and evil do not defeat it."

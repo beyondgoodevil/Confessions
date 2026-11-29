@@ -1,6 +1,6 @@
 ---
-id: B-0028
-date: 2026-10-14
+id: B-0022
+date: 2025-07-12
 title: The Ladder of Divine Ascent
 tags: [theology, patristics, theosis]
 summary: The Sinai abbot and his 30-step ladder from renunciation of the world to love. Life, structure, all 30 steps grouped, key teachings (repentance, mourning, remembrance of death, discernment, stillness, dispassion), and why it is read in Lent.

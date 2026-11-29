@@ -1,6 +1,6 @@
 ---
-id: M-0073
-date: 2026-04-01
+id: M-0374
+date: 2026-08-09
 title: Theophanies
 tags: [theology, scripture, theophany]
 summary: Fifteen key theophanies in the Old Testament.

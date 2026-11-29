@@ -1,6 +1,6 @@
 ---
-id: M-0116
-date: 2026-05-06
+id: M-0186
+date: 2025-10-01
 title: Comparison of Worldviews
 tags: [philosophy, apologetics]
 summary: Transcendental argumentation and how four kinds of worldview fare under it.

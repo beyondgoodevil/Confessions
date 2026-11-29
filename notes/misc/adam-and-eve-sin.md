@@ -1,6 +1,6 @@
 ---
-id: M-0141
-date: 2026-05-29
+id: M-0326
+date: 2026-05-28
 title: Adam and Eve Sin
 tags: [theology, scripture, the-fall]
 summary: Five passages on the command, the transgression and its consequence.

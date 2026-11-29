@@ -1,6 +1,6 @@
 ---
-id: M-0412
-date: 2026-11-04
+id: M-0358
+date: 2026-07-14
 title: "Politics Before Philosophy: Greek Political Thought from Homer to the Sophists"
 tags: [politics, philosophy, history, greece, polis, democracy, homer, hesiod, solon, tragedy, comedy, sophists, herodotus, thucydides, nomos-phusis]
 summary: "The first four chapters of the Cambridge History of Greek and Roman Political Thought, read whole and given equal space. Paul Cartledge on what 'the political' meant to Greeks: politics in the strong sense, the stateless polis, religion without clergy, nomos and isonomia, freedom defined against slavery, and stasis as the constant danger. Kurt Raaflaub on political reflection before political theory: the polis in Homer, the leader's duty to the community, Hesiod's Dike, the lyric poets, Solon's empirical laws of politics, the Archaic lawgivers, eunomia and isonomia, the Ionian philosophers, and why Near Eastern ideas of justice could not simply be borrowed. Simon Goldhill on drama: the Great Dionysia as a democratic institution, three ways critics read tragedy politically, the founding of the Areopagus, Creon and Haemon in the Antigone, and comedy as the place where citizens test the limits of speech. Richard Winton on the sophists and nomos against phusis, Herodotus' 'Nomos is king of all', Deioces and the Constitutional Debate, and Thucydides' pairing of speech and narrative."

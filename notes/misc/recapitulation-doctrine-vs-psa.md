@@ -1,6 +1,6 @@
 ---
-id: M-0138
-date: 2026-05-28
+id: M-0103
+date: 2025-05-31
 title: Recapitulation Doctrine vs PSA
 tags: [theology, salvation, trinity]
 summary: Penal substitution and recapitulation compared on Trinitarian unity, motivation and sacrifice.

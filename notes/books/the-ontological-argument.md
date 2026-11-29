@@ -1,6 +1,6 @@
 ---
-id: B-0008
-date: 2026-03-09
+id: B-0025
+date: 2025-08-15
 title: The Ontological Argument
 tags: [philosophy, metaphysics, logic, apologetics, theology]
 summary: "Ontological arguments try to prove that God exists from the concept of God alone. Following Maydole's chapter, this note covers Anselm, Descartes and Leibniz, the modal versions of Malcolm, Hartshorne and Plantinga, Gödel's proof and Maydole's own. It explains what parodies show, Kant's objection, and why everything comes down to the premise that God's existence is possible, and ends with my notes on how the East has treated the argument."

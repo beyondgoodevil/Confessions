@@ -1,6 +1,6 @@
 ---
-id: M-0387
-date: 2026-10-21
+id: M-0182
+date: 2025-09-25
 title: "Heidegger's Origin of the Work of Art and the Quarrel Over Van Gogh's Shoes"
 tags: [philosophy, art, aesthetics]
 summary: "Heidegger's lectures of 1935–36 argue that a work of art is not a copy but a place where truth happens: through Van Gogh's peasant shoes and the Greek temple he describes how a work opens a world and sets forth the earth, holding them in strife. Meyer Schapiro replied in 1968 that the shoes were Van Gogh's own and that Heidegger had projected his peasant pathos into the painting. Derrida answered in 1978 that both men wanted to restore the shoes to an owner, and asked whether they are even a pair."

@@ -1,6 +1,6 @@
 ---
-id: M-0266
-date: 2026-09-03
+id: M-0283
+date: 2026-03-11
 title: The Anglican Branch Theory
 tags: [theology, ecumenism, ecclesiology]
 summary: The theory that Rome, Orthodoxy and Anglicanism are three branches of one Church.

@@ -1,6 +1,6 @@
 ---
-id: M-0336
-date: 2026-10-14
+id: M-0189
+date: 2025-10-06
 title: Kingship of Christ
 tags: [theology, scripture, christology, typology, prophecy]
 summary: Christ as King traced through Scripture. God as Israel's true King, Melchizedek the priest-king, the promise to David, the royal Psalms (2, 45, 72, 110), the prophets' coming King, Daniel 7's Son of Man, the Gospels' "King of the Jews" and the crown of thorns, and Revelation's King of kings.

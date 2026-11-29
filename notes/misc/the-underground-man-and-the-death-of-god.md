@@ -1,6 +1,6 @@
 ---
-id: M-0362
-date: 2026-10-19
+id: M-0058
+date: 2025-04-08
 title: "The Underground Man and the Death of God: Dostoevsky, Shestov, Girard"
 tags: [literature, dostoevsky, nietzsche, nihilism, philosophy, theology]
 summary: "A reading of Dostoevsky's Notes from Underground (1864), the book in which a nameless official revolts against 'twice two makes four', the Crystal Palace and the stone wall of natural law. It follows four interpreters: Shestov, for whom the book is the first real critique of reason; Thompson, for whom it defends the person against scientific reduction; Girard, for whom it anatomises pride and leads to resurrection in The Brothers Karamazov; and Fr. Seraphim Rose, for whom it is a symptom of nihilism. Nietzsche's madman stands behind them all, and an Orthodox assessment closes the note."

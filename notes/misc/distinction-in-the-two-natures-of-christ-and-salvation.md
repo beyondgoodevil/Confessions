@@ -1,6 +1,6 @@
 ---
-id: M-0062
-date: 2026-03-24
+id: M-0176
+date: 2025-09-14
 title: Distinction in the Two Natures of Christ and Salvation
 tags: [theology, christology, salvation]
 summary: Five reasons a "Tertium Quid" Christ could not save.

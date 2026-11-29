@@ -1,6 +1,6 @@
 ---
-id: M-0025
-date: 2026-02-20
+id: M-0167
+date: 2025-08-30
 title: The First Followers of Christ Were Jews
 tags: [theology, scripture, church-history]
 summary: Scripture showing that Jesus' ministry, disciples and the early Church were Jewish first.

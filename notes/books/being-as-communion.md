@@ -1,6 +1,6 @@
 ---
-id: B-0034
-date: 2026-10-14
+id: B-0040
+date: 2026-01-14
 title: Being as Communion
 tags: [theology, trinity, ecclesiology, sacraments, patristics]
 summary: Zizioulas's argument that for the Fathers being itself is communion. The person over nature, the Father as the personal cause of the Trinity, the "hypostasis of biological existence" vs "ecclesial existence", truth as communion, Christology conditioned by the Spirit, the Eucharist making the Church, the bishop and the local Church, and the main criticisms.

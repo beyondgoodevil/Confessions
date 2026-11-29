@@ -1,6 +1,6 @@
 ---
-id: M-0216
-date: 2026-07-28
+id: M-0296
+date: 2026-04-04
 title: Overview of Where Jesus Refers to Oral Tradition
 tags: [theology, scripture, tradition]
 summary: Six Gospel passages in which Jesus refers to or relies on oral tradition.

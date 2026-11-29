@@ -1,6 +1,6 @@
 ---
-id: M-0182
-date: 2026-06-30
+id: M-0165
+date: 2025-08-26
 title: NT Books Dates When Written
 tags: [theology, scripture, canon]
 summary: Approximate dates of composition for 23 New Testament books.

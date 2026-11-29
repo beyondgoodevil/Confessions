@@ -1,6 +1,6 @@
 ---
-id: M-0326
-date: 2026-10-14
+id: M-0289
+date: 2026-03-19
 title: "Theosis: Becoming by Grace What God Is by Nature"
 tags: [theology, theosis, salvation, patristics]
 summary: The overview page for theosis. What it is and isn't, the scriptural basis, the three stages (purification, illumination, glorification), essence and energies, how it differs from Western sanctification and from Mormon exaltation, and the practices it runs through.

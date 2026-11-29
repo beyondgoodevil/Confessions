@@ -1,6 +1,6 @@
 ---
-id: M-0416
-date: 2026-11-04
+id: M-0317
+date: 2026-05-10
 title: "Federalists and Anti-Federalists: The Debate over the Constitution"
 tags: [politics, political-philosophy, american-founding, constitution, federalism, republicanism, federalist-papers, anti-federalists, madison, hamilton, brutus, faction, representation, judicial-review, bill-of-rights]
 summary: "The ratification debate of 1787–88, read from both sides. The Anti-Federalists (Centinel, Brutus, the Federal Farmer, Agrippa, Patrick Henry, Melancton Smith) as Herbert Storing presents them, and Publius in Federalist 10, 39, 51 and 78, with four chapters of the Cambridge Companion to The Federalist. The quarrel over the name 'federal'; consolidation; the small republic and Montesquieu; Madison's answer through faction and the extended sphere; representation as resemblance or as refinement; the natural aristocracy; simple against complex government; unlimited powers and the new federalism; Brutus and Hamilton on the judiciary; the bill of rights; virtue, commerce and national greatness; and whether the Federalist actually won the argument. With a comparison table."

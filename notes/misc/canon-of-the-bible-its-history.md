@@ -1,6 +1,6 @@
 ---
-id: M-0207
-date: 2026-07-23
+id: M-0380
+date: 2026-08-20
 title: "Canon of the Bible: Its History"
 tags: [theology, canon, church-history]
 summary: How the Old and New Testament canons were recognised, up to the late 4th century.

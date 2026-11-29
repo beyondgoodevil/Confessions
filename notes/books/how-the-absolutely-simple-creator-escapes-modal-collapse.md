@@ -1,6 +1,6 @@
 ---
-id: B-0036
-date: 2026-10-14
+id: B-0061
+date: 2026-11-07
 title: How the Absolutely Simple Creator Escapes a Modal Collapse
 tags: [philosophy, metaphysics, thomism, logic, theology]
 summary: "Christopher Tomaszewski defends divine simplicity against the charge that it makes creation necessary. He shows that the simple form of the argument is invalid, grants that a stronger 'modal indiscernibility' version is valid but threatens almost every theist, and answers it by denying that God's act determines its effects and by treating creative causation as hyperintensional. A closing section gives my own notes and the Orthodox angle."

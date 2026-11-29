@@ -1,6 +1,6 @@
 ---
-id: M-0067
-date: 2026-03-27
+id: M-0168
+date: 2025-09-01
 title: Fideism and Evidentialism
 tags: [philosophy, theology, epistemology]
 summary: Fideism and evidentialism compared, with the Orthodox view that rejects both extremes.

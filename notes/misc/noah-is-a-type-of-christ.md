@@ -1,6 +1,6 @@
 ---
-id: M-0297
-date: 2026-09-22
+id: M-0313
+date: 2026-04-29
 title: Noah Is a Type of Christ
 tags: [theology, scripture, typology]
 summary: Ten parallels between Noah and Christ.

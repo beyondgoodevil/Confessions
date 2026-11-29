@@ -1,6 +1,6 @@
 ---
-id: M-0300
-date: 2026-09-25
+id: M-0415
+date: 2026-10-12
 title: The Angel of the Lord
 tags: [theology, scripture, theophany, christology]
 summary: Ten Old Testament appearances of the Angel of the Lord read as the pre-incarnate Christ.

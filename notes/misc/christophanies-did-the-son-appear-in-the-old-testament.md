@@ -1,6 +1,6 @@
 ---
-id: M-0435
-date: 2026-11-18
+id: M-0129
+date: 2025-07-09
 title: "Christophanies: Did the Son Appear in the Old Testament? Malone, the Angel of the Lord and the Icon of the Father"
 tags: [theology, scripture, theophany, christology, trinity, hermeneutics, icons]
 summary: "Andrew Malone's Knowing Jesus in the Old Testament? (2015) read in full: his case that the three arguments for Old Testament christophanies (that God the Father is invisible, that the Angel of the Lord is the Son, and that the New Testament says so) do not hold, and that the Angel is best read as God himself, undifferentiated. Set against Victor Hamilton on the Angel as 'a representation of God' and against the Orthodox tradition as Leonid Ouspensky presents it, in which the Seventh Ecumenical Council, John of Damascus, the liturgy and the Great Council of Moscow (1666–67) read every Old Testament vision of God as a vision of the Son who would become incarnate. With a table of the three candidates and an assessment."

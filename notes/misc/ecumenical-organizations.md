@@ -1,6 +1,6 @@
 ---
-id: M-0198
-date: 2026-07-15
+id: M-0300
+date: 2026-04-08
 title: Ecumenical Organizations
 tags: [theology, ecumenism]
 summary: The World Council of Churches and nine other ecumenical bodies.

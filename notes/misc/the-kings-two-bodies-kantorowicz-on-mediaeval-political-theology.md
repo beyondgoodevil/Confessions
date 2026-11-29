@@ -1,6 +1,6 @@
 ---
-id: M-0414
-date: 2026-11-04
+id: M-0136
+date: 2025-07-16
 title: "The King's Two Bodies: Kantorowicz on Mediaeval Political Theology"
 tags: [politics, history, monarchy, political-theology, kingship, corporation, crown, law, dante, shakespeare, middle-ages, sovereignty]
 summary: "Ernst Kantorowicz's The King's Two Bodies (1957), read whole. The Tudor lawyers' doctrine that the king has a mortal body natural and an immortal body politic, and the six centuries of thought Kantorowicz digs up behind it. Shakespeare's Richard II as the tragedy of the doctrine. Christ-centred kingship in the Norman Anonymous and the Aachen Gospels. Law-centred kingship in John of Salisbury, Frederick II's 'father and son of Justice', Bracton's king above and under the law, and the strange pairing of Christ and the fisc. Polity-centred kingship: the corpus mysticum moving from the host to the Church to the realm, the prince married to his state, and death for the fatherland becoming martyrdom. Then the problem of continuity: aevum and the angels, perpetual taxation, the corporation that never dies, the Crown, the Dignity and the phoenix, the royal effigy and the double tombs. Last, Dante's man-centred kingship and the Epilogue's verdict that the doctrine is Christian, not pagan. With Conrad Leyser's and William Chester Jordan's assessments of the book and its author."

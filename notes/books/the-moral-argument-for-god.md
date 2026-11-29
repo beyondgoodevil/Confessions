@@ -1,6 +1,6 @@
 ---
-id: B-0031
-date: 2026-10-14
+id: B-0003
+date: 2025-01-26
 title: The Moral Argument for God
 tags: [philosophy, apologetics, ethics, epistemology]
 summary: "Linville asks whether, if there is no God, there are any moral facts. Starting from the quarrel between Nietzsche and George Eliot and setting aside the weak popular versions, he offers two arguments: Darwinian origins undercut moral beliefs if naturalism is true, and neither naturalism nor the main ethical theories can ground the worth of persons, whereas theism can."

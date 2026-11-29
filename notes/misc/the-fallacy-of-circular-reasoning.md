@@ -1,6 +1,6 @@
 ---
-id: M-0186
-date: 2026-07-04
+id: M-0124
+date: 2025-06-29
 title: The Fallacy of Circular Reasoning
 tags: [philosophy, fallacies]
 summary: Circular reasoning (begging the question) — its structure and three examples.

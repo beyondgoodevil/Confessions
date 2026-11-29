@@ -1,6 +1,6 @@
 ---
-id: M-0418
-date: 2026-11-14
+id: M-0177
+date: 2025-09-17
 title: Western Zhou
 tags: [china, history]
 ---

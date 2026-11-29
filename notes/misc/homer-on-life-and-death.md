@@ -1,6 +1,6 @@
 ---
-id: M-0354
-date: 2026-10-15
+id: M-0229
+date: 2025-12-08
 title: Homer on Life and Death
 tags: [literature, greeks, homer, death, soul]
 summary: "What death means in the Iliad and the Odyssey, where carefree gods look down on wretched mortals and glory (kleos) is the only substitute for immortality. The note follows the heroes as a 'race of half-gods' who slide towards beast or god, Achilles and Hector, the meeting of Achilles and Priam with the jars of Zeus, and the shades of Odyssey 11, where Achilles would rather be a serf than king of the dead. It ends with Odysseus refusing immortality, with how later Greeks and the Bible answered Homer's Hades, and with an Orthodox assessment."

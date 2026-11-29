@@ -1,6 +1,6 @@
 ---
-id: M-0385
-date: 2026-10-21
+id: M-0414
+date: 2026-10-08
 title: "Plato's Quarrel With the Poets: Republic X Read Three Ways"
 tags: [philosophy, aesthetics, plato]
 summary: "Why the Republic sends Homer and the tragedians away, and what it keeps. The note sets out the arguments of Books II–III and X, from false stories about the gods to the painter 'third from the king' and poetry that 'waters' the passions. It then compares three readings: Iris Murdoch's, for whom the objection is religious; Alexander Nehamas's, for whom it is an attack on popular entertainment that critics of television still repeat; and M. F. Burnyeat's, for whom the real issue is who controls the culture."

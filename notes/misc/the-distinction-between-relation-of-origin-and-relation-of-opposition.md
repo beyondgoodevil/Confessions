@@ -1,6 +1,6 @@
 ---
-id: M-0075
-date: 2026-04-01
+id: M-0339
+date: 2026-06-11
 title: The Distinction Between Relation of Origin and Relation of Opposition
 tags: [theology, trinity, thomism]
 summary: The Cappadocian relation of origin compared with the medieval scholastic relation of opposition.

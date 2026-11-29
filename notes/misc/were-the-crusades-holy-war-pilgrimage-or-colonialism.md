@@ -1,6 +1,6 @@
 ---
-id: M-0432
-date: 2026-11-17
+id: M-0085
+date: 2025-05-12
 title: "Were the Crusades Holy War, Pilgrimage or Colonialism?"
 tags: [history, middle-ages, crusades, christianity, historiography, war]
 summary: "What kind of war the First Crusade and its successors were, tested against the three labels most often given them. Carl Erdmann traces the idea to the reform papacy's sanctification of knighthood, later scholars restore the pilgrimage he played down, and Thomas Madden defends the crusades as penitential acts of charity while exposing the 'colonial' reading as a modern projection. Christopher Tyerman shows them rationally planned but built on 'confected causes', and Robert Bartlett places them inside Latin Europe's wider conquest and colonization of its frontiers."

@@ -1,6 +1,6 @@
 ---
-id: M-0280
-date: 2026-09-10
+id: M-0072
+date: 2025-04-26
 title: Double Standard Fallacy 2
 tags: [philosophy, fallacies]
 summary: The structure of a double standard, with examples from morals, politics and religion.

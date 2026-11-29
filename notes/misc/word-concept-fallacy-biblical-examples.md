@@ -1,6 +1,6 @@
 ---
-id: M-0304
-date: 2026-09-27
+id: M-0092
+date: 2025-05-18
 title: "Word-Concept Fallacy: Biblical Examples"
 tags: [theology, scripture, fallacies]
 summary: The word-concept fallacy, illustrated with the Trinity and with faith and works.

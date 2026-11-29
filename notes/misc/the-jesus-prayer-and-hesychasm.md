@@ -1,6 +1,6 @@
 ---
-id: M-0013
-date: 2026-02-04
+id: M-0113
+date: 2025-06-11
 source: "Igumen Chariton of Valamo, The Art of Prayer: An Orthodox Anthology, ed. Kallistos Ware; Kallistos Ware, The Jesus Prayer (CTS); St. Gregory Palamas, The Triads, ed. John Meyendorff (Classics of Western Spirituality)"
 title: The Jesus Prayer and Hesychasm
 tags: [theology, theosis, prayer]

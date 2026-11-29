@@ -1,6 +1,6 @@
 ---
-id: M-0271
-date: 2026-09-06
+id: M-0060
+date: 2025-04-09
 title: Ad Hoc Claim
 tags: [philosophy, fallacies]
 summary: An explanation invented only to rescue a position, with its key characteristics and an example.

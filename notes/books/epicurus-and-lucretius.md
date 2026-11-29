@@ -1,6 +1,6 @@
 ---
-id: B-0053
-date: 2026-10-14
+id: B-0028
+date: 2025-09-21
 title: Epicurus and Lucretius
 tags: [philosophy, ethics, metaphysics, history-of-philosophy]
 summary: "An account of Epicureanism from Epicurus's letters to Lucretius's poem On the Nature of Things. It covers the theory of knowledge, atoms and the swerve, the untroubled gods, the mortal soul and the argument that death is nothing to us, pleasure as the absence of pain, and friendship in the Garden. It ends with a Christian reply and a survey of the school's critics and later reception."

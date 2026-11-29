@@ -1,6 +1,6 @@
 ---
-id: M-0421
-date: 2026-11-17
+id: M-0049
+date: 2025-03-22
 title: "Did Homeric Heroes Have Minds? Decisions, the Gods and the Soul"
 tags: [literature, greeks, homer, iliad, odyssey, psychology, mind, soul, free-will, responsibility, ate, thumos, akrasia, gods, philosophy]
 summary: "Bruno Snell argued that Homer's heroes had no unified self and made no real decisions, and E. R. Dodds explained divine 'psychic intervention' as the projection of a shame culture. This note follows five later answers: Russo and Simon on oral performance, Lesky on divine and human causation as two faces of one coin, Gaskin on heroes who reason, decide and act against their judgement, Mueller on heroism as knowledge won through delusion, and Pucci on the Odyssey's belly against the Iliad's heart. It also weighs Page's claim that Phoenix's speech on Atē and the Prayers belongs to a different moral world."

@@ -1,6 +1,6 @@
 ---
-id: M-0098
-date: 2026-04-25
+id: M-0263
+date: 2026-02-06
 title: The Fall of Humanity and Its Consequences
 tags: [theology, scripture, the-fall]
 summary: Eight passages on the Fall, sin, death and separation from God.

@@ -1,6 +1,6 @@
 ---
-id: M-0152
-date: 2026-06-04
+id: M-0096
+date: 2025-05-23
 title: The Holy Queen vs The Whore of Babylon
 tags: [theology, mary, scripture]
 summary: The woman of Revelation 12 contrasted with the woman of Revelation 17.

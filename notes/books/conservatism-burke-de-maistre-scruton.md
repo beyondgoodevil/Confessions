@@ -1,6 +1,6 @@
 ---
-id: B-0051
-date: 2026-10-14
+id: B-0060
+date: 2026-10-23
 title: "Conservatism: Burke, de Maistre, Scruton"
 tags: [philosophy, political-philosophy, ethics, tradition]
 summary: The conservative tradition through three figures. Burke's Reflections on the French Revolution (prejudice, prescription, the social contract between generations, the "little platoons"), de Maistre's Catholic counter-revolution (providence, the executioner, against written constitutions), and Scruton's modern restatement (oikophilia, the sacred, home, the free market and its limits). Compared with Aristotle, Augustine and the Orthodox.

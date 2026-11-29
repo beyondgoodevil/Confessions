@@ -1,6 +1,6 @@
 ---
-id: B-0055
-date: 2026-10-14
+id: B-0047
+date: 2026-05-09
 title: Maximus the Confessor as a European Philosopher
 tags: [philosophy, theology, patristics, metaphysics, theosis, christology]
 summary: Essays treating St. Maximus as a philosopher in his own right. His life and the monothelite controversy, the logoi of creation, motion (genesis, movement, rest) and the "ever-moving rest", holomerism (whole and parts), the distinction of logos and tropos and the person, the natural and gnomic will, apophasis and language, and Maximus in dialogue with Aristotle, Plotinus, Heidegger and Kierkegaard.

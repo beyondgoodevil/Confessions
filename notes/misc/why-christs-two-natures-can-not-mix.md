@@ -1,6 +1,6 @@
 ---
-id: M-0264
-date: 2026-09-03
+id: M-0133
+date: 2025-07-13
 title: Why Christ's Two Natures Can Not Mix
 tags: [theology, christology]
 summary: Why a single mixed nature in Christ would produce a "Tertium Quid", neither truly God nor truly man.

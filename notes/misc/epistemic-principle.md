@@ -1,6 +1,6 @@
 ---
-id: M-0007
-date: 2026-01-25
+id: M-0141
+date: 2025-07-26
 title: Epistemic Principle
 tags: [philosophy, epistemology]
 summary: What epistemic principles are, with four standard examples.

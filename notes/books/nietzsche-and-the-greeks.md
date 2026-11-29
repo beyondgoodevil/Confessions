@@ -1,6 +1,6 @@
 ---
-id: B-0022
-date: 2026-09-08
+id: B-0063
+date: 2026-11-14
 title: "Nietzsche and the Greeks"
 tags: [philosophy, nietzsche, greeks, history-of-philosophy, classics]
 summary: "Nietzsche's lifelong quarrel with the Greeks, from the Basel chair to Twilight of the Idols. The professor (tiny classes, the doctorate without a dissertation, Rohde and Wilamowitz), philology as 'reading well' and its 'antinomy', the attack on Winckelmann's 'noble simplicity and quiet grandeur', 'Homer's Contest' and the two Erides, the Greek state and Burckhardt, polytheism and the Olympians, Apollo and the foreign Dionysus, Philosophy in the Tragic Age and the Basel lectures on the pre-Platonics (Thales to Anaxagoras, Heraclitus' child at play), Democritus and the sceptics, the Cynics and the Stoics, Socrates and Plato, the late turn to Thucydides and Rome, and why none of it is meant as imitation. Mainly from Bishop's Nietzsche and Antiquity (all 30 essays), with Berry, Porter, Hatab and Acampora."

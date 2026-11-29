@@ -1,6 +1,6 @@
 ---
-id: M-0153
-date: 2026-06-05
+id: M-0036
+date: 2025-03-08
 title: Adam and Eve
 tags: [theology, scripture, the-fall]
 summary: Six verses from Genesis 2-3 (KJV) on the creation of Adam and Eve, followed by what the Fathers say about Adam's state in Paradise (infancy or perfection), Paradise itself, Eve from the rib, the meaning of the Fall, the garments of skin, and the modern debate.

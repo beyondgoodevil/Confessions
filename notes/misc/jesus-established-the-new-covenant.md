@@ -1,6 +1,6 @@
 ---
-id: M-0118
-date: 2026-05-06
+id: M-0094
+date: 2025-05-21
 title: Jesus Established the New Covenant
 tags: [theology, covenant, scripture]
 summary: Luke 22:20, Matthew 26:28 and Hebrews 9:15 on the New Covenant in Christ's blood.

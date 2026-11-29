@@ -1,6 +1,6 @@
 ---
-id: M-0157
-date: 2026-06-07
+id: M-0204
+date: 2025-10-26
 title: Popes Were Used as a Political Tool Throughout History 2
 tags: [theology, papacy, church-history]
 summary: The papacy and secular rulers in the High Middle Ages and the Renaissance.

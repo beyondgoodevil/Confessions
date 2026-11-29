@@ -1,6 +1,6 @@
 ---
-id: M-0370
-date: 2026-10-20
+id: M-0363
+date: 2026-07-18
 title: "Zhuangzi: Perspectives, the Butterfly Dream and the Useless Tree"
 tags: [philosophy, daoism, epistemology, ethics]
 summary: "A reading of the Zhuangzi, the fourth- to third-century BC Daoist book that survives in Guo Xiang's edition of 33 chapters. It follows the book's attack on rival schools' claims to know the right way, from the 'Equalizing Assessments of Things' and the butterfly dream to the skill stories, the useless tree and the songs at death. It then sets out how modern interpreters have read Zhuangzi, as sceptic, relativist, anti-rationalist or 'genuine pretender', and closes with an Orthodox assessment of where he meets and parts from the Fathers."

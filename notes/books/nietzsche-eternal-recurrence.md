@@ -1,6 +1,6 @@
 ---
-id: B-0002
-date: 2026-01-21
+id: B-0031
+date: 2025-11-15
 title: "Nietzsche: Eternal Recurrence"
 tags: [philosophy, nietzsche, metaphysics, zarathustra]
 summary: "Eternal recurrence from the rock at Surlei to Ecce Homo. The first notes of August 1881, the demon of Gay Science 341, why a thought about endless repetition should weigh anything (Soll, Ridley, Sinhababu on infinite value), the 'proofs' in the notebooks and their kinship with Poincaré's recurrence theorem, the thought's slow arrival in Zarathustra (the soothsayer, 'On Redemption', the stillest hour), the gateway Moment and the dwarf, the shepherd and the snake, the convalescent and his animals, the love songs to eternity, the ass festival, the quarrel between cosmological and practical readings (Loeb, Nehamas, Johnson, Hatab), revenge and willing backwards, recurrence and will to power, recurrence and the overman, recurrence as the crisis of nihilism, and Heidegger's charge that the doctrine never escapes the spirit of revenge."

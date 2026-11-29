@@ -1,6 +1,6 @@
 ---
-id: M-0434
-date: 2026-11-17
+id: M-0110
+date: 2025-06-08
 title: "Political Religions: Jacobinism, Communism and Fascism as Faiths"
 tags: [history, politics, religion, revolution, totalitarianism]
 summary: "Did the Jacobins, Bolsheviks, Fascists and Nazis create religions? This note follows Christopher Dawson's The Gods of Revolution, which reads the French Revolution as the realisation of a 'religion of democracy' founded by Rousseau, Michael Burleigh's Earthly Powers and Sacred Causes, which trace the idea and its practice from the Jacobin clubs to the Nazi blood banner, and George Weigel's The Final Revolution, which argues that communism was a secular religion undone by conscience and faith in 1989. It ends by weighing what the concept explains and where it overreaches."

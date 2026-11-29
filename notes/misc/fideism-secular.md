@@ -1,6 +1,6 @@
 ---
-id: M-0020
-date: 2026-02-17
+id: M-0121
+date: 2025-06-24
 title: Fideism (Secular)
 tags: [philosophy, epistemology]
 summary: Fideism outside a religious context — belief held without evidence or argument.

@@ -1,6 +1,6 @@
 ---
-id: M-0247
-date: 2026-08-24
+id: M-0253
+date: 2026-01-25
 title: Emergence of Magic and Neoplatonism in the Renaissance
 tags: [philosophy, theology, neoplatonism]
 summary: Renaissance magic and Neoplatonism read as expressions of perennialism.

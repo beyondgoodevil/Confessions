@@ -1,6 +1,6 @@
 ---
-id: M-0218
-date: 2026-07-29
+id: M-0398
+date: 2026-09-13
 title: Liturgy Origins
 tags: [theology, liturgy, scripture]
 summary: How the apostles built Christian liturgy from Temple and synagogue worship.

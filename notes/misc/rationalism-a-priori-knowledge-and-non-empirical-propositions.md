@@ -1,6 +1,6 @@
 ---
-id: M-0219
-date: 2026-07-29
+id: M-0329
+date: 2026-05-31
 title: Rationalism, A Priori Knowledge, and Non-Empirical Propositions
 tags: [philosophy, epistemology]
 summary: Key terms for propositions whose content is not found in sense data.

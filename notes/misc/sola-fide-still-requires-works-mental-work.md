@@ -1,6 +1,6 @@
 ---
-id: M-0061
-date: 2026-03-24
+id: M-0200
+date: 2025-10-22
 title: "Sola Fide Still Requires Works: Mental Work"
 tags: [theology, reformation, salvation]
 summary: Believing is itself an act of the will, so sola fide does not remove works but moves them inward.

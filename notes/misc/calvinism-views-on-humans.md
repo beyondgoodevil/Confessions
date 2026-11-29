@@ -1,6 +1,6 @@
 ---
-id: M-0262
-date: 2026-08-30
+id: M-0319
+date: 2026-05-13
 title: Calvinism Views on Humans
 tags: [theology, reformation, the-fall]
 summary: Total Depravity in Calvinism, and why it excludes human infallibility.

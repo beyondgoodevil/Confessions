@@ -1,6 +1,6 @@
 ---
-id: B-0019
-date: 2026-08-02
+id: B-0034
+date: 2025-11-21
 title: Revelation and Miracles
 tags: [philosophy, apologetics, epistemology, theology]
 summary: "Sullivan and Menssen ask four questions about revelation: whether belief in it needs a case, whether God must be proved first, whether a confirming miracle is required, and whether Hume defeats miracle reports. The note sets out their definitions and answers, fills in the Hume section from general knowledge, and adds my notes on the Orthodox view."

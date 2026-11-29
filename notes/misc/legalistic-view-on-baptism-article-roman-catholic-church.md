@@ -1,6 +1,6 @@
 ---
-id: M-0055
-date: 2026-03-22
+id: M-0357
+date: 2026-07-11
 title: "Legalistic View on Baptism: Article, Roman Catholic Church"
 tags: [theology, sacraments, catholicism]
 summary: Summary of a 2022 NPR report on Catholic baptisms ruled invalid over a single word.

@@ -1,6 +1,6 @@
 ---
-id: B-0063
-date: 2026-10-21
+id: B-0012
+date: 2025-03-27
 title: "The Bow and the Lyre: A Platonic Reading of the Odyssey"
 tags: [literature, greeks, homer, philosophy, theodicy, politics]
 summary: "Seth Benardete's late book on the Odyssey (1997) asks whether Homer already did philosophy in the way Plato later did. After a preface on poetic dialectic and 'lies like the truth', it reads the poem book by book as an inquiry into theodicy, the political crisis behind the domestic story, and Odysseus' choice of mortality over Calypso. Its centre is Odysseus' own narrative, read as a philosophical education that culminates in the discovery of nature in the moly, and its ending traces how the new order on Ithaca rests on terror, guilt and belief. The note closes with a general and an Orthodox assessment."

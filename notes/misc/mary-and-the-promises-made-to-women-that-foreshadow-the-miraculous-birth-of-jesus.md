@@ -1,6 +1,6 @@
 ---
-id: M-0223
-date: 2026-08-02
+id: M-0106
+date: 2025-06-03
 title: Mary and the Promises Made to Women That Foreshadow the Miraculous Birth of Jesus
 tags: [theology, scripture, mary, typology]
 summary: Old Testament promises to Eve, Sarah, Rachel and Hannah, Isaiah's prophecy, and their fulfilment in Mary.

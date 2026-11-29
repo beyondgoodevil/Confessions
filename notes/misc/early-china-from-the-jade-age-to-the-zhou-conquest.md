@@ -1,6 +1,6 @@
 ---
-id: M-0393
-date: 2026-10-30
+id: M-0016
+date: 2025-01-20
 title: "Early China: From the Jade Age to the Zhou Conquest"
 tags: [history, china]
 summary: "Chinese civilization from the first farmers to the end of the Western Zhou in 771 BCE. Archaeology replaces the old story of three dynasties in succession with many regional cultures, a Jade Age before the Bronze Age and real cities by 3000 BCE. The note then follows the Shang, known from their own oracle bones, the Zhou conquest of 1046 BCE, the new idea of the Mandate of Heaven, and the way the Western Zhou was actually governed."

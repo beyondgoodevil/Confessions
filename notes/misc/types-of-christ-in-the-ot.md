@@ -1,6 +1,6 @@
 ---
-id: M-0282
-date: 2026-09-11
+id: M-0340
+date: 2026-06-12
 title: Types of Christ in the OT
 tags: [theology, scripture, typology]
 summary: Ten Old Testament types of Christ, from Adam to the manna from heaven.

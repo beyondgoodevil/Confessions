@@ -1,6 +1,6 @@
 ---
-id: M-0135
-date: 2026-05-25
+id: M-0022
+date: 2025-01-29
 title: Paul Either Had Access to Additional Oral Traditions of Jesus' Teachings or Through the Inspiration of the Holy Spirit
 tags: [theology, scripture, tradition]
 summary: Five sayings Paul attributes to the Lord that are not recorded in the Gospels.

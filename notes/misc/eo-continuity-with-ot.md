@@ -1,6 +1,6 @@
 ---
-id: M-0156
-date: 2026-06-07
+id: M-0261
+date: 2026-02-03
 title: EO Continuity With OT
 tags: [theology, ecclesiology, covenant, liturgy]
 summary: How the Orthodox Church sees its worship, priesthood and covenants as continuous with the Old Testament.

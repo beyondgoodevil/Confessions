@@ -1,6 +1,6 @@
 ---
-id: M-0090
-date: 2026-04-17
+id: M-0082
+date: 2025-05-03
 title: Vatican I's View of Papal Infallibility
 tags: [theology, papacy, catholicism]
 summary: The three conditions under which Vatican I (1870) holds the Pope to be infallible, the definition's key phrase "of themselves, not from the consent of the Church", how it came about, examples, and the Orthodox objections.

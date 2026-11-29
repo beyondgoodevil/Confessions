@@ -1,6 +1,6 @@
 ---
-id: M-0322
-date: 2026-10-14
+id: M-0294
+date: 2026-03-27
 title: Personal Identity and the Resurrection
 tags: [philosophy, metaphysics, theology]
 summary: "What makes someone the same person over time? This note works through the psychological view, animalism, the simple view, temporal parts and Parfit's claim that identity is not what matters. It then asks what each view implies for the resurrection of the body, and sets out the answer of the Fathers."

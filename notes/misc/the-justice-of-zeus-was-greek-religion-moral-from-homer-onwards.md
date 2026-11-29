@@ -1,6 +1,6 @@
 ---
-id: M-0437
-date: 2026-11-18
+id: M-0431
+date: 2026-11-14
 title: "The Justice of Zeus: Was Greek Religion Moral from Homer Onwards? Lloyd-Jones and Burkert"
 tags: [greeks, religion, homer, tragedy, ethics, justice, history-of-religion]
 summary: "A reading of Hugh Lloyd-Jones's Sather Lectures, The Justice of Zeus (1971), set beside the relevant chapters of Walter Burkert's Greek Religion. Lloyd-Jones argues against Dodds, Adkins and Snell that Zeus guards justice already in the Iliad, that Homeric men are responsible for their decisions, and that one theology of Zeus and Dike runs from Homer to Thucydides until Plato breaks it. Burkert agrees that the link between gods and morality is very old, but holds that Zeus is the source of justice without being just, and that polytheism leaves ethics to human wisdom."

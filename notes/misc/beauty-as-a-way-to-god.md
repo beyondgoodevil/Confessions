@@ -1,7 +1,7 @@
 ---
-id: M-0314
+id: M-0293
 title: Beauty as a Way to God
-date: 2026-10-08
+date: 2026-03-27
 tags: [philosophy, theology, metaphysics, icons-saints, liturgy]
 summary: Beauty as one of the ways to God alongside truth and goodness. Plato's ladder of beauty, Dionysius on God as the Beauty that calls all things, Augustine's "Beauty ever ancient, ever new", the envoys of Prince Vladimir, icons, Kant's turn to subjective taste, and the danger of beauty without God.
 ---

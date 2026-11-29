@@ -1,6 +1,6 @@
 ---
-id: M-0350
-date: 2026-10-15
+id: M-0114
+date: 2025-06-12
 title: "Dionysus, Orpheus and the Mysteries: Dodds and the Irrational"
 tags: [philosophy, greeks, religion, mysteries, soul]
 summary: "A study of Greek ecstatic religion, set against Nietzsche's opposition of Apollo and Dionysus. It follows Dodds on Plato's four divine madnesses, the Pythia, Dionysiac healing, maenadism and the 'Greek shamans' who lie behind Greek puritanism, with Eliade's correction. It then turns to Orphism as read by Guthrie, Linforth and Meisner, the debate over the myth of Dionysus and the Titans, Eleusis and late antique theurgy, and closes with an Orthodox assessment."

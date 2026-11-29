@@ -1,6 +1,6 @@
 ---
-id: M-0413
-date: 2026-11-04
+id: M-0247
+date: 2026-01-14
 title: "Homer as Political Philosopher: Ahrensdorf on Homer, Plato, Machiavelli and Nietzsche"
 tags: [philosophy, politics, homer, plato, machiavelli, nietzsche, iliad, odyssey, achilles, odysseus, gods, providence, esotericism, education]
 summary: "Peter Ahrensdorf's Homer and the Tradition of Political Philosophy (2022), read whole. His claim that Homer was a philosophic thinker who hid himself: the poems begin from faith in Father Zeus and then show gods limited by one another and by nature, unable to understand mortals because they cannot die, and in the end indifferent to them, so that Odysseus in Iliad 2, Priam and above all Achilles must supply a human providence. Achilles as a tragic model of excellence who points beyond himself to the singer; Homer's judgments, 302 deaths and 309 similes as the self-portrait of a humane skeptic; and Phemius' 'self-taught' as the dropped mask. Plato's critique in the Republic: Homer is too openly enlightened, trusts reason too much, makes passion the road to wisdom, and hides the philosopher so well that only Achilles is left to imitate, hence Plato's revolution of an openly heroic, pious Socrates. Machiavelli's return to the political hero, his lion and fox read against Homer's truthful Achilles, and his own hidden philosophy. Nietzsche's 'Plato versus Homer', his preference for Odysseus, the fragility of Homeric culture, and his critique of Platonism as Plato's mask."

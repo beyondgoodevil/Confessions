@@ -1,6 +1,6 @@
 ---
-id: M-0148
-date: 2026-06-03
+id: M-0376
+date: 2026-08-13
 title: Popes Were Used as a Political Tool Throughout History 1
 tags: [theology, papacy, church-history]
 summary: The papacy and secular rulers in the Carolingian era and the Investiture Controversy.

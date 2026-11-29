@@ -1,6 +1,6 @@
 ---
-id: M-0378
-date: 2026-10-20
+id: M-0172
+date: 2025-09-09
 title: "Can a Computer Understand Chess? Turing, Searle, Dreyfus and Deep Blue"
 tags: [philosophy, mind, chess]
 summary: "Chess was long the classic test case for artificial intelligence, and after Deep Blue beat Kasparov in 1997 the question became whether a machine that plays chess also understands it. Against the background of Turing and Searle, four essays in Philosophy Looks at Chess give different answers: Miah thinks chess is the wrong test, Coutts that computers do understand it, Dreyfus and Selinger that human play is perceptual and embodied, and Hartmann that the real player is a human-machine hybrid. The note ends with AlphaZero and an Orthodox assessment of understanding as an act of persons."

@@ -1,6 +1,6 @@
 ---
-id: M-0334
-date: 2026-10-14
+id: M-0390
+date: 2026-09-02
 title: Hume on Causation and Induction
 tags: [philosophy, epistemology, metaphysics, philosophy-of-science]
 summary: "Hume's empiricism, with its impressions and ideas and its fork between relations of ideas and matters of fact, leads him to conclude that no necessary connection between causes and effects is ever perceived, and that causation is constant conjunction plus habit. The same reasoning yields the problem of induction, which cannot be answered without circularity. This note sets out the main replies, from Kant and Reid to the Bayesians and the Aristotelians, and what Hume's arguments mean for natural theology."

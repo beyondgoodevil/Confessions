@@ -1,6 +1,6 @@
 ---
-id: M-0436
-date: 2026-11-18
+id: M-0084
+date: 2025-05-09
 title: "Pagan and Christian in an Age of Anxiety: Dodds on Religious Experience from Marcus Aurelius to Constantine"
 tags: [late-antiquity, early-christianity, neoplatonism, mysticism, gnosticism, history-of-religion, psychology-of-religion]
 summary: "A reading of E. R. Dodds's Wiles Lectures of 1965, which argue that between Marcus Aurelius and Constantine pagans and Christians shared a single religious mood: contempt for the world and the body, a turn to dreams, prophets and daemons, and a hunger for union with God, all of which Dodds reads as an 'endogenous neurosis' of guilt. The note follows his case studies, from Aelius Aristides and Perpetua to Montanus and Plotinus, and his four reasons for Christianity's victory. It then sets beside him Jean Daniélou on Gregory of Nyssa, Werner Jaeger on Christianity and Greek paideia, and David Bentley Hart on the 'glorious sadness' of the pagan world, each of whom contests part of his picture."

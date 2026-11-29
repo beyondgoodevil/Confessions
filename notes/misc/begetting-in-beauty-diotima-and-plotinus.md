@@ -1,6 +1,6 @@
 ---
-id: M-0386
-date: 2026-10-21
+id: M-0367
+date: 2026-07-22
 title: "Begetting in Beauty: Diotima's Pregnant Souls and Plotinus' On Beauty"
 tags: [philosophy, aesthetics, plato, neoplatonism]
 summary: "Two classic answers to why beauty matters. In Plato's Symposium Diotima argues that love is not of the beautiful but of giving birth in the beautiful, because mortals possess the good forever only by begetting, and C. D. C. Reeve explains why beauty in particular plays this role. Plotinus, in Ennead I.6, holds that beauty is form mastering matter and that to see Beauty the soul must become beautiful itself. The note closes with Murdoch and Konstan on why this matters and an Orthodox assessment."

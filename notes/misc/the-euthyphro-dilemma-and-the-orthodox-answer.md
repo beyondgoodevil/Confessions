@@ -1,6 +1,6 @@
 ---
-id: M-0206
-date: 2026-07-22
+id: M-0059
+date: 2025-04-08
 title: The Euthyphro Dilemma and the Orthodox Answer
 tags: [philosophy, theology, ethics, apologetics]
 summary: Plato's dilemma about God and goodness, why both horns are bad, the third option (God is the Good), the fuller Orthodox version with energies and logoi, and follow-up objections.

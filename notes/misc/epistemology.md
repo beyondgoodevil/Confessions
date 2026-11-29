@@ -1,6 +1,6 @@
 ---
-id: M-0081
-date: 2026-04-09
+id: M-0097
+date: 2025-05-23
 title: Epistemology
 tags: [philosophy, theology, epistemology]
 summary: What epistemology studies and its key concepts, with the Orthodox grounding in revelation.

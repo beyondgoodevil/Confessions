@@ -1,6 +1,6 @@
 ---
-id: M-0202
-date: 2026-07-20
+id: M-0175
+date: 2025-09-12
 title: Types of Church in the OT
 tags: [theology, scripture, typology]
 summary: Nine Old Testament types of the Church, from Eve to the Tabernacle.

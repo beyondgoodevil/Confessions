@@ -1,6 +1,6 @@
 ---
-id: M-0402
-date: 2026-10-30
+id: M-0024
+date: 2025-02-04
 title: "Hamblin's Fallacies: The Standard Treatment and Formal Dialectic"
 tags: [philosophy, logic, fallacies]
 summary: "An account of C. L. Hamblin's Fallacies (1970), the book that reopened the study of fallacies by attacking the textbook 'Standard Treatment', tracing the history of the subject from Aristotle to the Nyaya debate manuals, and arguing that a fallacy can only be judged as a move in a dialogue. It covers his commitment-store model of formal dialectic and his theory of equivocation as a point of order. Three secondary readings are given equal weight: Plecnik and Hoaglund on what the book started, Woods and Irvine on whether Hamblin read Aristotle rightly, and Ganeri on how the commitment store illuminates Indian debate."

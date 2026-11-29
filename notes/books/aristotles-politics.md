@@ -1,6 +1,6 @@
 ---
-id: B-0047
-date: 2026-10-14
+id: B-0015
+date: 2025-04-10
 title: "Aristotle's Politics"
 tags: [philosophy, ethics, aristotle, political-philosophy]
 summary: "A book-by-book reading of Aristotle's Politics, with the essays in Keyt and Miller's companion. It covers the claims that the city exists by nature and that man is a political animal, the household, natural slavery and money, the critique of Plato's Republic and its common property, and citizenship, the six constitutions and justice as proportional equality. It then turns to polity and the middle class, the causes of revolution, and the best regime with its education and leisure."

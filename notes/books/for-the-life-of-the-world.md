@@ -1,6 +1,6 @@
 ---
-id: B-0029
-date: 2026-10-14
+id: B-0046
+date: 2026-05-09
 title: For the Life of the World
 tags: [theology, liturgy, sacraments]
 summary: Schmemann's short book on the sacraments and the world. Man as the hungry, priestly, eucharistic being; the Fall as the world made opaque; the Liturgy as a journey into the Kingdom; time, Baptism, marriage, death and mission all read through the Eucharist; and the two appendices on secularism and on symbol vs "valid sign".

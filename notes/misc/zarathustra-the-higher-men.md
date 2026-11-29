@@ -1,6 +1,6 @@
 ---
-id: M-0441
-date: 2026-11-18
+id: M-0360
+date: 2026-07-16
 title: "The Higher Men of Zarathustra IV: Kings, Leech, Magician, Pope, Ugliest Man, Beggar and Shadow"
 tags: [philosophy, nietzsche, zarathustra, literature, satire]
 summary: "The fourth part of Thus Spoke Zarathustra and its cast of 'higher men' (Parkes: 'superior humans'): the soothsayer, the two kings and their ass, the conscientious in spirit with his leeches, the old magician (Wagner), the last pope, the ugliest man who murdered God, the voluntary beggar among the cows, and Zarathustra's shadow. Who they are, what each stands for, and what happens to them at the Last Supper, in the speech 'On the Higher Man', the songs of melancholy and the desert, the Ass Festival, the Night-Wanderer's Song and the Sign. Six readings given equal weight: Lampert (superior contemporaries who bear the traces of the mass; the festival as an exorcism), Rosen (fragments of Zarathustra's own soul who must be destroyed; a carnival one step from the madhouse), Strauss (an anticlimax centred on science), Meier (pity for their happiness as the real temptation), Meyer (ill-constituted higher humans in a satyr play, against Loeb's analeptic reading) and Burnham and Jesinghausen (ass's heads in a fool's gallery; self-portraits). With a table of the figures and an assessment table."

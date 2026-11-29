@@ -1,7 +1,7 @@
 ---
-id: M-0319
+id: M-0311
 title: "Repentance as Metanoia: A Change of Mind, Not a Payment"
-date: 2026-10-08
+date: 2026-04-27
 tags: [theology, salvation]
 summary: The Greek word for repentance means a change of the nous, not a debt paid. What metanoia is in Scripture and the Fathers, how the Latin "do penance" shifted the emphasis, joyful mourning, and confession as healing.
 ---

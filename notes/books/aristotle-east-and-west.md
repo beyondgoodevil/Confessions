@@ -1,6 +1,6 @@
 ---
-id: B-0033
-date: 2026-10-14
+id: B-0048
+date: 2026-05-26
 title: Aristotle East and West
 tags: [philosophy, theology, metaphysics, aristotle, neoplatonism, patristics]
 summary: How the Greek term energeia (activity, actuality) developed from Aristotle through Plotinus to the Greek Fathers and Palamas, while the Latin West took a different path through Augustine and Boethius to Aquinas's God as pure being. Bradshaw's thesis that this split over energeia underlies the theological division between East and West.

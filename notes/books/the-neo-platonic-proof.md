@@ -1,7 +1,7 @@
 ---
-id: B-0026
+id: B-0009
 title: The Neo-Platonic Proof
-date: 2026-10-08
+date: 2025-03-14
 tags: [philosophy, theology, apologetics, metaphysics, neoplatonism]
 summary: Feser's argument from composition. Everything we meet has parts, something has to hold the parts together here and now, and the chain ends in something with no parts at all, the One. Why there can only be one, what follows about it, the objections, and where the Orthodox part ways.
 author: Edward Feser

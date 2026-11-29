@@ -1,6 +1,6 @@
 ---
-id: M-0284
-date: 2026-09-11
+id: M-0268
+date: 2026-02-13
 title: Icons Are Biblical
 tags: [theology, scripture, icons-saints]
 summary: Ten biblical cases of sacred images and material things used by God.

@@ -1,6 +1,6 @@
 ---
-id: M-0397
-date: 2026-10-30
+id: M-0115
+date: 2025-06-14
 title: "Plato's Phaedo: Philosophy as Practice for Dying"
 tags: [philosophy, plato]
 summary: "A reading of the Phaedo, Socrates' last day in prison: the frame and the ship from Delos, philosophy as 'practice for dying and death', the soul and the body, true and slavish virtue, the four arguments for immortality (cyclical, recollection, affinity, final) and what is wrong with each, Simmias' harmony and Cebes' weaver, misology as the greatest evil, Socrates' intellectual autobiography and 'second sailing', the myth of the true earth, and the death scene and the cock for Asclepius, with the readings of Gallop, Arieti, Burger, Lampert and the Neoplatonists."

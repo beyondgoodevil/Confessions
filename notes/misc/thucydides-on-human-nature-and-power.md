@@ -1,6 +1,6 @@
 ---
-id: M-0359
-date: 2026-10-19
+id: M-0335
+date: 2026-06-05
 title: Thucydides on Human Nature and Power
 tags: [history, greece, politics, ethics, war]
 summary: "What Thucydides says about why men and cities act as they do, followed through the truest cause of the war, the Athenian thesis of fear, honour and interest, the Funeral Oration and the plague, the Mytilene debate, the civil war at Corcyra, the Melian Dialogue and Sicily. It sets out the readings of Orwin, Price and Woodruff and the Byzantine reception described by Kennedy and Kaldellis. A comparison table and an Orthodox assessment close the note."

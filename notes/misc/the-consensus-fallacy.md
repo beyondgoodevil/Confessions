@@ -1,6 +1,6 @@
 ---
-id: M-0228
-date: 2026-08-05
+id: M-0408
+date: 2026-09-27
 title: The Consensus Fallacy
 tags: [philosophy, fallacies]
 summary: The appeal to popularity — a belief is not true because many hold it.

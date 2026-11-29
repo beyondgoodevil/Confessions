@@ -1,6 +1,6 @@
 ---
-id: M-0127
-date: 2026-05-14
+id: M-0349
+date: 2026-06-28
 title: Jesus in the OT as Theophany
 tags: [theology, scripture, theophany, christology]
 summary: Five Old Testament theophanies read as appearances of the pre-incarnate Christ.

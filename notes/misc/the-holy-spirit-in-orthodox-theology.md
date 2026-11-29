@@ -1,6 +1,6 @@
 ---
-id: M-0339
-date: 2026-10-14
+id: M-0194
+date: 2025-10-11
 title: The Holy Spirit in Orthodox Theology
 tags: [theology, trinity, ecclesiology, sacraments, theosis]
 summary: Who the Spirit is and what He does. His divinity (Scripture, St. Basil, Constantinople 381), procession from the Father alone vs sending through the Son, the Filioque, the Spirit in the Old Testament, Pentecost, the Spirit in the Church and the sacraments, the epiclesis, and "acquiring the Spirit" as the goal of the Christian life.

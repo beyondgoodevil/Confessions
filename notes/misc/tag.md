@@ -1,6 +1,6 @@
 ---
-id: M-0250
-date: 2026-08-26
+id: M-0222
+date: 2025-11-20
 title: TAG
 tags: [philosophy, apologetics]
 summary: The Transcendental Argument for God — knowledge requires transcendental categories, which must be grounded in God. Then what a transcendental argument is (Kant), the logical form, the Van Til and Bahnsen versions, and the main objections (Stroud, "why only God?", circularity) with replies.

@@ -1,6 +1,6 @@
 ---
-id: M-0407
-date: 2026-10-31
+id: M-0264
+date: 2026-02-06
 title: "The Demiurge in Ancient Thought, and Genesis as Timaeus: O'Brien and Gmirkin"
 tags: [philosophy, theology, plato, timaeus, demiurge, genesis, gnosticism, middle-platonism, monotheism]
 summary: "Two books about the craftsman god of Plato's Timaeus. Carl O'Brien's The Demiurge in Ancient Thought (2015) follows the figure from Plato through Philo, Plutarch, Maximus of Tyre, Numenius, the Hermetica, Valentinus and Origen to Plotinus. He tracks the Demiurge's falling rank, the helpers placed between him and matter, and the question of evil. Russell Gmirkin's Plato's Timaeus and the Biblical Creation Accounts (2022) argues that Genesis 1–11 was written at Alexandria around 270 BCE using the Timaeus and Critias. On this reading Genesis 1 is a Platonic cosmogony with Zeno's physics. Yahweh Elohim of Genesis 2–3 is one of the Creator's terrestrial offspring, Eden is modelled on Atlantis, and the flood comes from Critias. Exodus–Joshua then folded the Creator into Yahweh. The note gives the two books equal space and ends with where they meet and where they disagree."

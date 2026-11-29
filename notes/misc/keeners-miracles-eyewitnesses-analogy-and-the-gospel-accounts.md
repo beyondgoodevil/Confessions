@@ -1,6 +1,6 @@
 ---
-id: M-0406
-date: 2026-10-31
+id: M-0430
+date: 2026-11-13
 title: "Keener's Miracles: Eyewitnesses, Analogy and the Gospel Accounts"
 tags: [theology, apologetics, miracles, history, hume, epistemology]
 summary: "Craig Keener's two-volume Miracles (2011) argues two theses. The primary, historical one: eyewitnesses do report miracles, including healings of the blind and lame and raisings of the dead, so the miracle stories of the Gospels and Acts need not be late legend. The secondary, philosophical one: supernatural causation should not be excluded in advance, and for some cases it is the best explanation. The note follows the book's four parts: the ancient evidence and its parallels; Hume and the modern consensus against miracles; hundreds of modern reports from Asia, Africa, Latin America and the West; and the proposed natural explanations (fraud, emotion, placebo, misdiagnosis), with Keener's case that the standards used against miracle claims are often rigged. It ends with the appendices on exorcism, hagiography, natural law and dreams. A companion to the note on Hume."

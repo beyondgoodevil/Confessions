@@ -1,6 +1,6 @@
 ---
-id: M-0042
-date: 2026-03-10
+id: M-0031
+date: 2025-02-23
 title: "Bible: Exodus 3, I AM WHO I AM, Theophany"
 tags: [theology, scripture, theophany]
 summary: Exodus 3:1-22, the burning bush and the revelation of the divine name.

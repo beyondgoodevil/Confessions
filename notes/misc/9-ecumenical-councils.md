@@ -1,6 +1,6 @@
 ---
-id: M-0053
-date: 2026-03-20
+id: M-0270
+date: 2026-02-17
 title: 9 Ecumenical Councils
 tags: [theology, councils, church-history]
 summary: The nine councils the Orthodox Church treats as foundational, with the key decision of each.

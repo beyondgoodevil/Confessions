@@ -1,6 +1,6 @@
 ---
-id: M-0093
-date: 2026-04-20
+id: M-0028
+date: 2025-02-18
 title: A System That Works Can Not Guarantee True Knowledge
 tags: [philosophy, epistemology, apologetics]
 summary: Why pragmatic success does not establish truth and a transcendental justification is needed.

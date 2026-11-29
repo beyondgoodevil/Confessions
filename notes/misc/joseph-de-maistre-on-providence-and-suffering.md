@@ -1,6 +1,6 @@
 ---
-id: M-0342
-date: 2026-10-15
+id: M-0308
+date: 2026-04-21
 title: Joseph de Maistre on Providence and Suffering
 tags: [philosophy, theology, theodicy, providence]
 summary: "Maistre's St Petersburg Dialogues on why the just suffer: the reframed question, the executioner, illness as punishment, original sin, suffering as medicine and expiation, prayer against the 'laws of nature', the 'divinity' of war, hereditary guilt, and substitution and blood sacrifice; with the French Revolution as chastisement and an Orthodox assessment."

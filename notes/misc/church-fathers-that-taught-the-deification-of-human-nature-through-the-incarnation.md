@@ -1,6 +1,6 @@
 ---
-id: M-0170
-date: 2026-06-20
+id: M-0355
+date: 2026-07-09
 title: Church Fathers That Taught the Doctrine of the Deification of Human Nature Through the Incarnation
 tags: [theology, patristics, theosis]
 summary: Seven Fathers, from Irenaeus to Photios, on deification through the Incarnation.

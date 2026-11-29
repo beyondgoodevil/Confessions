@@ -1,6 +1,6 @@
 ---
-id: M-0211
-date: 2026-07-25
+id: M-0287
+date: 2026-03-17
 title: Resurrection Verses
 tags: [theology, scripture, salvation]
 summary: Seven New Testament passages on the resurrection of believers.

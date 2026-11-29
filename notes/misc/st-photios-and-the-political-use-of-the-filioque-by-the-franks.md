@@ -1,6 +1,6 @@
 ---
-id: M-0029
-date: 2026-03-02
+id: M-0080
+date: 2025-04-30
 title: St. Photios and the Political Use of the Filioque by the Franks
 tags: [theology, trinity, church-history]
 summary: St. Photios's argument that the Franks used the Filioque as a political tool against Byzantium.

@@ -1,6 +1,6 @@
 ---
-id: M-0420
-date: 2026-11-17
+id: M-0050
+date: 2025-03-25
 aliases: [Trojan War, The Trojan War, Historicity of the Trojan War, Was Troy Real, Troy VIIa, Troy VIi, Hisarlik, Hissarlik, Wilusa, Ahhiyawa, Alaksandu Treaty, Tawagalawa Letter, Catalogue of Ships, Trojan Horse, Korfmann, Schliemann's Troy]
 title: "Was There a Trojan War? Troy, the Hittites and the Homeric Tradition"
 tags: [literature, greeks, homer, iliad, troy, trojan-war, archaeology, hittites, bronze-age, mycenaeans, history, myth]

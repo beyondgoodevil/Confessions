@@ -1,6 +1,6 @@
 ---
-id: M-0320
-date: 2026-10-14
+id: M-0424
+date: 2026-11-06
 title: Divine Illumination
 tags: [philosophy, epistemology, theology, patristics]
 summary: "Augustine held that we know necessary truths only in a light that comes from God. This note traces the theory's background in Plato and Aristotle, sets out Augustine's key texts and what illumination was meant to explain, and follows the medieval debate from Bonaventure and Henry of Ghent to Aquinas and Scotus, after whom it declined. It ends by comparing illumination with the Orthodox teaching on the nous and with the transcendental argument (TAG)."

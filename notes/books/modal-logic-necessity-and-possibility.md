@@ -1,6 +1,6 @@
 ---
-id: B-0003
-date: 2026-01-22
+id: B-0002
+date: 2025-01-05
 title: "Modal Logic: Necessity and Possibility"
 tags: [philosophy, logic, metaphysics]
 summary: "An introduction to modal logic from Gensler's Introduction to Logic: the box and diamond, possible worlds, and the difference between necessary, contingent and impossible statements. It explains the ambiguity between box-inside and box-outside readings and the arguments that trade on it, the systems T, S4, B and S5, and quantified modal logic. A final part draws on Sider's chapter in Riddles of Existence to ask what necessity and possibility actually are."

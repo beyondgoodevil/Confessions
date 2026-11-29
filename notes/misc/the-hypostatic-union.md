@@ -1,6 +1,6 @@
 ---
-id: M-0105
-date: 2026-04-29
+id: M-0125
+date: 2025-07-01
 title: The Hypostatic Union
 tags: [theology, christology]
 summary: One divine Person in two natures, the nature-person distinction, and the errors that follow from denying it.

@@ -1,6 +1,6 @@
 ---
-id: M-0174
-date: 2026-06-25
+id: M-0269
+date: 2026-02-15
 title: The Question of Christ's Two Wills
 tags: [theology, christology]
 summary: Dyothelitism — why two natures mean two wills, and why this does not divide Christ's person.

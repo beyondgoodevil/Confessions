@@ -1,6 +1,6 @@
 ---
-id: B-0027
-date: 2026-10-14
+id: B-0005
+date: 2025-02-08
 title: St. Dionysius the Areopagite
 tags: [theology, patristics, neoplatonism, philosophy]
 summary: Who he was (the convert of Acts 17:34, or a writer c. 500), the corpus, the Divine Names, procession and return, the hierarchies, apophatic and cataphatic theology, the divine darkness, evil as privation, and his influence East and West, including the Orthodox debate over him.

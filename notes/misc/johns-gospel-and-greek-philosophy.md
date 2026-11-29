@@ -1,6 +1,6 @@
 ---
-id: M-0344
-date: 2026-10-15
+id: M-0284
+date: 2026-03-14
 title: "John's Gospel and Greek Philosophy"
 tags: [scripture, philosophy, christology, theology]
 summary: "The Logos of John 1 against its possible backgrounds (the Hebrew Word, Wisdom, Philo, Stoicism), following Engberg-Pedersen's Stoic reading in John and Philosophy: logos and pneuma as two sides of one reality, 'signs' as Stoic signs, two kinds of belief, the Paraclete; with an Orthodox assessment."

@@ -1,6 +1,6 @@
 ---
-id: M-0287
-date: 2026-09-13
+id: M-0039
+date: 2025-03-13
 title: "Sarah and Hannah Experienced Miraculous Births: Verses"
 tags: [theology, scripture, mary, typology]
 summary: Genesis 21:1-3 and 1 Samuel 1:19-20 on the births of Isaac and Samuel.

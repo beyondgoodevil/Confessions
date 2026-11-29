@@ -1,6 +1,6 @@
 ---
-id: M-0289
-date: 2026-09-15
+id: M-0185
+date: 2025-09-29
 title: Galatians Regarding the Descent or Lineage of Christ
 tags: [theology, scripture, covenant]
 summary: Three verses from Galatians on Christ as Abraham's seed, born of a woman.

@@ -1,6 +1,6 @@
 ---
-id: M-0371
-date: 2026-10-20
+id: M-0384
+date: 2026-08-24
 title: "Nietzsche: Amor Fati and Becoming What You Are"
 tags: [philosophy, nietzsche, ethics, providence]
 summary: "Nietzsche's two formulas for living with fate. Where they come from (the schoolboy essays and Emerson, the Stoics, Turkish vs Russian fatalism). Amor fati in 1882 (GS 276, the 'submission to God' letters, GS 277 against 'personal providence') and 1888 (NCW, EH 'Clever' 10, the Dionysian note). 'Become who you are' from Pindar through GS 270 and 335 to Ecce Homo, with the 'granite of fatum' and the 'chameleons'. Readings: surrender or affirmation (Han-Pile vs Magnus), self-creation or not (Nehamas vs Leiter and Small), Stambaugh's Spinoza parallel, Ridley's 'naturalized theodicy'. With a comparison table and an Orthodox assessment."

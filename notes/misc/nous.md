@@ -1,6 +1,6 @@
 ---
-id: M-0184
-date: 2026-07-02
+id: M-0220
+date: 2025-11-17
 title: Nous
 tags: [theology, theosis, epistemology]
 summary: The nous as the eye of the soul in Orthodox Christianity. Nous vs dianoia (reason), the nous darkened by the Fall and scattered among the senses, the heart as its place, its healing by watchfulness and noetic prayer, illumination and theoria, and noetic prayer as the basis of right faith.

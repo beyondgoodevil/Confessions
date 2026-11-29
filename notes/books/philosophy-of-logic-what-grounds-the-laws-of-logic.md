@@ -1,6 +1,6 @@
 ---
-id: B-0023
-date: 2026-09-14
+id: B-0010
+date: 2025-03-24
 title: "Philosophy of Logic: What Grounds the Laws of Logic"
 tags: [philosophy, theology, logic, metaphysics, apologetics]
 summary: Gensler's survey. Abstract entities, whether logic shows the structure of reality, five accounts of why logical laws hold (supernaturalism, psychologism, pragmatism, conventionalism, realism), truth and the liar. Plus my notes on the Orthodox angle.

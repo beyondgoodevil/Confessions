@@ -1,6 +1,6 @@
 ---
-id: M-0290
-date: 2026-09-16
+id: M-0166
+date: 2025-08-26
 title: Why Is the Transcendental Argument Prior to the Teleological, Cosmological, and Other Arguments
 tags: [philosophy, apologetics]
 summary: TAG examines the preconditions that the cosmological, teleological and moral arguments all assume.

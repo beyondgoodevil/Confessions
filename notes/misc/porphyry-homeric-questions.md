@@ -1,6 +1,6 @@
 ---
-id: M-0390
-date: 2026-10-21
+id: M-0310
+date: 2026-04-27
 title: "Porphyry's Homeric Questions: Explaining Homer From Homer"
 tags: [literature, greeks, homer, hermeneutics, neoplatonism, scripture]
 summary: "Before he became Plotinus' disciple, Porphyry of Tyre (c. 234–c. 305) wrote the Homeric Questions, a collection of 'problems' (zētēmata) in the Iliad and Odyssey with their 'solutions' (luseis), in a genre that goes back to Homer's critics and to Aristotle. His guiding rule, usually credited to Aristarchus, was to 'elucidate Homer from Homer'. This note covers his life, the genre, how the text survives, the standard types of solution and many worked examples, then assesses the method, its relation to his later allegory, and its Christian parallels and uses, from Irenaeus on the Homeric centos to Porphyry's own attack on Origen."

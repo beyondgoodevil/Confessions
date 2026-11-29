@@ -1,6 +1,6 @@
 ---
-id: M-0409
-date: 2026-10-31
+id: M-0107
+date: 2025-06-04
 title: "The Exponential, Logarithm and Trigonometric Functions: Definitions and How Computers Evaluate Them"
 tags: [mathematics, calculus, analysis, complex-numbers, numerical-analysis]
 summary: "Where exp, log, sin and cos come from, and why each is best understood through several equivalent definitions, from extending powers by keeping the rule that they turn addition into multiplication to the compound-interest limit that explains Euler's formula as many small rotations. The logarithm, the integral of 1/x, has no single continuous value on the complex plane, and sine and cosine come from arc length, power series and y'' = -y and lead to Fourier series. The note ends with how a computer actually evaluates these functions, by polynomial approximation, range reduction and Horner's rule, with interactive graphs of the convergence."

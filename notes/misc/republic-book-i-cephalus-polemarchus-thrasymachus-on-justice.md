@@ -1,6 +1,6 @@
 ---
-id: M-0398
-date: 2026-10-30
+id: M-0392
+date: 2026-09-04
 title: "Republic Book I: Cephalus, Polemarchus and Thrasymachus on Justice"
 tags: [philosophy, plato, ethics]
 summary: "A reading of the first book of Plato's Republic: the descent to the Piraeus and the festival of Bendis; Cephalus, the rich old man who thinks justice is paying debts and telling the truth; Polemarchus, who inherits the argument and defines justice as helping friends and harming enemies; and Thrasymachus, who bursts in to declare that justice is 'the advantage of the stronger' and 'someone else's good'. Then Socrates' three arguments against him (the craftsman, pleonexia and the function argument), the confession of ignorance at the end, and the readings of Annas, Weiss and Stauffer on why Book I fails and what it is for."

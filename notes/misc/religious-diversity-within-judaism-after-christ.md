@@ -1,6 +1,6 @@
 ---
-id: M-0054
-date: 2026-03-21
+id: M-0199
+date: 2025-10-19
 title: Religious Diversity Within Judaism After Christ
 tags: [theology, canon, church-history]
 summary: Sects, textual traditions and the lack of a fixed Jewish canon in the first two centuries AD.

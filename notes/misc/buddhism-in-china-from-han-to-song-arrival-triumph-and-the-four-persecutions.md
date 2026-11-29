@@ -1,6 +1,6 @@
 ---
-id: M-0396
-date: 2026-10-30
+id: M-0119
+date: 2025-06-19
 title: "Buddhism in China from Han to Song: Arrival, Triumph and the Four Persecutions"
 tags: [history, china, buddhism]
 summary: "How an Indian religion became Chinese between the first century and the thirteenth. Buddhism arrived with Central Asian merchants and translators, was first worshipped beside Laozi and rendered in Daoist words, and then won literati, barbarian kings and southern emperors, while its monasteries grew rich. The state attacked it four times, in 446, 574, 845 and 955, and each time it recovered, until in the Song it became a religion led more by lay believers than by monks."

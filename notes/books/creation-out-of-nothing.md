@@ -1,6 +1,6 @@
 ---
-id: B-0035
-date: 2026-10-14
+id: B-0054
+date: 2026-08-19
 title: Creation out of Nothing
 tags: [theology, philosophy, scripture, metaphysics, apologetics]
 summary: The case for creatio ex nihilo. The Old Testament witness (Gen 1:1, bara, the Psalms and Isaiah), the New Testament (John 1:3, Rom 4:17, Heb 11:3, Col 1:16), the extra-biblical witness (2 Maccabees, Hermas, Theophilus, Irenaeus vs Platonism), what the doctrine means, abstract objects, the philosophical arguments against an infinite past, the scientific evidence (Big Bang, thermodynamics), and naturalistic alternatives.

@@ -1,7 +1,7 @@
 ---
-id: M-0317
+id: M-0211
 title: "How a Thought Becomes a Sin: The Stages of Temptation"
-date: 2026-10-08
+date: 2025-11-07
 tags: [theology, prayer, patristics]
 summary: The Fathers' map of how a passing thought grows into a sin and then a passion (provocation, coupling, consent, captivity, passion), where sin actually begins, how to stop it early, and how it compares with Augustine's suggestion, delight and consent.
 ---

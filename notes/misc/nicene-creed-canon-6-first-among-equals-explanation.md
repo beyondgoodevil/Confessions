@@ -1,6 +1,6 @@
 ---
-id: M-0102
-date: 2026-04-28
+id: M-0214
+date: 2025-11-10
 title: "Nicene Creed Canon 6: First Among Equals Explanation"
 tags: [theology, councils, papacy]
 summary: Canon 6 of Nicaea and what its "likewise" implies about Rome and the other sees.

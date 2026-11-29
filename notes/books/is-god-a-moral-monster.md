@@ -1,6 +1,6 @@
 ---
-id: B-0037
-date: 2026-10-14
+id: B-0001
+date: 2025-01-05
 title: "Is God a Moral Monster?"
 tags: [theology, apologetics, scripture, ethics]
 summary: Paul Copan's answers to the New Atheist charge that the Old Testament God is a moral monster. Divine jealousy, Abraham and Isaac, the Mosaic Law as an improvement on its world and not the ideal, kosher and purity laws, harsh punishments, slavery as debt-servitude, women, and the Canaanite conquest (hyperbole, "drive out", military targets). With the Fathers' allegorical reading added.

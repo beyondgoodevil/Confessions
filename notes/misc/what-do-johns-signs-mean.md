@@ -1,6 +1,6 @@
 ---
-id: M-0438
-date: 2026-11-18
+id: M-0006
+date: 2025-01-05
 title: "What Do John's Signs Mean? Dodd, Sanford and Kreeft on Symbol and History in the Fourth Gospel"
 tags: [scripture, theology, john, symbolism, hermeneutics, psychology]
 summary: "Three full readings of the Fourth Gospel's signs and symbols, given equal weight. C. H. Dodd's Interpretation of the Fourth Gospel reads John against the Hermetica, Philo, rabbinic Judaism, Gnosticism and Mandaism, and finds a symbolism in which 'the symbol is almost absorbed into the thing signified', seven episodes of signs that all point to the cross as 'a sign which is also the thing signified', and a knowledge of God that is neither metaphysics nor ecstasy but agape mediated by a historical person. John Sanford's Mystical Christianity reads the same Gospel as a Jungian analyst in the line of Origen: the signs are inner events, 'the Jews' an entrenched consciousness, the Father and Son the archetype of ego and Self, the vine the ego-Self axis, the cross both a symbol of individuation and 'that process itself', yet a cosmic event that psychology cannot exhaust. Peter Kreeft's Probes gives some 1,450 questions, no answers and no scholarship, and keeps asking whether a passage is literal, symbolic or both, insisting that John's eyewitness details refute the theory of myth and that in Jesus' own view the spiritual bread is the real one and the earthly bread its image."

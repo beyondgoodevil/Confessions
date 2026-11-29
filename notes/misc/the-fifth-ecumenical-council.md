@@ -1,6 +1,6 @@
 ---
-id: M-0034
-date: 2026-03-06
+id: M-0265
+date: 2026-02-10
 title: The Fifth Ecumenical Council
 tags: [theology, councils, christology]
 summary: Constantinople II (553) reaffirmed Chalcedon and laid the groundwork for the doctrine of two wills.

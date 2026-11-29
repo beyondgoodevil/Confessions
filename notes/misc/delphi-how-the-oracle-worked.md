@@ -1,6 +1,6 @@
 ---
-id: M-0426
-date: 2026-11-17
+id: M-0278
+date: 2026-03-01
 title: "Delphi: How the Oracle Worked, and Did It Steer History?"
 tags: [history, greece, religion, divination, politics]
 summary: "The Delphic oracle read three ways. H. W. Parke reconstructs its history and procedure, from Apollo's arrival and the Pythia to the fees, the lot oracle, Croesus, the wooden walls and the oracle's decline. Walter Burkert sees Delphi as a sanctuary of sacrifice in which the Pythia mounts the tripod like a victim. Robin Osborne argues that the oracle stories of archaic history are later tradition that gave events an air of inevitability, which is why they fade once history begins to be written down after 479 BC."

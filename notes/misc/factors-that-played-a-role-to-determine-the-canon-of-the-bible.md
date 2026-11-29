@@ -1,6 +1,6 @@
 ---
-id: M-0071
-date: 2026-03-29
+id: M-0192
+date: 2025-10-11
 title: Factors That Played a Role to Determine the Canon of the Bible
 tags: [theology, canon, church-history]
 summary: Eight factors that shaped which books were received as canonical.

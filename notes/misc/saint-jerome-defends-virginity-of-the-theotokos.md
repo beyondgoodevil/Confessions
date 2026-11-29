@@ -1,6 +1,6 @@
 ---
-id: M-0103
-date: 2026-04-28
+id: M-0387
+date: 2026-08-30
 title: Saint Jerome Defends Virginity of the Theotokos
 tags: [theology, mary, patristics]
 summary: Four points on Saint Jerome's defence of Mary as Theotokos.

@@ -1,6 +1,6 @@
 ---
-id: M-0332
-date: 2026-10-14
+id: M-0205
+date: 2025-10-26
 title: Ancestral Sin vs Original Sin
 tags: [theology, the-fall, salvation, patristics, scripture]
 summary: What we inherit from Adam. The Augustinian doctrine (inherited guilt) and the Orthodox one (inherited death and corruption, not guilt), the Romans 5:12 "in whom all sinned" translation problem, what the Greek Fathers said, the consequences (infant baptism, the Immaculate Conception, the atonement), and the usual objections.

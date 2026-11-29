@@ -1,6 +1,6 @@
 ---
-id: M-0162
-date: 2026-06-12
+id: M-0184
+date: 2025-09-26
 title: Vatican 1 Papal Supremacy Goes Against the Canons of Nicea
 tags: [theology, papacy, councils]
 summary: Vatican I's declaration of papal supremacy contrasted with the earlier "first among equals" structure.

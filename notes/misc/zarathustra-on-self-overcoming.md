@@ -1,6 +1,6 @@
 ---
-id: M-0440
-date: 2026-11-18
+id: M-0368
+date: 2026-07-24
 title: "On Self-Overcoming: The Will to Power's First Appearance in Zarathustra II.12"
 tags: [philosophy, nietzsche, will-to-power, metaphysics, zarathustra]
 summary: "A reading of 'On Self-Overcoming', the speech in Thus Spoke Zarathustra where Nietzsche first presents the will to power as a teaching about all living things. Zarathustra tells the wisest that their will to truth is really a will to make the world thinkable, and Life tells him that she is 'that which must always overcome itself'. Six commentators (Lampert, Strauss, Rosen, Meier, Meyer, and Burnham and Jesinghausen) disagree about whom the speech is for, whether its doctrine claims to be true, and whose self is meant."

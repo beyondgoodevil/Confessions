@@ -1,6 +1,6 @@
 ---
-id: M-0233
-date: 2026-08-14
+id: M-0210
+date: 2025-11-05
 title: "1 Timothy 4:14: Apostolic Succession by Paul, Laying on of Hands"
 tags: [theology, scripture, ecclesiology]
 summary: 1 Timothy 4:14 (NKJV).

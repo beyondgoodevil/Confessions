@@ -1,6 +1,6 @@
 ---
-id: M-0155
-date: 2026-06-07
+id: M-0301
+date: 2026-04-15
 title: Prior Assumptions and Presuppositions
 tags: [philosophy, epistemology, apologetics]
 summary: The difference between prior assumptions and presuppositions, with examples.

@@ -1,6 +1,6 @@
 ---
-id: M-0115
-date: 2026-05-04
+id: M-0231
+date: 2025-12-10
 title: 10 Scientific Scandals
 tags: [philosophy, philosophy-of-science, apologetics]
 summary: Ten cases of fraud, bias or manipulation in science.

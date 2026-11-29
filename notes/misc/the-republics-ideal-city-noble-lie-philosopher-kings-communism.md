@@ -1,6 +1,6 @@
 ---
-id: M-0399
-date: 2026-10-30
+id: M-0312
+date: 2026-04-29
 title: "The Republic's Ideal City: The Noble Lie, Philosopher-Kings and the Guardians' Communism"
 tags: [philosophy, plato, ethics]
 summary: "The political core of Plato's Republic: the 'noble lie' of the earth-born citizens and the metals in their souls, the guardians who own nothing and may not touch gold, Adeimantus' complaint that they are not happy, the 'three waves' of Book V (women guardians, the community of wives and children with rigged marriage lotteries, and philosopher-kings), the ship of state, the compulsion of philosophers to go back down into the cave, the plan to send everyone over ten to the countryside, and the 'pattern laid up in heaven'; then the debates: Popper's totalitarian Plato, Strauss's ironic Plato, Schofield on why 'lie' is the right word, Annas on whether Plato was a feminist, and Morrison on whether Callipolis was meant to be possible."

@@ -1,6 +1,6 @@
 ---
-id: M-0239
-date: 2026-08-18
+id: M-0233
+date: 2025-12-14
 title: Types of Mary in the OT
 tags: [theology, scripture, mary, typology]
 summary: Seven Old Testament types of Mary, from Eve to Hannah.

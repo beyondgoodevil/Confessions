@@ -1,6 +1,6 @@
 ---
-id: M-0372
-date: 2026-10-20
+id: M-0170
+date: 2025-09-02
 title: "Nietzsche's Aristocratic Radicalism: The Greek State, Slavery and the Pyramid of Culture"
 tags: [philosophy, nietzsche, ethics, politics]
 summary: "Nietzsche's politics from the unpublished essay 'The Greek State' (1871–72), which calls slavery 'of the essence of culture' and grants human beings dignity only as 'tools of the genius', to the pyramid of culture in The Antichrist (1888). Georg Brandes named the position 'aristocratic radicalism'. Four readings are compared: Losurdo finds Nietzsche political through and through, Huddleston sees a 'consecration to culture' with an achieved dignity, Owen an agonistic politics, and Leiter no political philosophy at all. The note ends with an Orthodox assessment."

@@ -1,6 +1,6 @@
 ---
-id: B-0013
-date: 2026-04-28
+id: B-0049
+date: 2026-06-17
 title: "On the Incarnation: Main Argument"
 tags: [theology, christology, salvation, theosis]
 summary: Outline of the argument. Why the Word became flesh, the "divine dilemma", why the Cross, the proofs of the Resurrection, and "He was made man that we might be made God".

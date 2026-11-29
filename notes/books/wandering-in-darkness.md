@@ -1,6 +1,6 @@
 ---
-id: B-0044
-date: 2026-10-14
+id: B-0008
+date: 2025-03-09
 title: Wandering in Darkness
 tags: [philosophy, apologetics, theology, ethics]
 summary: "Stump's Thomistic defence on the problem of suffering is built through narrative, because stories convey a second-personal knowledge of persons that arguments cannot. Drawing on Aquinas on love, union and presence, on willed loneliness, and on the stories of Job, Samson, Abraham and Mary of Bethany, she argues that God allows suffering only for a greater good to the sufferer: closeness to God, and the desires of the heart given back."

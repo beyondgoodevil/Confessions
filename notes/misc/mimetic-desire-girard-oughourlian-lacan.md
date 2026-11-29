@@ -1,6 +1,6 @@
 ---
-id: M-0352
-date: 2026-10-15
+id: M-0104
+date: 2025-05-31
 title: "Mimetic Desire: Girard, Oughourlian and Lacan"
 tags: [philosophy, psychology, desire, anthropology]
 summary: "Two accounts of why we want what others want: Girard's triangular, mimetic desire (from Deceit, Desire and the Novel through Things Hidden), Oughourlian's 'interdividual' psychology and his reading of the Fall, and Lacan's mirror stage and 'man's desire is the desire of the Other', with Girard's critique of Lacan and Freud; compared, then assessed against the Fathers on the passions, the tenth commandment and the imitation of Christ."

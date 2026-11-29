@@ -1,6 +1,6 @@
 ---
-id: M-0388
-date: 2026-10-21
+id: M-0236
+date: 2025-12-21
 title: "Panofsky's Three Levels of Meaning: Iconography and Iconology"
 tags: [art, art-history, neoplatonism]
 summary: "Erwin Panofsky's method for reading a picture, from the introduction to Studies in Iconology (1939), distinguishes three layers of meaning: the motifs we recognise from experience, the stories and allegories we identify from texts, and an intrinsic meaning that reveals the outlook of an age. Each layer has its own historical check, and the method explains how the Renaissance reunited classical forms with classical subjects. The note follows Panofsky's case studies and Dürer's Melencolia I, then the objections raised by Hatt and Klonk and by Stephen Bann."

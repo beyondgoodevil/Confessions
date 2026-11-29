@@ -1,6 +1,6 @@
 ---
-id: B-0039
-date: 2026-10-14
+id: B-0037
+date: 2026-01-09
 title: On the Soul and the Resurrection
 tags: [theology, patristics, philosophy, the-fall, salvation]
 summary: Gregory's dialogue with his dying sister Macrina, a Christian Phaedo. Whether the soul survives, what it is, the passions, the soul after death, purification as painful, against reincarnation, and the resurrection of the body; with the apokatastasis question.

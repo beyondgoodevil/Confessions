@@ -1,6 +1,6 @@
 ---
-id: M-0194
-date: 2026-07-08
+id: M-0191
+date: 2025-10-11
 title: God's Uncreated Energies
 tags: [theology, theosis]
 summary: Ten of God's uncreated energies, each in a line; then what the energies are according to Palamas, the patristic background, the key distinctions (energies are God, uncreated, many but undivided, not created effects), and the main objections.

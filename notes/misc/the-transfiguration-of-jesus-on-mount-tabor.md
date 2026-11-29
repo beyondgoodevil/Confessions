@@ -1,6 +1,6 @@
 ---
-id: M-0038
-date: 2026-03-08
+id: M-0272
+date: 2026-02-20
 title: The Transfiguration of Jesus on Mount Tabor
 tags: [theology, scripture, theosis]
 summary: The Gospel accounts of the Transfiguration and its meaning as a revelation of the divine energies.

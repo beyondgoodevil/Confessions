@@ -1,6 +1,6 @@
 ---
-id: M-0341
-date: 2026-10-14
+id: M-0203
+date: 2025-10-24
 title: The Temple and Its Fulfilment
 tags: [theology, scripture, typology, ecclesiology, liturgy]
 summary: The theme of God dwelling with His people traced through Scripture. Eden as the first sanctuary, the tabernacle, Solomon's temple, the glory departing and the promised temple, Christ's body as the temple, the Church and the believer as temple, and the New Jerusalem where there is no temple because God and the Lamb are its temple.

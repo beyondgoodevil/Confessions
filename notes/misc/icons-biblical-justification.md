@@ -1,6 +1,6 @@
 ---
-id: M-0079
-date: 2026-04-07
+id: M-0123
+date: 2025-06-27
 title: "Icons: Biblical Justification"
 tags: [theology, scripture, icons-saints]
 summary: Five lines of scriptural support for icons, from the commandment on graven images to the Incarnation.

@@ -1,6 +1,6 @@
 ---
-id: B-0061
-date: 2026-10-21
+id: B-0058
+date: 2026-10-15
 title: "The Beauty of the Lord: Theology as Aesthetics"
 tags: [theology, aesthetics, christology]
 summary: "Jonathan King's dogmatic theology of beauty. Beauty as 'an intrinsic quality of things which, when perceived, pleases the mind by displaying a certain kind of fittingness'; realism (Augustine: things please because they are beautiful); beauty as the third transcendental, where intellect and will rest together. Four witnesses: Anselm (the 'indescribable beauty' of redemption by a tree), Aquinas (proportion, integrity, clarity; harmony in the Trinity of Persons), Bavinck (beauty as glory), Barth (God's radiant joy). The thesis: the Son's fittingness as incarnate Redeemer is the lens for God's beauty, traced through creation (Irenaeus), Incarnation (Balthasar, Philippians 2, Isaiah 53:2), the cross (Hebrews 2:10, 'it was fitting') and new creation (Edwards: beauty as consent). With an Orthodox assessment."

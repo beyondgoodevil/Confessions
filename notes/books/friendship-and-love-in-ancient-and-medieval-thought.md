@@ -1,6 +1,6 @@
 ---
-id: B-0054
-date: 2026-10-14
+id: B-0052
+date: 2026-06-30
 title: Friendship and Love in Ancient and Medieval Thought
 tags: [philosophy, ethics, aristotle, plato, patristics]
 summary: "Friendship (philia) and desiring love (eros) from Plato to Aquinas, following the essays in Stern-Gillet and Gurtler's volume. The note moves from the Lysis and the Symposium's ladder of love, through Aristotle's three kinds of friendship and the friend as 'another self', to Stoic, Epicurean and Ciceronian friendship. It then turns to Gregory Nazianzen and Basil, Augustine, Aelred's spiritual friendship and Aquinas' account of charity as friendship with God."

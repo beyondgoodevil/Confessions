@@ -1,6 +1,6 @@
 ---
-id: M-0325
-date: 2026-10-14
+id: M-0196
+date: 2025-10-14
 title: The Virtues and the Eight Passions
 tags: [theology, theosis, patristics]
 summary: Evagrius's eight logismoi and Cassian's chain, how they map onto the Western seven deadly sins, the virtues that answer each one, image and likeness, and why the body has to be trained along with the soul.

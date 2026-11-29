@@ -1,6 +1,6 @@
 ---
-id: M-0311
-date: 2026-10-04
+id: M-0318
+date: 2026-05-12
 title: Quran Confirms the Bible
 tags: [theology, apologetics, islam]
 summary: An argument from the Qur'an's own verses that it confirms the Bible and that God's word cannot be changed.

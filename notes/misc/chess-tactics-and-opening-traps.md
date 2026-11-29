@@ -1,6 +1,6 @@
 ---
-id: M-0375
-date: 2026-10-20
+id: M-0362
+date: 2026-07-18
 title: "Chess Tactics and Opening Traps: Pins, Forks and Discoveries"
 tags: [chess, tactics]
 summary: "Seirawan's first principle of chess is force, and this note begins with the point values of the pieces and their limits. It then explains the basic tactics, the pin, the fork and the discovered attack, along with the skewer, deflection, overloading and the in-between move. The classic opening traps are grouped by type, against the weak f7 and f2 pawns, against undefended pieces and against the king's cover, with Seirawan's and Chernev's warnings against playing for traps."

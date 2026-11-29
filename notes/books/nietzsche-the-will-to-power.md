@@ -1,6 +1,6 @@
 ---
-id: B-0009
-date: 2026-03-11
+id: B-0045
+date: 2026-04-12
 title: "Nietzsche: The Will to Power"
 tags: [philosophy, nietzsche, metaphysics]
 summary: "Will to power from the first notebook entry of the late 1870s to the 'monster of energy' of 1885. The non-book Elisabeth assembled, the psychology of Daybreak and the feeling of power, the published statements from Zarathustra to The Antichrist, why 'to power' needs some other end (Clark, Richardson, Reginster), power against pleasure, self-overcoming and sublimation (Kaufmann), Kraft, Macht and Gewalt (Golomb), the argument from causation and the notebook cosmology of force quanta (Poellner), whether the metaphysics is meant at all (Clark, Poellner, Lightbody), Heidegger's 'will to will', Hatab on resistance and the agon, interpretation and perspective, and Lightbody's naturalized reading."

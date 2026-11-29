@@ -1,6 +1,6 @@
 ---
-id: B-0042
-date: 2026-10-14
+id: B-0023
+date: 2025-07-12
 author: Edward Feser
 source: "Edward Feser, The Last Superstition: A Refutation of the New Atheism (St. Augustine's Press, 2008)"
 aliases: ["Edward Feser: The Last Superstition", Feser]

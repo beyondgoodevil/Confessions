@@ -1,6 +1,6 @@
 ---
-id: M-0343
-date: 2026-10-15
+id: M-0305
+date: 2026-04-17
 title: "The Case for One Ruler: Aquinas, Dante, Maistre, Kuehnelt-Leddihn"
 tags: [philosophy, politics, monarchy, thomism]
 summary: "Four arguments that rule by one is best: Aquinas from unity and peace (De Regno), Dante for a single world monarch (Monarchy I), Maistre on sovereignty as one and monarchy as the natural government (Study on Sovereignty II), and Kuehnelt-Leddihn's comparison of hereditary monarchy with democracy (Liberty or Equality ch. 4). With the counter-voices inside the same books and a comparison."

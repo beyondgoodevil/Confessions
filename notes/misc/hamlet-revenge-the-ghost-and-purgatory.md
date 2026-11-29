@@ -1,6 +1,6 @@
 ---
-id: M-0353
-date: 2026-10-15
+id: M-0228
+date: 2025-12-05
 title: "Hamlet: Revenge, the Ghost and Purgatory"
 tags: [literature, shakespeare, tragedy, revenge, theology]
 summary: "Is Hamlet's duty to kill Claudius, or not to kill him? Against the background of Elizabethan teaching on private revenge and the revenge plays of Kyd, Tourneur and Marston, Prosser argues that the Ghost is a devil and the revenge damnable, Sister Miriam Joseph that it is a soul from Purgatory rightly discerned, whose command is just if Hamlet does not 'taint' his mind, and Cantor that Hamlet is a Christian soul charged with a pagan task. The note reads the key scenes through them and ends with an Orthodox assessment."

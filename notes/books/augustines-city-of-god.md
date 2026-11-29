@@ -1,6 +1,6 @@
 ---
-id: B-0048
-date: 2026-10-14
+id: B-0056
+date: 2026-10-07
 title: "Augustine's City of God"
 tags: [philosophy, theology, patristics, political-philosophy, church-history]
 summary: Augustine's City of God in its five parts. The sack of Rome and the pagan charge, "where were the gods?", Varro, the Platonists and demons, creation, the angels, the Fall and the passions, the history of the two cities, and the final destinations (peace, the resurrection, the vision of God). The two loves that make the two cities, and the later uses and misuses.

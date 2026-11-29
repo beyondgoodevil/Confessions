@@ -1,6 +1,6 @@
 ---
-id: M-0346
-date: 2026-10-15
+id: M-0257
+date: 2026-01-31
 title: "Dionysus versus the Crucified: Girard's Reading of Nietzsche"
 tags: [philosophy, nietzsche, theology, atonement]
 summary: "Girard's essay on Nietzsche's last formula: Nietzsche saw, against the positivists, that the Passion and the death of Dionysus are the same collective murder interpreted in opposite ways, the myth from the side of the crowd and the Gospel from the side of the victim, and he chose the crowd. Also the madman's 'we have killed him' as murder, not natural death, ressentiment as weakened vengeance, and the contrast with Maistre's sacrificial theology; with an Orthodox assessment."

@@ -1,6 +1,6 @@
 ---
-id: B-0043
-date: 2026-10-14
+id: B-0059
+date: 2026-10-22
 title: Theology of the Icon
 tags: [theology, icons-saints, church-history, christology, liturgy]
 summary: Ouspensky's history and theology of the icon. The church building as symbol, the origins of Christian images, the first icons of Christ and the Virgin, catacomb and Constantinian art, the Quinisext Council's canon 82, iconoclasm and the iconophile reply, and what an icon means and how to read it (inverse perspective, light, faces, colour).

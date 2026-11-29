@@ -1,6 +1,6 @@
 ---
-id: B-0049
-date: 2026-10-14
+id: B-0007
+date: 2025-02-15
 title: "Augustine's Confessions: Memory, Time and the Restless Heart"
 tags: [philosophy, theology, patristics, epistemology]
 summary: "Augustine's Confessions book by book. The restless heart, the pear theft, Manichaeism, the Platonists, the garden in Milan, Ostia with Monica; then the philosophical books: memory as the \"vast palace\" where God is found (X), time as the distension of the soul (XI), and creation and Genesis (XII–XIII). Plus the Orthodox view of Augustine."

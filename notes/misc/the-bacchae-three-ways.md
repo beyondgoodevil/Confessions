@@ -1,6 +1,6 @@
 ---
-id: M-0357
-date: 2026-10-15
+id: M-0099
+date: 2025-05-27
 title: "The Bacchae Three Ways: Euripides, Nietzsche, Dodds and Girard"
 tags: [literature, greeks, tragedy, religion, dionysus]
 summary: "Euripides' last play read through its interpreters, beginning with the old question of whether he was for or against Dionysus (Verrall, Winnington-Ingram) and Nietzsche's embarrassment that the 'Socratic' poet seemed to end by glorifying the god (Hinden). Dodds and Seaford show the rites behind the play, Otto makes Dionysus the god of madness and duality, and Girard reads it as a lynching half revealed. The note follows the play's afterlife in Acts, Clement of Alexandria and the Byzantine Christus Patiens, and closes with an Orthodox assessment."

@@ -1,6 +1,6 @@
 ---
-id: M-0329
-date: 2026-10-14
+id: M-0190
+date: 2025-10-08
 title: Divine Hiddenness
 tags: [philosophy, apologetics, theology, epistemology]
 summary: "If a perfectly loving God exists, why does not everyone believe? The note sets out Schellenberg's argument from nonresistant nonbelief, the related arguments from the demographics of belief and from prehistoric nonbelief, and the main theistic responses. It closes with the Orthodox answer, which speaks of purification, freedom and the nous."

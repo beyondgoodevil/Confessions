@@ -1,6 +1,6 @@
 ---
-id: M-0097
-date: 2026-04-24
+id: M-0226
+date: 2025-11-28
 title: Traditions Cited in the Deuterocanonical Canon
 tags: [theology, canon, tradition]
 summary: Eight deuterocanonical passages and the traditions they support, such as prayers for the dead and intercession.

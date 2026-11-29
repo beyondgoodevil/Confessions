@@ -1,6 +1,6 @@
 ---
-id: M-0323
-date: 2026-10-14
+id: M-0350
+date: 2026-06-30
 title: Religious Experience as Evidence
 tags: [philosophy, epistemology, apologetics, theology]
 summary: "Can experiences of God justify belief in God? This note distinguishes the kinds of religious experience and sets out the perceptual model in its three main forms: Swinburne's principle of credulity, Alston's doxastic practices and Plantinga's properly basic belief. It weighs the objections from diversity, the lack of public checks, naturalistic explanation and hiddenness, and ends by asking where the Orthodox saints and hesychasm fit."

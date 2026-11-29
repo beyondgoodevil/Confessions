@@ -1,6 +1,6 @@
 ---
-id: M-0242
-date: 2026-08-19
+id: M-0232
+date: 2025-12-11
 title: Virgin Births in the OT
 tags: [theology, scripture, mary, typology]
 summary: Sarah, Rachel, Hannah and Elizabeth — barren women granted children, foreshadowing the virgin birth.

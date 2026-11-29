@@ -1,6 +1,6 @@
 ---
-id: B-0057
-date: 2026-10-14
+id: B-0032
+date: 2025-11-15
 title: Pythagoras and the Pythagoreans
 tags: [philosophy, metaphysics, history-of-philosophy, mathematics]
 summary: "Pythagoras was a half-legendary sage who founded a community at Croton and taught that number is the principle of things. This note covers the community and its rules, the musical ratios and the tetractys, the limit and the unlimited, the harmony of the spheres, the transmigration of souls and philosophy as purification. It ends with his influence on Plato, the Neoplatonists and the Fathers, and my own notes on what Christians rejected and kept."

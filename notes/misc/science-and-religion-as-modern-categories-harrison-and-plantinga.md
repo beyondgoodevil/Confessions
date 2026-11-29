@@ -1,6 +1,6 @@
 ---
-id: M-0405
-date: 2026-10-31
+id: M-0044
+date: 2025-03-16
 title: "Science and Religion as Modern Categories: Harrison and Plantinga"
 tags: [philosophy, theology, science, history]
 summary: "Two sets of Gifford Lectures on whether science and religion are at war. Peter Harrison, a historian, argues that 'science' and 'religion' are not timeless natural kinds: in Aquinas both were inner virtues, scientia a habit of mind and religio a habit of worship. Between the Reformation and the nineteenth century both were 'turned inside out' into bodies of propositions, and only then could they compete, with the conflict myth of Draper and White drawing the boundary. Alvin Plantinga, a philosopher, accepts the terms and moves the conflict: evolution, divine action, evolutionary psychology and biblical criticism give only superficial conflict, because science works from a truncated evidence base. Fine-tuning and design give modest support, the imago dei explains why science works at all, and naturalism joined to evolution defeats itself. Both are read with equal weight."

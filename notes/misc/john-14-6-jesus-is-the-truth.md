@@ -1,6 +1,6 @@
 ---
-id: M-0243
-date: 2026-08-21
+id: M-0407
+date: 2026-09-23
 title: "John 14:6: Jesus Is the Truth"
 tags: [theology, scripture, apologetics]
 summary: John 14:6 and the Orthodox understanding that Truth is a Person.

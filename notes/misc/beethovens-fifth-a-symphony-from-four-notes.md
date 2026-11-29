@@ -1,6 +1,6 @@
 ---
-id: M-0381
-date: 2026-10-20
+id: M-0101
+date: 2025-05-29
 title: "Beethoven's Fifth: A Symphony From Four Notes"
 tags: [music, composers, musical-form]
 summary: "How Beethoven builds a whole symphony out of a four-note motto, from the ambiguous opening through a first movement grown from one cell to a finale that turns C minor into C major. The note also looks at the scherzo's likeness to the finale of Mozart's G minor Symphony, at how listeners from Hoffmann to Ives heard the work, and at Adorno's argument that radio turns it into a set of quotations. The musical examples are playable."

@@ -1,6 +1,6 @@
 ---
-id: M-0351
-date: 2026-10-15
+id: M-0394
+date: 2026-09-07
 title: "Girard's Scapegoat Mechanism: Sacrifice, Myth and the Gospels"
 tags: [philosophy, anthropology, theology, atonement, scripture]
 summary: "René Girard's theory of religion, followed through his four main books. Mimetic rivalry produces a crisis that is resolved when a whole community turns on a single victim, who is first blamed and then made sacred; ritual and myth preserve the memory of that founding murder, told by the murderers. Girard argues that the Bible, and above all the Passion, tells the same story from the victim's side. The note also covers his early 'non-sacrificial' reading of the Cross and its later revision, and ends with an Orthodox assessment."

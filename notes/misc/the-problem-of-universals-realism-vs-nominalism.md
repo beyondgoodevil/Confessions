@@ -1,6 +1,6 @@
 ---
-id: M-0047
-date: 2026-03-17
+id: M-0330
+date: 2026-05-31
 title: "The Problem of Universals: Realism vs Nominalism"
 tags: [philosophy, theology, metaphysics]
 summary: Are shared natures like "humanity" real? Plato, Aristotle, conceptualism, nominalism; the Christian synthesis; why it matters for Trinity and Christology; what nominalism led to; Feser's case against nominalism.

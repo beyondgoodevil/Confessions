@@ -1,6 +1,6 @@
 ---
-id: M-0439
-date: 2026-11-18
+id: M-0079
+date: 2025-04-28
 title: "Allegory or Metaphor? Scott and Hultgren on How Jesus' Parables Mean"
 tags: [scripture, hermeneutics, parables, gospels, allegory, metaphor]
 summary: "Two full commentaries on the parables of Jesus, read with equal weight, on the old question of whether a parable is an allegory or a metaphor. Bernard Brandon Scott's Hear Then the Parable defines a parable as 'a mashal that employs a short narrative fiction to reference a symbol', refuses to decide the allegory question in advance, places allegory and metaphor 'on the same continuum', and locates the real problem in 'the ideological reading of the parables with an ideology that is manifestly later'. For Scott the parables are 'handles on the symbol of the kingdom of God' that subvert the myths they take up, so that 'the patron is a fool, the Samaritan is savior, and the kingdom is like leaven'. Arland Hultgren's The Parables of Jesus: A Commentary holds that 'one cannot go back to the allegorical method', but that parable and allegory 'were not sharply differentiated in the world of Jesus', that kings, fathers and masters are metaphors for God ('To do so is not to allegorize'), and that the Wicked Tenants, the Wedding Feast and the Great Banquet are 'allegorical through and through' and may still go back to Jesus. The interpreter 'should recognize allegorical elements wherever they exist and respect them', but should not look for hidden meanings by allegorizing."

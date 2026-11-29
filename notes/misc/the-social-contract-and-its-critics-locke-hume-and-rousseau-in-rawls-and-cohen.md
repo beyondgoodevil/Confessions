@@ -1,6 +1,6 @@
 ---
-id: M-0415
-date: 2026-11-04
+id: M-0067
+date: 2025-04-23
 title: "The Social Contract and Its Critics: Locke, Hume and Rousseau in Rawls and Cohen"
 tags: [politics, political-philosophy, social-contract, consent, political-obligation, legitimacy, locke, hume, rousseau, hobbes, rawls, cohen, general-will, self-ownership]
 summary: "How two modern philosophers read the social contract tradition in their lectures: John Rawls in his Lectures on the History of Political Philosophy and G. A. Cohen in his Lectures on the History of Moral and Political Philosophy. Rawls's map of contract doctrines (actual or hypothetical, could or would, legitimacy or obligation); Hobbes in brief, with Cohen's three stories of the war of all against all and his case that the Leviathan cannot be founded the way Hobbes says. Locke's resistance theory, his test of legitimacy by 'ideal history', express and tacit consent, self-ownership and property, and Rawls's defence of Locke against MacPherson on the class state. Hume's attack on the original contract and his argument that grounding allegiance on promises is a needless 'circuit', with the replies of both lecturers. Rousseau's problem from the Second Discourse, amour-propre, the social compact, the general will, 'forced to be free', the legislator and equality. With a comparison of how the two lecturers differ."

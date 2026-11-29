@@ -1,6 +1,6 @@
 ---
-id: M-0430
-date: 2026-11-17
+id: M-0134
+date: 2025-07-15
 title: "Greek Sacrifice: Between Beasts and Gods"
 tags: [history, greece, religion, mythology, ritual]
 summary: "What the Greeks thought they were doing when they killed an ox at the altar. Hesiod's story of Prometheus' trick at Mekone, read with Jean-Pierre Vernant, sets man midway between beasts and gods through sacrifice, fire, marriage and grain, while G. S. Kirk stresses the butchery and guilt behind the rite. The note weighs Vernant against Burkert and Girard on whether killing is the core of sacrifice, looks at the Bouphonia, battlefield sphagia and the chthonian rites described by Guthrie, and follows the Pythagorean, Orphic and Dionysiac escapes from the system with help from Seaford."

@@ -1,6 +1,6 @@
 ---
-id: M-0107
-date: 2026-04-30
+id: M-0047
+date: 2025-03-21
 title: Relativism
 tags: [philosophy, epistemology, apologetics]
 summary: Why relativism refutes itself. The kinds of relativism (truth, knowledge, moral, cultural), Protagoras and Plato's reply, Williams's "vulgar relativism", the arguments for it (disagreement, tolerance, cultural variety) and why they fail, and what is right in it.

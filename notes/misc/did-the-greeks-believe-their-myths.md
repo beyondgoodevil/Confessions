@@ -1,6 +1,6 @@
 ---
-id: M-0429
-date: 2026-11-17
+id: M-0209
+date: 2025-11-05
 title: "Did the Greeks Believe Their Myths? Veyne, Kirk, Mikalson and Vernant"
 tags: [history, greece, mythology, religion, historiography]
 summary: "Paul Veyne answers the question in his title with 'programs of truth': the Greeks believed in the heroes and doubted the marvellous, and the problem lasted a thousand years until Christianity let it be forgotten. This note sets his account beside G. S. Kirk's attack on 'mythical thinking', Jon Mikalson's finding that the gods of poetry and the gods of cult 'shared first names only', and Jean-Pierre Vernant on how writing turned muthos into the opposite of logos. It ends by asking what each kind of myth was believed as."

@@ -1,6 +1,6 @@
 ---
-id: M-0163
-date: 2026-06-13
+id: M-0093
+date: 2025-05-18
 title: Epistemic Questions
 tags: [philosophy, epistemology]
 summary: Six types of epistemic question, with examples of each.

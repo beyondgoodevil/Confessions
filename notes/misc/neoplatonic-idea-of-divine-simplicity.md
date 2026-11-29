@@ -1,6 +1,6 @@
 ---
-id: M-0045
-date: 2026-03-15
+id: M-0406
+date: 2026-09-21
 title: Neoplatonic Idea of Divine Simplicity
 tags: [theology, neoplatonism, thomism]
 summary: Five aspects of the Neoplatonic One and its absolute simplicity.

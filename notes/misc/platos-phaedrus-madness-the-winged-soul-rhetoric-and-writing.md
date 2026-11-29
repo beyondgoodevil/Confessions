@@ -1,6 +1,6 @@
 ---
-id: M-0400
-date: 2026-10-30
+id: M-0248
+date: 2026-01-15
 title: "Plato's Phaedrus: Divine Madness, the Winged Soul, Rhetoric and Writing"
 tags: [philosophy, plato, aesthetics]
 summary: "A reading of the Phaedrus in order: the walk outside the walls, Lysias' speech for the non-lover, Socrates' two speeches, the four kinds of divine madness, the self-moving soul, the charioteer and his two horses, the place beyond heaven and the growing of the soul's wings, the cicadas, rhetoric as leading the soul, collection and division, the myth of Theuth and the critique of writing, and the old question of what the dialogue is about, with Cobb, Nicholson, Rosen and the Neoplatonist Hermias."

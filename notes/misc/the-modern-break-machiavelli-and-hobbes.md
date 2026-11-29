@@ -1,6 +1,6 @@
 ---
-id: M-0361
-date: 2026-10-19
+id: M-0153
+date: 2025-08-09
 title: "The Modern Break: Machiavelli and Hobbes"
 tags: [politics, philosophy, modernity, natural-law, ethics]
 summary: "How modern political philosophy began by 'lowering the standard': Machiavelli's 'effectual truth', virtue and fortune, the armed prophet, the fox and the lion, religion as an instrument, and his charge that Christianity 'made the world weak'; Hobbes's restless desire of power, the war of every man against every man, the right of nature, the Fool, the 'Mortall God' and his reduction of Christianity to obedience; Leo Strauss's reading of both (the 'teacher of evil', the primacy of rights over duties, fear of violent death in place of the telos). With a comparison table and an Orthodox assessment."

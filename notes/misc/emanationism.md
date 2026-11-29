@@ -1,6 +1,6 @@
 ---
-id: M-0263
-date: 2026-09-01
+id: M-0295
+date: 2026-04-01
 title: Emanationism
 tags: [theology, trinity, neoplatonism]
 summary: Emanationism and how it distorts the doctrine of the Trinity.

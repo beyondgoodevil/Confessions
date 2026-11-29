@@ -1,6 +1,6 @@
 ---
-id: M-0119
-date: 2026-05-06
+id: M-0399
+date: 2026-09-14
 title: Step-by-Step Breakdown of the TAG Argument
 tags: [philosophy, apologetics]
 summary: The four steps of the Transcendental Argument and what transcendental categories are.

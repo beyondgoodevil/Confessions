@@ -1,6 +1,6 @@
 ---
-id: M-0051
-date: 2026-03-20
+id: M-0389
+date: 2026-09-02
 title: St. Maximus on the Holy Spirit
 tags: [theology, trinity, theosis, patristics]
 summary: St. Maximus on the Spirit's omnipresence and His particular activity within the Church.

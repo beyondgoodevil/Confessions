@@ -1,6 +1,6 @@
 ---
-id: M-0356
-date: 2026-10-15
+id: M-0409
+date: 2026-09-27
 title: "Justice in the Oresteia: From Vendetta to the Court?"
 tags: [literature, greeks, tragedy, justice, ethics]
 summary: "A reading of Aeschylus' trilogy (Agamemnon, Libation Bearers, Eumenides) and of what its ending, the founding of the Areopagus, really settles. The standard view of Kitto and of Fagles and Stanford, that justice grows from vendetta into law, is set against Goldhill's double binds and shifting dikē, Vellacott's claim that the reconciliation is hollow and the Furies alone speak consistently, and Nikolopoulou's cosmic dikē that no court can abolish. Girard's account of the court replacing revenge and an Orthodox assessment follow."

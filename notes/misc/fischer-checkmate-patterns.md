@@ -1,6 +1,6 @@
 ---
-id: M-0377
-date: 2026-10-20
+id: M-0071
+date: 2025-04-25
 title: "Bobby Fischer's Checkmate Patterns: Back-Rank Mates, Displacing Defenders and Pawn Cover"
 tags: [chess, checkmate-patterns, tactics]
 summary: "Bobby Fischer Teaches Chess is a programmed-instruction course that drills a few mating patterns until they can be seen at a glance. It covers the elements of checkmate, the back-rank mate and Fischer's way of counting 'power' at the mating square, the defences against it, the displacing of defenders and sacrifices that break the king's pawn cover. Fischer illustrates each pattern from his own games against Weinstein, Seidman, Bisguier, Pilnik and Sherwin."

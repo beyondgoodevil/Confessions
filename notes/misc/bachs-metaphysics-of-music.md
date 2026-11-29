@@ -1,6 +1,6 @@
 ---
-id: M-0380
-date: 2026-10-20
+id: M-0100
+date: 2025-05-28
 title: "Bach's Metaphysics of Music: Luther, Leibniz and Spinoza"
 tags: [music, theology, composers, leibniz]
 summary: "What Bach thought music itself was. The note sets Bach against Luther's theology of music as God's gift 'next to theology', the debate over whether Bach was pious, and the Lutheran uncertainty over whether music is sacred in itself or only through its text. It then follows John Butt's argument that Bach held a 'musico-centric' view, comparing his way of composing with the philosophy of Leibniz, Wolff and Spinoza, and ends with the B-A-C-H signature in The Art of Fugue and an Orthodox assessment."

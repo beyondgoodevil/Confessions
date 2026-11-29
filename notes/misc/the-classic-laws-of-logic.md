@@ -1,6 +1,6 @@
 ---
-id: M-0109
-date: 2026-05-01
+id: M-0077
+date: 2025-04-27
 title: The Classic Laws of Logic
 tags: [philosophy, logic]
 summary: Identity, non-contradiction, excluded middle, and sufficient reason. Aristotle's defence of non-contradiction by refutation, the challenges from non-classical logics (dialetheism, intuitionism, fuzzy and quantum logic), and how the Fathers used and limited logic (antinomy, apophasis).

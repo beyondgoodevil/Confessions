@@ -1,6 +1,6 @@
 ---
-id: M-0389
-date: 2026-10-21
+id: M-0088
+date: 2025-05-15
 title: "The Shield of Achilles: A World on a War Shield"
 tags: [literature, greeks, homer, art, aesthetics]
 summary: "In Iliad 18.468–617 Hephaistos forges Achilles a new shield and covers it with the whole world: the cosmos, a city at peace and a city at war, the farming year, herds and lions, a dance and the Ocean around the rim. This note follows the making scene and the scenes circle by circle, then asks why a war shield should show mostly peace, setting Taplin's answer (a microcosm, not a utopia) against the alternatives. It goes on to the real metalwork behind the shield, its 'moving pictures', its imitations from the Hesiodic Aspis to Auden, the cosmic readings, Brann on the shield in battle, and an Orthodox assessment."

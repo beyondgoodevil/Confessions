@@ -1,6 +1,6 @@
 ---
-id: M-0425
-date: 2026-11-17
+id: M-0105
+date: 2025-05-31
 title: "Is Culture the Aristocratic Ideal Intellectualized? Jaeger, Donlan and the Greek Nobility"
 tags: [history, greece, literature, ethics, politics]
 summary: "Werner Jaeger claimed in Paideia that Greek culture is 'the aristocratic ideal of a nation, increasingly intellectualized'. Walter Donlan's The Aristocratic Ideal in Ancient Greece answers that the ideal was a defensive class standard, reshaped again and again by pressure from below, and Hermann Fränkel's verdict on Theognis and Pindar offers a third view. The note follows the argument over arete from Homer's warriors through the hoplite poets, Theognis, Pindar and the fifth-century quarrel over noble birth to the fourth-century 'democratization' of the aristocratic virtues."

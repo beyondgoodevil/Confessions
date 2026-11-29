@@ -1,6 +1,6 @@
 ---
-id: M-0212
-date: 2026-07-26
+id: M-0291
+date: 2026-03-22
 title: TAG for Slowbois
 tags: [philosophy, apologetics]
 summary: The Transcendental Argument in four plain steps, using a scientist's experiment.

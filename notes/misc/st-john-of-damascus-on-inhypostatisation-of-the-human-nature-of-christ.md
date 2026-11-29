@@ -1,6 +1,6 @@
 ---
-id: M-0050
-date: 2026-03-18
+id: M-0382
+date: 2026-08-24
 title: St. John of Damascus on Inhypostatisation of the Human Nature of Christ
 tags: [theology, christology, patristics]
 summary: Christ's human nature has no hypostasis of its own but subsists in the Person of the Logos.

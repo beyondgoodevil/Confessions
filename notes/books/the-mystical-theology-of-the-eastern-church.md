@@ -1,6 +1,6 @@
 ---
-id: B-0032
-date: 2026-10-14
+id: B-0033
+date: 2025-11-18
 title: The Mystical Theology of the Eastern Church
 tags: [theology, patristics, theosis, trinity]
 summary: Lossky's 1944 classic, chapter by chapter. Theology and mysticism inseparable; apophaticism; the Trinity and the monarchy of the Father; the uncreated energies; creation, image and likeness; the two economies of the Son and the Spirit; the Church; the way of union; the divine light; and the Filioque as the root of the East–West difference.

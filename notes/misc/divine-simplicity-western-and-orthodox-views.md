@@ -1,6 +1,6 @@
 ---
-id: M-0330
-date: 2026-10-14
+id: M-0428
+date: 2026-11-10
 title: "Divine Simplicity: Western and Orthodox Views"
 tags: [theology, metaphysics, thomism, philosophy]
 summary: "What absolute divine simplicity claims, why classical theists hold it (aseity, necessity, Euthyphro), the modern objections (Plantinga's \"God is a property\", distinct attributes, contingent knowledge, modal collapse) and the replies, and how the Orthodox version (simple but with real distinctions: essence, energies, hypostases) differs."

@@ -1,6 +1,6 @@
 ---
-id: M-0014
-date: 2026-02-07
+id: M-0086
+date: 2025-05-13
 title: The Underdetermination of Data Thesis in the Context of Evolution
 tags: [philosophy, philosophy-of-science, apologetics]
 summary: The argument that the same empirical data can support interpretations other than Darwinian evolution.

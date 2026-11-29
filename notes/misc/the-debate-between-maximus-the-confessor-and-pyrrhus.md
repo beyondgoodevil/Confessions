@@ -1,6 +1,6 @@
 ---
-id: M-0082
-date: 2026-04-10
+id: M-0065
+date: 2025-04-19
 title: The Debate Between Maximus the Confessor and Pyrrhus
 tags: [theology, christology, patristics]
 summary: Maximus's defence of two distinct natures and wills in Christ against Pyrrhus.

@@ -1,6 +1,6 @@
 ---
-id: M-0129
-date: 2026-05-16
+id: M-0032
+date: 2025-02-24
 title: "Penal Substitution: Reformers That Believed in Penal Substitution"
 tags: [theology, reformation, salvation]
 summary: Ten Reformers and Reformed theologians who taught penal substitution.

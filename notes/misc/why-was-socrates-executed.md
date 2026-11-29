@@ -1,6 +1,6 @@
 ---
-id: M-0424
-date: 2026-11-17
+id: M-0159
+date: 2025-08-19
 title: "Why Was Socrates Executed? The Trial of 399"
 tags: [history, greece, philosophy, politics, law, religion]
 summary: "Why democratic Athens put Socrates to death in 399 BC, a city with no creed to break and a defendant who was neither rich nor a politician. The note works through the charge and procedure, the comic caricature of Aristophanes' Clouds and the earlier impiety cases, the shadow of Critias and the Thirty, and Finley's account of a city shaken by war, plague and the new learning. It then follows Ober's reading of the Apology as a defence that inverted courtroom convention, Miller on the Olympic victor's free meals, the argument of the Crito, and Plato's response in the Seventh Letter and the Gorgias."

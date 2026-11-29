@@ -1,6 +1,6 @@
 ---
-id: M-0283
-date: 2026-09-11
+id: M-0241
+date: 2025-12-30
 title: "Matthew 16:18: Jesus Says the Gates of Hell Will Not Prevail Against the Church"
 tags: [theology, scripture, ecclesiology]
 summary: "Matthew 16:18, with 'My church' highlighted, followed by the main readings of 'this rock' in the Fathers (Peter's confession, Peter himself, Christ, every believer), the Greek wordplay, the 'gates of Hades', and how it figures in the papacy debate."

@@ -1,6 +1,6 @@
 ---
-id: M-0338
-date: 2026-10-14
+id: M-0160
+date: 2025-08-21
 title: The Descent into Hades
 tags: [theology, christology, salvation, scripture, liturgy]
 summary: What Christ did between His death and Resurrection. The Scripture texts (1 Peter 3-4, Ephesians 4, Acts 2, Psalm 16 and others), the Fathers, the Holy Saturday hymns and Chrysostom's Paschal homily, the Resurrection icon, and how the Orthodox and Western views differ.

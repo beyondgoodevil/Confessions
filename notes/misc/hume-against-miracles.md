@@ -1,6 +1,6 @@
 ---
-id: M-0366
-date: 2026-10-19
+id: M-0215
+date: 2025-11-10
 title: "Hume Against Miracles, and the Replies"
 tags: [philosophy, apologetics, epistemology, miracles, hume, probability]
 summary: "An account of Hume's essay 'Of Miracles' (Enquiry X): its background in Locke and Tillotson, the 'proof' from uniform experience, the maxim about testimony, the four arguments of Part II and the Jansenist test case. It then sets out the replies: the old charge of question-begging from Paley and C. S. Lewis, which Houston thinks fails, Houston's own two objections, and Earman's Bayesian verdict that the essay is an 'abject failure'. Augustine and Aquinas supply a different idea of what a miracle is, and an Orthodox assessment closes the note."

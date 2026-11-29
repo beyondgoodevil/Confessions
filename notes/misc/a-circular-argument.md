@@ -1,6 +1,6 @@
 ---
-id: M-0185
-date: 2026-07-03
+id: M-0393
+date: 2026-09-05
 title: A Circular Argument
 tags: [philosophy, fallacies]
 summary: The structure of a circular argument, three examples, and when circularity is not fallacious.

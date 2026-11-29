@@ -1,6 +1,6 @@
 ---
-id: M-0108
-date: 2026-05-01
+id: M-0149
+date: 2025-08-05
 title: Is Ought
 tags: [philosophy, ethics]
 summary: Hume's is-ought distinction in four points; then Hume's actual text, G. E. Moore's naturalistic fallacy, the replies (MacIntyre and functional concepts, Searle's promising, Foot's natural goodness, Korsgaard on normativity), and the classical/theistic answer.

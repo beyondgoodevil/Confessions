@@ -1,6 +1,6 @@
 ---
-id: M-0124
-date: 2026-05-10
+id: M-0285
+date: 2026-03-14
 title: Jesus Promises That the Holy Spirit Will Guide the Church
 tags: [theology, scripture, ecclesiology, tradition]
 summary: Six passages from John and Acts on the promise and coming of the Holy Spirit.

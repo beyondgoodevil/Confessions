@@ -1,6 +1,6 @@
 ---
-id: M-0299
-date: 2026-09-25
+id: M-0433
+date: 2026-11-16
 title: Solipsism Refuted
 tags: [philosophy, epistemology, apologetics]
 summary: Six reasons solipsism undermines itself.

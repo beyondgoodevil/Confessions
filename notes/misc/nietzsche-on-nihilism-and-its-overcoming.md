@@ -1,6 +1,6 @@
 ---
-id: M-0347
-date: 2026-10-15
+id: M-0021
+date: 2025-01-29
 title: Nietzsche on Nihilism and Its Overcoming
 tags: [philosophy, nietzsche, ethics, meaning]
 summary: "What 'God is dead' means, and why Nietzsche thinks nihilism follows from it only given a hidden premise: that our highest values are life-negating. Bernard Reginster distinguishes nihilism as disorientation from nihilism as despair and shows how Nietzsche revalues suffering, compassion and happiness through the will to power. Aaron Ridley traces nihilism to the will to truth, and Heidegger reads it as the history of Platonism. The note ends with an Orthodox assessment."

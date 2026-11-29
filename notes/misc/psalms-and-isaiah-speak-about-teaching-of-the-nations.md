@@ -1,6 +1,6 @@
 ---
-id: M-0087
-date: 2026-04-13
+id: M-0216
+date: 2025-11-11
 title: Psalms and Isaiah Speak About Teaching of the Nations
 tags: [theology, scripture, prophecy]
 summary: Six passages from the Psalms and Isaiah on the Messiah teaching all nations.

@@ -1,6 +1,6 @@
 ---
-id: M-0358
-date: 2026-10-19
+id: M-0242
+date: 2026-01-09
 title: "Orthodox Political Theology: Symphonia, Autocracy or Democracy?"
 tags: [politics, church-and-state, theosis, history, ethics]
 summary: "What does the Orthodox Church teach about the state? The scriptural starting points; the history from Eusebius and Chrysostom through Justinian's symphonia, the Russian landmarks (Joseph of Volokolamsk, the Third Rome, Peter's Synod), Solov'ev's 'free theocracy' and Bulgakov's Christian socialism; then three living answers: the Russian Church's Basis of the Social Concept (2000), Vladimir Moss's case for Orthodox autocracy, and Aristotle Papanikolaou's case that theosis implies liberal democracy. With a comparison table and an Orthodox assessment."

@@ -1,6 +1,6 @@
 ---
-id: M-0368
-date: 2026-10-19
+id: M-0219
+date: 2025-11-15
 title: "Moby-Dick and the Problem of Evil: Ahab, Ishmael and Job"
 tags: [literature, melville, theodicy, nihilism, job, nietzsche]
 summary: "Melville's Moby-Dick (1851) read as a book about evil and the hidden God. Ahab wants to strike through the 'pasteboard masks' of the world at whatever lies behind them, while Ishmael passes from despair through the terror of whiteness and the fear that 'there is no secret' to survival on a coffin. The note follows Mark Anderson's Platonic and Nietzschean commentary and sets the novel against the Book of Job, which it quotes at its beginning and end, with a comparison table and an Orthodox assessment."

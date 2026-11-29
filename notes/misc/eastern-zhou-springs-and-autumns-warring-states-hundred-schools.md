@@ -1,6 +1,6 @@
 ---
-id: M-0394
-date: 2026-10-30
+id: M-0280
+date: 2026-03-05
 title: "Eastern Zhou: The Springs and Autumns, the Warring States and the Hundred Schools"
 tags: [history, china, philosophy, ethics]
 summary: "China from the fall of the Western Zhou in 771 BCE to the Qin unification in 221 BCE. The Zhou kings lost their power to hegemons, the aristocratic order of the Springs and Autumns collapsed, and the Warring States became centralized war machines on the model of Shang Yang's Qin. Out of this crisis came the Hundred Schools: Confucius, Mozi, Mencius, Xunzi, Laozi, Zhuangzi, Sunzi, Lord Shang and Han Feizi."

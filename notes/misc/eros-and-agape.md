@@ -1,6 +1,6 @@
 ---
-id: M-0363
-date: 2026-10-19
+id: M-0008
+date: 2025-01-11
 title: "Eros and Agape: Plato, Nygren, Dionysius and the Fathers"
 tags: [theology, philosophy, plato, love, dionysius, patristics]
 summary: "Is Christian love the opposite of Greek eros? Diotima's speech in the Symposium (eros as the child of Poverty and Resource, 'giving birth in beauty', the ladder to the beautiful itself); Nygren's Agape and Eros (agape unmotivated, indifferent to value, creative; eros acquisitive, egocentric, man's way up); Vlastos on Plato's failure to love the individual; Dionysius' Divine Names IV (God as Eros, ecstatic love, 'he for whom I yearn has been crucified'); Gregory of Nyssa's Song homilies (agape intensified is eros); Maximus and Yannaras on the world's eros and 'true eros'; C. S. Lewis on Gift-love, Need-love and Eros becoming a demon. With a comparison table and an Orthodox assessment."

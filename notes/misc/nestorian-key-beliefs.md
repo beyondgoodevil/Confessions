@@ -1,6 +1,6 @@
 ---
-id: M-0040
-date: 2026-03-09
+id: M-0238
+date: 2025-12-25
 title: Nestorian Key Beliefs
 tags: [theology, christology]
 summary: Three key Nestorian beliefs and their condemnation at Ephesus.

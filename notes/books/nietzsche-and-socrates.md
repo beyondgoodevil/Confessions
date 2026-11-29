@@ -1,6 +1,6 @@
 ---
-id: B-0064
-date: 2026-10-30
+id: B-0044
+date: 2026-02-15
 author: "Friedrich Nietzsche; Werner J. Dannhauser"
 title: "Nietzsche and Socrates: The Problem of Socrates"
 tags: [philosophy, nietzsche, plato]

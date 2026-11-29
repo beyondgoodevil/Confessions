@@ -1,6 +1,6 @@
 ---
-id: M-0096
-date: 2026-04-22
+id: M-0019
+date: 2025-01-26
 title: Reformer That Believed That the Father Damned the Son
 tags: [theology, reformation, salvation]
 summary: Five Reformers whose penal substitution teaching implies Christ bore the Father's wrath.

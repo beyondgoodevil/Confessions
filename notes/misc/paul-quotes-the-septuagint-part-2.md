@@ -1,6 +1,6 @@
 ---
-id: M-0237
-date: 2026-08-16
+id: M-0158
+date: 2025-08-17
 title: Paul Quotes the Septuagint Part 2
 tags: [theology, scripture, canon]
 summary: Five more Pauline quotations that follow the Septuagint rather than the Masoretic Text.

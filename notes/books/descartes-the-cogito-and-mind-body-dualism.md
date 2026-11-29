@@ -1,6 +1,6 @@
 ---
-id: B-0052
-date: 2026-10-14
+id: B-0051
+date: 2026-06-23
 title: "Descartes: The Cogito and Mind-Body Dualism"
 tags: [philosophy, epistemology, metaphysics, mind]
 summary: "A reading of Descartes's Meditations one by one, from methodical doubt and the evil demon through the cogito, the wax, the two proofs of God, error and the will, to matter as extension and the real distinction of mind and body. It sets out the chief objections, including the Cartesian circle and Elisabeth's interaction problem. It then follows William Barrett's Death of the Soul, which tells how the Cartesian soul was lost in modern thought, and closes with the Aristotelian and patristic alternative."

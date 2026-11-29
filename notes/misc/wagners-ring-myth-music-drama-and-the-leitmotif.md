@@ -1,6 +1,6 @@
 ---
-id: M-0382
-date: 2026-10-20
+id: M-0256
+date: 2026-01-30
 title: "Wagner's Ring: Myth, Music Drama and the Leitmotif"
 tags: [music, composers, opera]
 summary: "Der Ring des Nibelungen as story, method and problem: how Wagner built it over twenty-six years, what happens on each of its four nights, and how music drama and the leitmotif replaced the arias of opera, with playable Ring, Curse and Sword motifs. The note then sets out Kerman's reading of the Ring as a modern allegory of greed and Adorno's critique of it as a work that argues for myth while indicting it, and ends with the false Götterdämmerung of 1945."

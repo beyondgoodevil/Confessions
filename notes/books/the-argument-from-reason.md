@@ -1,6 +1,6 @@
 ---
-id: B-0030
-date: 2026-10-14
+id: B-0064
+date: 2026-11-22
 title: The Argument from Reason
 tags: [philosophy, apologetics, epistemology, mind]
 summary: "If materialism is true, can we trust reasoning, including the reasoning that leads to materialism? This note follows Victor Reppert's version of the argument: the three commitments any materialism must make, the Bayesian way of weighing the argument, C. S. Lewis's original case and the Anscombe debate, and the sub-arguments from intentionality, mental causation, logical laws and the unity of consciousness. It also covers Plantinga's evolutionary version and the main objections with their replies."

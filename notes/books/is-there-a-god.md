@@ -1,6 +1,6 @@
 ---
 id: B-0038
-date: 2026-10-14
+date: 2026-01-10
 title: "Is There a God?"
 tags: [philosophy, apologetics, epistemology, theology]
 summary: "Swinburne's short popular version of The Existence of God argues that theism is the simplest hypothesis explaining the universe, its order and fine-tuning, and human consciousness. He defends the existence of evil as compatible with a good God and treats miracles and religious experience as evidence through the principles of credulity and testimony. The case is cumulative and probabilistic."

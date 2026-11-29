@@ -1,6 +1,6 @@
 ---
-id: M-0345
-date: 2026-10-15
+id: M-0157
+date: 2025-08-16
 title: "Apollo and Dionysus: The Birth of Tragedy"
 tags: [philosophy, nietzsche, aesthetics, greeks]
 summary: "A reading of Nietzsche's first book, The Birth of Tragedy (1872): the wisdom of Silenus, the Apollonian, Dionysian and Socratic responses to the horror of existence, the chorus and the tragic effect, myth and culture, and the death of tragedy at the hands of Euripides and Socrates. Julian Young reads the book in Schopenhauer's shadow, James Porter finds Socrates and Dionysus closer than they look and the book more Platonic than it admits, and Bernard Reginster sees in it Nietzsche's first account of nihilism. The note ends with an Orthodox assessment."

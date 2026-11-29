@@ -1,6 +1,6 @@
 ---
-id: M-0340
-date: 2026-10-14
+id: M-0178
+date: 2025-09-18
 title: The Name of God
 tags: [theology, scripture, christology, prayer]
 summary: The theme of God's Name traced through Scripture. "I AM" at the bush, the Name as God's presence and power, the Name in the Psalms and in the temple, Jesus' "I am" sayings, the Name given to Jesus (Phil 2), and prayer, baptism and healing "in the Name", ending with the Jesus Prayer.

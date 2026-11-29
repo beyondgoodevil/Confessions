@@ -1,6 +1,6 @@
 ---
-id: B-0006
-date: 2026-02-18
+id: B-0042
+date: 2026-01-23
 title: "The Unmoved Mover"
 tags: [philosophy, metaphysics, aristotle, theology]
 summary: "Reading notes on Eric Perl's account of Aristotle's first principle: the priority of act over potency, pure act as pure form, moving as final cause, and thought thinking itself. A section on Feser's Aristotelian proof sets the argument out step by step with its objections. The last section gives my own notes on the Orthodox response."

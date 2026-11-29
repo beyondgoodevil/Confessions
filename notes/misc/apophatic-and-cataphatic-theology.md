@@ -1,6 +1,6 @@
 ---
-id: M-0328
-date: 2026-10-14
+id: M-0397
+date: 2026-09-12
 title: Apophatic and Cataphatic Theology
 tags: [theology, epistemology, patristics]
 summary: Speaking of God by negation and by affirmation, and why the Orthodox tradition leans on the first without dropping the second. Scripture, the Fathers (Gregory of Nyssa, Dionysius, John of Damascus, Maximus, Palamas), what apophaticism is not, and how it compares with the West.

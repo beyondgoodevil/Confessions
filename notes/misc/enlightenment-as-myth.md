@@ -1,6 +1,6 @@
 ---
-id: M-0369
-date: 2026-10-19
+id: M-0013
+date: 2025-01-17
 title: "Enlightenment as Myth: Horkheimer, Adorno and Baudrillard"
 tags: [philosophy, modernity, critical-theory, myth, consumerism, theology]
 summary: "Horkheimer and Adorno's Dialectic of Enlightenment argues that 'myth is already enlightenment, and enlightenment reverts to mythology': reason that treats everything as material to be mastered becomes a new myth, as their readings of Bacon, Odysseus, Sade and the culture industry show. Baudrillard's Consumer Society finds a religion in consumption, with goods as manna and the body as 'an object of salvation'. The note compares both with the Fathers and ends with an Orthodox assessment."

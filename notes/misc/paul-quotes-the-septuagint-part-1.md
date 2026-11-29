@@ -1,6 +1,6 @@
 ---
-id: M-0193
-date: 2026-07-08
+id: M-0327
+date: 2026-05-29
 title: Paul Quotes the Septuagint Part 1
 tags: [theology, scripture, canon]
 summary: Four Pauline quotations that follow the Septuagint rather than the Masoretic Text.

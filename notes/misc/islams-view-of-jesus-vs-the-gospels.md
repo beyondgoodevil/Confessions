@@ -1,6 +1,6 @@
 ---
-id: M-0335
-date: 2026-10-14
+id: M-0063
+date: 2025-04-11
 title: "Islam's View of Jesus vs the Gospels"
 tags: [theology, apologetics, christology, islam, scripture]
 summary: What the Qur'an says about Jesus (virgin birth, miracles, Messiah, Word and Spirit from God, but only a prophet), the denial of the crucifixion in Surah 4:157 and the theories behind it, tawhid vs the Trinity, the "corruption" (tahrif) claim, and the problems for each, set against the Gospels.

@@ -1,6 +1,6 @@
 ---
-id: M-0168
-date: 2026-06-19
+id: M-0038
+date: 2025-03-13
 title: The Prayer of Mary Found in the Gospel of Luke
 tags: [theology, mary, scripture]
 summary: The Magnificat (Luke 1:46-55, KJV) with a short summary.

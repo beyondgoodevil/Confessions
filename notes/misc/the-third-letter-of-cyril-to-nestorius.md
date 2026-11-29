@@ -1,6 +1,6 @@
 ---
-id: M-0180
-date: 2026-06-29
+id: M-0075
+date: 2025-04-27
 title: The Third Letter of Cyril to Nestorius
 tags: [theology, christology, patristics]
 summary: St. Cyril's teaching that the distinction of Christ's natures implies neither separation nor composition.

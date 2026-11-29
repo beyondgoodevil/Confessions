@@ -1,6 +1,6 @@
 ---
-id: M-0111
-date: 2026-05-02
+id: M-0282
+date: 2026-03-09
 title: The Gettier Problem
 tags: [philosophy, epistemology]
 summary: Gettier's challenge to knowledge as justified true belief, with the classic coins example.

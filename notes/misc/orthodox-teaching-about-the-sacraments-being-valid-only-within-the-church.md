@@ -1,6 +1,6 @@
 ---
-id: M-0052
-date: 2026-03-20
+id: M-0371
+date: 2026-08-01
 title: Orthodox Teaching About the Sacraments Being Valid Only Within the Canonical Boundaries of the Church
 tags: [theology, sacraments, ecclesiology]
 summary: Four points on why the sacraments are efficacious only within the Church.

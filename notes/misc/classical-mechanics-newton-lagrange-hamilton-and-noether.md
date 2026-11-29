@@ -1,6 +1,6 @@
 ---
-id: M-0408
-date: 2026-10-31
+id: M-0427
+date: 2026-11-10
 title: "Classical Mechanics: Newton, Lagrange, Hamilton and Noether"
 tags: [physics, mathematics, mechanics, calculus-of-variations, differential-equations]
 summary: "Classical mechanics in three formulations, following David Tong's article in the Princeton Companion to Applied Mathematics with Mark Dennis's article on invariants. Newton: the laws of motion, inertial frames and the Galilean group, the centre of mass, conservative forces and energy, the harmonic and damped oscillators, central forces and Kepler orbits, the Lorentz force, friction and drag. Lagrange: the principle of least action, the Euler-Lagrange equations, generalized coordinates, and centrifugal and Coriolis forces in a rotating frame. Noether: every continuous symmetry gives a conservation law, so momentum comes from the sameness of space and energy from the sameness of time. Hamilton: phase space and first-order equations, the bridge to quantum mechanics. Interactive graphs show damping, orbits and phase-space curves."

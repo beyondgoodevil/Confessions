@@ -1,6 +1,6 @@
 ---
-id: M-0384
-date: 2026-10-21
+id: M-0030
+date: 2025-02-22
 title: "Kalos and Kallos: Did the Greeks Have a Word for Beauty?"
 tags: [philosophy, aesthetics, plato]
 summary: "Whether ancient Greek had a word for 'beauty'. The adjective kalos covers fine, well made and noble as well as beautiful, which has led Kosman, Irwin and Eco to doubt that the Greeks had a separate idea of beauty, while David Konstan argues that the noun kallos was the real Greek word for it, narrower than ours and tied to erotic attraction. The note follows the Hippias Major's failed search for 'the fine itself' and shows how Plato and Plotinus let kallos and kalon slide into each other to carry desire up towards the good."

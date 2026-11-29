@@ -1,6 +1,6 @@
 ---
-id: M-0256
-date: 2026-08-28
+id: M-0087
+date: 2025-05-14
 title: "Council of Nicea: Arianism"
 tags: [theology, councils, trinity]
 summary: Seven key aspects of the First Council of Nicaea (325 AD).

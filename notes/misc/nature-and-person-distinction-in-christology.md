@@ -1,6 +1,6 @@
 ---
-id: M-0123
-date: 2026-05-10
+id: M-0315
+date: 2026-05-06
 title: Nature and Person Distinction in Christology
 tags: [theology, christology]
 summary: Nature and person defined, which of them acts, and why the distinction matters.

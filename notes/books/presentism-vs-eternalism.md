@@ -1,6 +1,6 @@
 ---
-id: B-0011
-date: 2026-03-24
+id: B-0039
+date: 2026-01-10
 title: Presentism vs Eternalism
 tags: [philosophy, metaphysics, time]
 summary: "Is only the present real, or are past and future things just as real? These notes follow Thomas Crisp's statement and defence of presentism and the four standard objections to it: talk about things that no longer exist, truths about the past, relativity, and grounding. They end with why the question matters for theology."

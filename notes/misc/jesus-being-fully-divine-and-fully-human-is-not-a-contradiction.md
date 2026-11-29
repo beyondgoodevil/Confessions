@@ -1,6 +1,6 @@
 ---
-id: M-0225
-date: 2026-08-03
+id: M-0017
+date: 2025-01-20
 title: Jesus Being Fully Divine and Fully Human Is Not a Contradiction
 tags: [theology, christology, apologetics, logic]
 summary: Why the excluded middle does not rule out two natures in one Person.

@@ -1,6 +1,6 @@
 ---
-id: M-0401
-date: 2026-10-30
+id: M-0404
+date: 2026-09-18
 title: "Stoic Logic: Chrysippus, the Five Indemonstrables and the Debate Over 'If'"
 tags: [philosophy, logic]
 summary: "An account of the logic of the Megarians and the Stoics, from Diodorus and Philo on the conditional, possibility and the Master Argument to Chrysippus' theory of the assertible, his five indemonstrables and the themata, the four ways an argument fails, the Liar and the Sorites. It is set out through two readings that pull in different directions. The Cambridge History reconstructs a near-formal propositional logic, while O'Toole and Jennings argue that Stoic logic was a theory of inference rooted in Stoic physics and epistemology."

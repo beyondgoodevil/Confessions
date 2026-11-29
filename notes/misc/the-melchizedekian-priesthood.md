@@ -1,6 +1,6 @@
 ---
-id: M-0065
-date: 2026-03-27
+id: M-0246
+date: 2026-01-13
 title: The Melchizedekian Priesthood
 tags: [theology, scripture, typology]
 summary: Psalm 110:4 and Hebrews 7 on Christ's eternal priesthood after the order of Melchizedek.

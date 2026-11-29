@@ -1,6 +1,6 @@
 ---
-id: B-0020
-date: 2026-08-05
+id: B-0053
+date: 2026-07-08
 title: "The Good in Plato"
 tags: [philosophy, metaphysics, plato, theology]
 summary: "Reading notes on Eric Perl's account of the Good in the Republic. For Perl the Good is the source of both intelligibility and being, and it is 'beyond being' because it conditions every form. A final section, my own, sets this beside Orthodox theology."

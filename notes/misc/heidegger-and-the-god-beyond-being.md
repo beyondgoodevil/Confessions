@@ -1,7 +1,7 @@
 ---
-id: M-0315
+id: M-0053
 title: Heidegger and the God Beyond Being
-date: 2026-10-08
+date: 2025-03-26
 tags: [philosophy, theology, metaphysics, neoplatonism]
 summary: Heidegger's charge that Western metaphysics forgot Being and turned God into the highest being ("ontotheology"), and why the Greek Fathers, who placed God beyond being and spoke of Him apophatically, were never guilty of it. Plato, Dionysius, Palamas, Marion and Yannaras.
 ---

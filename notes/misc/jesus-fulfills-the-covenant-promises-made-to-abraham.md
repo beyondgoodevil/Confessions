@@ -1,6 +1,6 @@
 ---
-id: M-0033
-date: 2026-03-05
+id: M-0131
+date: 2025-07-11
 title: Jesus Fulfills the Covenant Promises Made to Abraham
 tags: [theology, covenant, scripture]
 summary: Four passages from Galatians on Christ as the fulfilment of the promises to Abraham.

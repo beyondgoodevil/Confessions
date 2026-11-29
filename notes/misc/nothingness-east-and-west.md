@@ -1,6 +1,6 @@
 ---
-id: M-0364
-date: 2026-10-19
+id: M-0117
+date: 2025-06-16
 title: "Nothingness East and West: Nishitani, Tanabe, Abe and the Christian Nihil"
 tags: [philosophy, theology, buddhism, kyoto-school, nihilism, apophaticism, heidegger]
 summary: "The Kyoto School's challenge to Christianity: Nishitani's Religion and Nothingness (the Great Doubt, nihility under everyday life, Sartre's nothingness as a cave, śūnyatā as the 'absolute near side', Eckhart's godhead, kenosis, the sun on the just and unjust, 'circuminsession' of all things); Tanabe's metanoetics (zange in wartime despair, Other-power, 'nothingness-qua-love'); Abe's 'Non-Being and Mu' (the West makes being prior to non-being; Buddhism makes them equal and transcends both); Heidegger's 'the nothing itself nihilates'. Set against the Christian nihil: three kinds of 'nothing', Athanasius on the creature's slide back to non-being, Lossky and Philaret on creation and apophaticism. With a comparison table and an Orthodox assessment."

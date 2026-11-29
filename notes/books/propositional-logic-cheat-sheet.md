@@ -1,6 +1,6 @@
 ---
-id: B-0004
-date: 2026-01-27
+id: B-0029
+date: 2025-10-08
 title: Propositional Logic Cheat Sheet
 tags: [philosophy, logic]
 summary: "A one-page reference to propositional logic, following Gensler's Introduction to Logic. It sets out the connectives and their truth tables, the two ways of testing validity, the valid forms worth memorising (modus ponens, modus tollens, disjunctive syllogism and others) and the two invalid forms that resemble them. It ends with the standard equivalences, the laws of logic in symbols, the principle of explosion and the limits of the system."

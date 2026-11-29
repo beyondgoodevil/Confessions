@@ -1,6 +1,6 @@
 ---
-id: M-0257
-date: 2026-08-29
+id: M-0276
+date: 2026-02-27
 title: "Saint Gregory of Nyssa: Essence Energies"
 tags: [theology, theosis, patristics]
 summary: Gregory's doctrine of epektasis — the soul's endless ascent toward God through His energies.

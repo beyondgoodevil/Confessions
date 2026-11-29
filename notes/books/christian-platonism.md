@@ -1,6 +1,6 @@
 ---
 id: B-0050
-date: 2026-10-14
+date: 2026-06-17
 title: Christian Platonism
 tags: [philosophy, theology, plato, neoplatonism, patristics]
 summary: What Christian Platonism is and its history. Why the Fathers found Plato closest to the faith, what they took (the Good, transcendence, the Forms as God's ideas, the soul, participation, ascent) and what they rejected (eternal world, pre-existence, the body as prison, emanation by necessity, the impersonal One), its major figures East and West, and the modern case for and against.

@@ -1,6 +1,6 @@
 ---
-id: M-0293
-date: 2026-09-21
+id: M-0020
+date: 2025-01-26
 title: "1 Corinthians 15:26: The Last Enemy That Will Be Destroyed Is Death"
 tags: [theology, scripture, salvation]
 summary: "1 Corinthians 15:26 (NKJV) in its context in 1 Corinthians 15, and what it means that death is an enemy, not a natural part of life: the Fathers, the Paschal hymns, and Schmemann on death."

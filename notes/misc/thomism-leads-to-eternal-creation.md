@@ -1,6 +1,6 @@
 ---
-id: M-0298
-date: 2026-09-24
+id: M-0073
+date: 2025-04-26
 title: Thomism Leads to Eternal Creation
 tags: [theology, thomism, theosis]
 summary: Why God as pure act implies an eternal, necessary creation, and the Orthodox alternative.

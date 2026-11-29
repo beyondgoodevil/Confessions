@@ -1,6 +1,6 @@
 ---
-id: M-0276
-date: 2026-09-09
+id: M-0370
+date: 2026-07-30
 title: "2 Chronicles 29: Oral Tradition, Because Hezekiah Had No Written Record About How David Had Done Something"
 tags: [theology, scripture, tradition]
 summary: 2 Chronicles 29:1-19 — Hezekiah did according to all that David had done.

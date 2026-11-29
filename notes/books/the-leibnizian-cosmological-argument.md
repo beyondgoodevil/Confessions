@@ -1,6 +1,6 @@
 ---
-id: B-0007
-date: 2026-03-08
+id: B-0013
+date: 2025-03-29
 title: The Leibnizian Cosmological Argument
 tags: [philosophy, metaphysics, apologetics, theology]
 summary: "Leibniz asked why there is something rather than nothing, and answered that a necessary being explains everything contingent. This note follows Pruss's chapter on the argument: the four problems every cosmological argument faces, the three families of argument, the case from the Principle of Sufficient Reason and the main objections to it, with a sketch of Feser's version. It ends with my own notes from the Orthodox side."

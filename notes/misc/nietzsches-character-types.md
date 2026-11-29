@@ -1,6 +1,6 @@
 ---
-id: M-0348
-date: 2026-10-15
+id: M-0127
+date: 2025-07-04
 title: "Nietzsche's Character Types: Slave, Priest, Philosopher, Artist, Scientist, Noble"
 tags: [philosophy, nietzsche, ethics]
 summary: "The six figures of the Genealogy of Morals read as six kinds of conscience, following Ridley's Nietzsche's Conscience: the slave's revolt, the priest's transcendental turn, the philosopher's 'ephectic' self-relation, the artist's counter-art of the soul, the scientist's will to truth, and the noble as an ideal Nietzsche can recommend but not describe; with an Orthodox assessment."

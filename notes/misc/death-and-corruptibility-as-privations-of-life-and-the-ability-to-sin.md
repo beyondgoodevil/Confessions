@@ -1,6 +1,6 @@
 ---
-id: M-0121
-date: 2026-05-07
+id: M-0334
+date: 2026-06-04
 title: Death and Corruptibility as Privations of Life and the Ability to Sin
 tags: [theology, patristics, the-fall]
 summary: The Fathers and Scripture on death, corruption and sin as privations rather than created things.

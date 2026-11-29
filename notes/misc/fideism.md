@@ -1,6 +1,6 @@
 ---
-id: M-0016
-date: 2026-02-08
+id: M-0418
+date: 2026-10-16
 title: Fideism
 tags: [philosophy, theology, epistemology]
 summary: Fideism — faith rather than reason or evidence as the basis of religious knowledge.

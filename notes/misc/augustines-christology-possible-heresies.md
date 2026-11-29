@@ -1,6 +1,6 @@
 ---
-id: M-0106
-date: 2026-04-29
+id: M-0098
+date: 2025-05-26
 title: "Augustine's Christology: Possible Heresies"
 tags: [theology, christology, church-history]
 summary: Five emphases in Augustine's Christology and the heresy each could lead to if misread.

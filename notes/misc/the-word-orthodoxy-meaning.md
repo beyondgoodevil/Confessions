@@ -1,6 +1,6 @@
 ---
-id: M-0200
-date: 2026-07-19
+id: M-0009
+date: 2025-01-11
 title: The Word Orthodoxy Meaning
 tags: [theology, tradition]
 summary: '"Orthodoxy" means "correct belief", from the Greek ortho and doxa.'

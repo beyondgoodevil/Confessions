@@ -1,6 +1,6 @@
 ---
-id: M-0431
-date: 2026-11-17
+id: M-0316
+date: 2026-05-07
 title: "Was Mao a Monster? Chang and Halliday and Their Critics"
 tags: [history, china, mao, historiography, communism]
 summary: "Jung Chang and Jon Halliday's Mao: The Unknown Story (2005) portrayed Mao as a sadist who killed 70 million and was worse than Hitler; the press hailed it and most China specialists condemned it. This note reports the academic response collected by Gregor Benton and Lin Chun, together with Mobo Gao's defence of the 'known story' and Maurice Meisner's and Fairbank's accounts of the Great Leap famine and the Maoist legacy. It argues that the book fails as history, but that its critics leave Mao among the century's great perpetrators."

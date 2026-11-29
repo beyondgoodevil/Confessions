@@ -1,6 +1,6 @@
 ---
-id: M-0005
-date: 2026-01-13
+id: M-0055
+date: 2025-03-29
 title: Distinction Does Not Necessitate Separation, Division, or Composition
 tags: [theology, trinity, christology]
 summary: Five everyday examples of things that are distinct without being separate.

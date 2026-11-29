@@ -1,6 +1,6 @@
 ---
-id: M-0327
-date: 2026-10-14
+id: M-0365
+date: 2026-07-19
 title: "Virtue Ethics: Aristotle and the Fathers"
 tags: [philosophy, ethics, theology, aristotle]
 summary: "Virtue ethics builds morality on character instead of rules or outcomes. This note sets out Aristotle's key terms, the twentieth-century revival led by Anscombe, MacIntyre and Foot, and the standard objections with their replies. It then shows how the Fathers took the approach over and changed it, making theosis the goal and placing grace and the healing of the passions at its centre."

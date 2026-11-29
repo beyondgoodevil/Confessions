@@ -1,6 +1,6 @@
 ---
-id: M-0355
-date: 2026-10-15
+id: M-0426
+date: 2026-11-06
 title: "How Philosophers Saved Homer: Allegory from the Stoics to the Byzantines"
 tags: [literature, greeks, homer, hermeneutics, neoplatonism, scripture]
 summary: "How Greek readers rescued Homer from the charge that his gods were immoral. After the attacks of Xenophanes and Plato came Aristotle's answer that poetry has its own standards, and a long tradition of allegory: Theagenes and the Sophists, Stoic etymology and Crates' cosmic shields, the Neoplatonists who made Homer a theologian (Numenius, Porphyry's Cave of the Nymphs, Proclus), and the Byzantines from Psellus to Eustathius and Tzetzes. The note ends with how Christian typology differs from pagan allegory, and with an Orthodox assessment."

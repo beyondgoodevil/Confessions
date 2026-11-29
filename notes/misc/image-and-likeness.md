@@ -1,7 +1,7 @@
 ---
-id: M-0318
+id: M-0254
 title: Image and Likeness
-date: 2026-10-08
+date: 2026-01-25
 tags: [theology, theosis, the-fall, patristics]
 summary: Genesis 1:26 says man was made "in Our image, according to Our likeness". Why many Fathers distinguish the two, what the image is, what the Fall did to it, how Christ restores it, and why the likeness is the path of theosis.
 ---

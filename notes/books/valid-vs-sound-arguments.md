@@ -1,6 +1,6 @@
 ---
-id: B-0021
-date: 2026-09-06
+id: B-0043
+date: 2026-02-15
 title: Valid vs Sound Arguments
 tags: [philosophy, logic]
 summary: "The basic vocabulary of logic from the first chapter of Gensler's Introduction to Logic. It explains what an argument is, what it means for one to be valid or sound, why validity depends on form, the three ways of attacking an argument, and the difference between deductive and inductive reasoning."

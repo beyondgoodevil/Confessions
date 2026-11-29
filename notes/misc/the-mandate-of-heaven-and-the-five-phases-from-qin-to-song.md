@@ -1,6 +1,6 @@
 ---
-id: M-0395
-date: 2026-10-30
+id: M-0439
+date: 2026-11-23
 title: "The Mandate of Heaven and the Five Phases: Legitimacy from Qin to Song"
 tags: [history, china, philosophy]
 summary: "How Chinese dynasties from the Qin to the Song proved their right to rule. The Zhou idea that Heaven gives and withdraws its mandate was joined in the Han to Zou Yan's cycle of the Five Phases and to a theory of omens, and the combination was then carried through ritual abdications, rival claims in the divided centuries, the feng and shan sacrifices and Empress Wu's Buddhist prophecy. The note ends with the Song, whose court returned to the phase of fire while its best historians concluded that dynasties rise by power, not by the turning of the phases."

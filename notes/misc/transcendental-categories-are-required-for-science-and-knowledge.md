@@ -1,6 +1,6 @@
 ---
-id: M-0021
-date: 2026-02-18
+id: M-0183
+date: 2025-09-26
 title: Transcendental Categories Are Required for Science and Knowledge
 tags: [philosophy, apologetics, epistemology]
 summary: Why identity, causality, logic and the other transcendental categories are preconditions of science and knowledge.

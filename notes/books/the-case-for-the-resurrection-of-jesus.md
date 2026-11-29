@@ -1,6 +1,6 @@
 ---
-id: B-0040
-date: 2026-10-14
+id: B-0026
+date: 2025-08-24
 title: The Case for the Resurrection of Jesus
 tags: [apologetics, christology, scripture, church-history]
 summary: "Habermas and Licona argue for the Resurrection from a small set of 'minimal facts' that almost all scholars accept: Jesus' death by crucifixion, the disciples' experiences of the risen Jesus, the conversions of Paul and James, and the empty tomb. They show why the rival theories of legend, fraud, wrong tomb, swoon and hallucination fail, defend a bodily over a visionary resurrection, and set the event within Jesus' own claims and the question of God."

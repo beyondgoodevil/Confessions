@@ -1,6 +1,6 @@
 ---
-id: M-0181
-date: 2026-06-29
+id: M-0142
+date: 2025-07-26
 title: Infant Baptism Verses and Context
 tags: [theology, scripture, sacraments]
 summary: Covenant, household baptisms and early Church practice as the basis for baptising infants.

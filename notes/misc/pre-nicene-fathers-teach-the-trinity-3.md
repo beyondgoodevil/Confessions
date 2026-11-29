@@ -1,6 +1,6 @@
 ---
-id: M-0306
-date: 2026-09-29
+id: M-0181
+date: 2025-09-24
 title: Pre-Nicene Fathers Teach the Trinity 3
 tags: [theology, trinity, patristics]
 summary: Origen, Cyprian and Hippolytus on the Trinity, and the conclusion that it was taught before Nicaea.

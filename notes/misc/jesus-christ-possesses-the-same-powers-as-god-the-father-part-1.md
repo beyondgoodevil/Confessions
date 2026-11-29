@@ -1,6 +1,6 @@
 ---
-id: M-0059
-date: 2026-03-23
+id: M-0255
+date: 2026-01-28
 title: Jesus Christ Possesses the Same Powers as God the Father Part 1
 tags: [theology, scripture, christology, trinity]
 summary: Verses on Christ's omnipotence, omniscience and omnipresence.

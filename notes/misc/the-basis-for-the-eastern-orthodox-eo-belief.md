@@ -1,6 +1,6 @@
 ---
-id: M-0150
-date: 2026-06-04
+id: M-0309
+date: 2026-04-24
 title: The Basis for the Eastern Orthodox (EO) Belief
 tags: [theology, tradition]
 summary: The seven elements of Holy Tradition on which Orthodox belief rests.

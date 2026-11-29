@@ -1,6 +1,6 @@
 ---
-id: M-0031
-date: 2026-03-03
+id: M-0148
+date: 2025-08-02
 title: St. John of Damascus and St. Maximus the Confessor Describe God as Pure Act
 tags: [theology, thomism, patristics]
 summary: How the two Fathers use "pure act" differently from Aquinas.

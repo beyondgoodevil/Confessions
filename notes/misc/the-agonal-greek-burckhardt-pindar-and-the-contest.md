@@ -1,6 +1,6 @@
 ---
-id: M-0427
-date: 2026-11-17
+id: M-0323
+date: 2026-05-26
 title: "The Agonal Greek: Burckhardt, Pindar and the Contest"
 tags: [history, greece, athletics, ethics, culture]
 summary: "Jacob Burckhardt argued that the Greeks of the archaic period lived in an 'agonal age', in which contest among equals before judges became the leavening of the whole of life. This note sets his account beside C. M. Bowra's 'heroic outlook', Walter Donlan's sociology of honour and Stephen G. Miller's archaeology of the games, following the contest from Homer and Hesiod through the Panhellenic festivals, the rewards and miseries of athletes, Pindar's odes and the critics. It ends with the main disagreement among them, whether the agon was aristocratic or democratic."

@@ -1,6 +1,6 @@
 ---
-id: M-0321
-date: 2026-10-14
+id: M-0056
+date: 2025-04-03
 title: "Neoplatonism: Plotinus, Porphyry, Proclus"
 tags: [philosophy, metaphysics, neoplatonism, theology]
 summary: "Neoplatonism was the last great pagan philosophy and the background to the Cappadocians, Augustine, Dionysius and Maximus. This note sets out its main figures and works, the One, Intellect and Soul, procession and return, matter and evil, the ascent, theurgy, and Proclus's henads and triads. It ends with what the Fathers took from it and what they refused."

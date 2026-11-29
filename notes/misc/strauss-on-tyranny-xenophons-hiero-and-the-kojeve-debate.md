@@ -1,6 +1,6 @@
 ---
-id: M-0410
-date: 2026-10-31
+id: M-0271
+date: 2026-02-18
 title: "Strauss's On Tyranny: Xenophon's Hiero and the Debate with Kojève"
 tags: [politics, philosophy, tyranny, xenophon, strauss, kojeve, hegel, classical-political-philosophy, esotericism]
 summary: "Leo Strauss's On Tyranny in the Gourevitch–Roth edition, read whole. Xenophon's Hiero, a dialogue in which the poet Simonides draws a confession of misery from the tyrant of Syracuse and then teaches him how to rule well. Strauss's 1948 study of it: why modern political science could not see modern tyranny, how a dialogue communicates through setting, silence and word counts, the 'tyrannical' teaching as a statement of the problem of law, and the contrast of the ruler's love with the wise man's honour. Alexandre Kojève's reply, 'Tyranny and Wisdom': Simonides as a utopian intellectual, recognition as the motive of all politics, the philosopher who cannot tell wisdom from madness without others, and history as the test of philosophy. Strauss's 'Restatement': philosophy as zetetic, the sect against the party, philosophic politics, and the universal and homogeneous state as the reign of the last man and the end of philosophy. Then the thirty-three-year correspondence and the editors' introduction. The sources get equal space, and a table sets the two positions side by side."

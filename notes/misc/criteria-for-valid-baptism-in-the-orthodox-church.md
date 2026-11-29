@@ -1,6 +1,6 @@
 ---
-id: M-0312
-date: 2026-10-06
+id: M-0328
+date: 2026-05-29
 title: Criteria for Valid Baptism in the Orthodox Church
 tags: [theology, sacraments]
 summary: Form, matter, intention and canonical standing, and how the Church judges and receives baptisms.

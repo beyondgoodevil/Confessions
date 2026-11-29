@@ -1,6 +1,6 @@
 ---
-id: B-0016
-date: 2026-05-24
+id: B-0062
+date: 2026-11-08
 title: "The Forms and the Demiurge"
 tags: [philosophy, metaphysics, plato, theology]
 summary: "Reading notes on Eric Perl's account of the divine craftsman in Plato's Timaeus. Perl argues that the craftsman is intellect, that the model he copies is inside intellect, and that neither the demiurge nor the forms comes first. The last section gives my notes on the logoi and the Christian doctrine of creation."

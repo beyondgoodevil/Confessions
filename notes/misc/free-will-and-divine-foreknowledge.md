@@ -1,6 +1,6 @@
 ---
-id: M-0024
-date: 2026-02-20
+id: M-0244
+date: 2026-01-11
 title: Free Will and Divine Foreknowledge
 tags: [philosophy, theology, metaphysics, apologetics]
 summary: The argument that foreknowledge rules out freedom, where it goes wrong (the modal slip), Boethius, Molina, and St. John of Damascus on foreknowing without predetermining.

@@ -1,6 +1,6 @@
 ---
-id: M-0423
-date: 2026-11-17
+id: M-0230
+date: 2025-12-09
 title: "Odysseus Polytropos: Lies, Disguise and the Belly"
 tags: [literature, greeks, homer, odyssey, iliad, odysseus, metis, deception, lying, disguise, identity, athena, gaster, hunger, rebirth, character]
 summary: "The Odyssey calls its hero polytropos, 'of many turns', and this note sets out five readings of what that word means. Stanford traces Odysseus' wiliness to his grandfather Autolycus and sorts his lies into three kinds, and Brann reads the Cretan tales as 'real facts falsely related'. Nagy follows the hero who must make himself No-one and rebuild his mind, Newton reads his arrival among the Phaeacians as a ritual rebirth, and Pucci finds disguise in the poem's own method and the belly in place of the Iliad's heart."

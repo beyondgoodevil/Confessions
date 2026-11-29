@@ -1,6 +1,6 @@
 ---
-id: M-0292
-date: 2026-09-19
+id: M-0074
+date: 2025-04-27
 title: Skepticism
 tags: [philosophy, epistemology]
 summary: What skepticism is, its global and local forms, ancient Pyrrhonian and Academic skepticism, Descartes's dreaming and demon arguments, the brain in a vat, Agrippa's trilemma, and the main answers (self-refutation, Moore, externalism, contextualism, Reid), with a reductio against it.

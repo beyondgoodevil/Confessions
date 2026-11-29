@@ -1,6 +1,6 @@
 ---
-id: M-0175
-date: 2026-06-26
+id: M-0402
+date: 2026-09-17
 title: "Acts 18: Ministry of Apollos"
 tags: [theology, scripture, tradition]
 summary: Acts 18:24-28, where Apollos, knowing only John's baptism, is taught the way of God more accurately.

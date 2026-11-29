@@ -1,6 +1,6 @@
 ---
-id: M-0131
-date: 2026-05-20
+id: M-0369
+date: 2026-07-26
 title: "2 Timothy 2: Paul Teaches Apostolic Succession"
 tags: [theology, scripture, ecclesiology, tradition]
 summary: 2 Timothy 2:1-13, with verse 2 on handing the teaching on to faithful men highlighted.

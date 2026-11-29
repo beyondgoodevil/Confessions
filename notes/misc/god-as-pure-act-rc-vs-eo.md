@@ -1,6 +1,6 @@
 ---
-id: M-0267
-date: 2026-09-04
+id: M-0223
+date: 2025-11-21
 title: "God as Pure Act: RC vs EO"
 tags: [theology, thomism, theosis]
 summary: What the Eastern Fathers meant by "pure act" compared with what Aquinas meant.

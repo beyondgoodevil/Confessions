@@ -1,6 +1,6 @@
 ---
-id: M-0235
-date: 2026-08-15
+id: M-0137
+date: 2025-07-18
 title: "Galatians 6:15-16: The Church Is the Israel of God"
 tags: [theology, scripture, covenant, ecclesiology]
 summary: Galatians 6:15-16 read as identifying the Church with the Israel of God.

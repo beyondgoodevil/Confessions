@@ -1,6 +1,6 @@
 ---
-id: M-0379
-date: 2026-10-20
+id: M-0111
+date: 2025-06-09
 title: "The Mathematics of Chess: Zermelo, Shannon, Eight Queens and the Knight's Tour"
 tags: [mathematics, chess]
 summary: "Chess is a finite game, and so in principle a solvable one. This note follows Zermelo's proof that chess has a definite value, Shannon's estimate of why that value can never be found by brute force, and the endgame tablebases that have solved the game from the end for up to seven pieces. It then turns to the puzzles the board has inspired, the eight queens, the knight's tour and the mutilated chessboard, and closes with an assessment of what a determined but unknowable game suggests."

@@ -1,6 +1,6 @@
 ---
-id: M-0260
-date: 2026-08-30
+id: M-0212
+date: 2025-11-08
 title: Why Jesus' Death and Resurrection Had to Be So Violent
 tags: [theology, salvation, christology]
 summary: The Orthodox understanding of the violence of the Passion as Christ confronting sin, death and the devil.

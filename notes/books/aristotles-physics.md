@@ -1,6 +1,6 @@
 ---
-id: B-0046
-date: 2026-10-14
+id: B-0035
+date: 2025-12-03
 title: "Aristotle's Physics: Nature, Change and the Four Causes"
 tags: [philosophy, metaphysics, aristotle, philosophy-of-science]
 summary: "A book-by-book guide to Aristotle's Physics, read with the chapters of Leunissen's Critical Guide. It covers the principles of change that answer Parmenides, nature as an inner principle of motion, the four causes, chance and teleology, motion as the actuality of the potential, the infinite, place, void and time, and the argument of Book VIII for an unmoved mover. It ends with my own notes on how the book bears on Aquinas and Christian thought."

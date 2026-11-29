@@ -1,6 +1,6 @@
 ---
-id: B-0017
-date: 2026-06-12
+id: B-0018
+date: 2025-06-23
 title: "Aristotle's Early Logic and the Thirteen Fallacies"
 tags: [philosophy, logic, fallacies, aristotle]
 summary: "Woods and Irvine argue that Aristotle had a real logic before the Prior Analytics, in the Topics and On Sophistical Refutations. This note covers why he invented logic, what a syllogism is in the broad sense, how a refutation works and where 'ad hominem' really comes from. It then sets out the original list of thirteen fallacies and what each one violates."

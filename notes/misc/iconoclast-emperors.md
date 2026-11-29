@@ -1,6 +1,6 @@
 ---
-id: M-0199
-date: 2026-07-18
+id: M-0438
+date: 2026-11-22
 title: Iconoclast Emperors
 tags: [theology, icons-saints, church-history]
 summary: Four Byzantine emperors and the political motives behind their iconoclasm.

@@ -1,6 +1,6 @@
 ---
-id: M-0133
-date: 2026-05-22
+id: M-0193
+date: 2025-10-11
 title: Teaching of Recapitulation
 tags: [theology, salvation, christology]
 summary: St. Irenaeus's teaching that Christ's life and work restore humanity and creation, reversing Adam's disobedience.

@@ -1,6 +1,6 @@
 ---
-id: M-0376
-date: 2026-10-20
+id: M-0208
+date: 2025-11-05
 title: "Elementary Chess Endgames: Mating the Lone King, Opposition and Underpromotion"
 tags: [chess, endgames]
 summary: "The basic endgames every player needs, chiefly from Yasser Seirawan's Play Winning Chess. In the endgame the king becomes a fighting piece, and the lone king is mated with queen or rook by shrinking its box and using the face-off of the kings. King and pawn endings turn on the opposition and the rule of the square, and underpromotion to a rook or knight sometimes beats promoting to a queen."

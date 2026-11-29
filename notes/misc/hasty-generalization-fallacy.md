@@ -1,6 +1,6 @@
 ---
-id: M-0126
-date: 2026-05-14
+id: M-0322
+date: 2026-05-24
 title: Hasty Generalization Fallacy
 tags: [philosophy, fallacies]
 summary: Drawing a universal conclusion from too small a sample.

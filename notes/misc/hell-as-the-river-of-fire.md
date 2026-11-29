@@ -1,7 +1,7 @@
 ---
-id: M-0316
+id: M-0040
 title: Hell as the River of Fire
-date: 2026-10-08
+date: 2025-03-13
 tags: [theology, salvation, theosis]
 summary: The Orthodox teaching that heaven and hell are not two places God sends people, but the same divine presence experienced in two ways, as light by those who love Him and as fire by those who hate Him. Scripture, St. Isaac and St. Basil, the contrast with the juridical model, and the cautions.
 ---

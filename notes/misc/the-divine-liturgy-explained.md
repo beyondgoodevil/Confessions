@@ -1,6 +1,6 @@
 ---
-id: M-0331
-date: 2026-10-14
+id: M-0132
+date: 2025-07-13
 title: The Divine Liturgy Explained
 tags: [theology, liturgy, sacraments]
 summary: The Divine Liturgy step by step. The five liturgies and when each is served, the preparation (Proskomedia), the Liturgy of the Catechumens (litanies, Little Entrance, readings), the Liturgy of the Faithful (Great Entrance, Creed, Anaphora, Epiclesis, Communion), with what each part means and where it comes from in Scripture.

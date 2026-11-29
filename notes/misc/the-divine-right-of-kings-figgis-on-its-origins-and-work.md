@@ -1,6 +1,6 @@
 ---
-id: M-0411
-date: 2026-11-04
+id: M-0081
+date: 2025-05-01
 title: "The Divine Right of Kings: Figgis on Its Origins and Work"
 tags: [politics, history, monarchy, divine-right, sovereignty, church-and-state, reformation, papacy, filmer, hobbes, locke, political-theology]
 summary: "John Neville Figgis's The Theory of the Divine Right of Kings (1896), read whole. The four propositions of the theory, and Figgis's claim that it grew out of facts, not thinking. Its pre-history in feudal primogeniture and Bracton; its real source in the war of Pope and Emperor, where papal plenitude of power was the first theory of sovereignty by divine right and the imperialists answered in kind; Wycliffe and Richard II; Tudor obedience and the Bull of 1570; the French version built on the Salic law, with the Vindiciae, Hotman, Bodin and the Gallicised Scots. Then James I, the Canons of 1640, the Civil War, Filmer's turn from texts to nature, Nalson's utilitarian surrender, and the slide after 1688 into Jacobite sentiment. The analytic chapters: the theory as anti-clerical, aimed at Pope and Presbytery alike; what the clerical side won for conscience and toleration; non-resistance as the common creed of the age; Divine Right as the popular form of the theory of sovereignty; and the organic state against the contract. Figgis's verdict: the theory lost its hold because its work was done, not because it was absurd."

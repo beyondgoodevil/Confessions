@@ -1,6 +1,6 @@
 ---
-id: M-0270
-date: 2026-09-06
+id: M-0419
+date: 2026-10-20
 title: Donatism
 tags: [theology, sacraments, church-history]
 summary: The 4th-century North African movement that tied sacramental validity to the purity of the clergy.

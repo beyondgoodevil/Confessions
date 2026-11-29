@@ -1,6 +1,6 @@
 ---
-id: M-0154
-date: 2026-06-05
+id: M-0437
+date: 2026-11-21
 title: The Trinity
 tags: [theology, trinity]
 summary: One God in three Persons, with the Father as the eternal source of the Son and the Holy Spirit. The terms (ousia, hypostasis, homoousios), the personal properties, St. Gregory the Theologian's answers to the Eunomians, the analogies and why they all fall short, perichoresis, and the Trinity as the ground of love and personhood.

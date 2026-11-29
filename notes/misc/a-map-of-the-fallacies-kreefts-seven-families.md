@@ -1,6 +1,6 @@
 ---
-id: M-0403
-date: 2026-10-30
+id: M-0314
+date: 2026-05-03
 title: "A Map of the Fallacies: Kreeft's Seven Families"
 tags: [philosophy, logic, fallacies]
 summary: "A reference map of the 49 material fallacies in Peter Kreeft's Socratic Logic, set out in his seven families of seven, together with his formal fallacies and a key to this notebook's notes on single fallacies. Kreeft's map is compared with three rivals given equal weight: Aristotle's thirteen as Sister Miriam Joseph presents them in The Trivium, Layman's three groups in The Power of Logic, and Weston's unclassified list in A Rulebook for Arguments. The note ends with Hamblin's warning about classification and Max Shulman's story 'Love Is a Fallacy'."

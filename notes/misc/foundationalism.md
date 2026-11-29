@@ -1,6 +1,6 @@
 ---
-id: M-0139
-date: 2026-05-29
+id: M-0423
+date: 2026-11-05
 title: Foundationalism
 tags: [philosophy, epistemology]
 summary: Foundationalism, three example principles, and two critiques.

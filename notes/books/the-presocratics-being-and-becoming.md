@@ -1,6 +1,6 @@
 ---
-id: B-0058
-date: 2026-10-14
+id: B-0057
+date: 2026-10-08
 title: "The Presocratics: Being and Becoming"
 tags: [philosophy, metaphysics, history-of-philosophy]
 summary: "The first Greek philosophers, from Thales to the atomists, asked what everything is made of and why it changes. This note follows the Milesians' search for a first principle, Heraclitus on flux and the logos, Parmenides on being and the impossibility of change, Zeno's paradoxes and the pluralist replies. It also covers Xenophanes' rational theology, the Sophists, and what the Fathers took from them."

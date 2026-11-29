@@ -1,6 +1,6 @@
 ---
-id: M-0253
-date: 2026-08-28
+id: M-0359
+date: 2026-07-15
 title: "TAG: Logic and Its Justification in Other World Views - A Refutation"
 tags: [philosophy, apologetics, logic]
 summary: Five non-theistic accounts of logic and why each fails to ground it.

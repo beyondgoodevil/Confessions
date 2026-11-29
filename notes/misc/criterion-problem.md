@@ -1,6 +1,6 @@
 ---
-id: M-0259
-date: 2026-08-30
+id: M-0005
+date: 2025-01-04
 title: Criterion Problem
 tags: [philosophy, epistemology]
 summary: The problem of the criterion — what we know and how we know it depend on each other.

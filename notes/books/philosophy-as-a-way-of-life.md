@@ -1,6 +1,6 @@
 ---
-id: B-0056
-date: 2026-10-14
+id: B-0055
+date: 2026-08-23
 title: Philosophy as a Way of Life
 tags: [philosophy, history-of-philosophy, ethics, patristics]
 summary: "Pierre Hadot argues that ancient philosophy was not mainly a body of theory but a chosen way of life, practised through spiritual exercises such as attention, meditation, self-examination, the view from above and learning to die. He takes Socrates and Marcus Aurelius as his models, shows how Christianity took over the exercises as 'the true philosophy' in monasticism, and traces how philosophy later became a university discourse."

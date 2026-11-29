@@ -1,6 +1,6 @@
 ---
-id: B-0060
-date: 2026-10-19
+id: B-0020
+date: 2025-07-10
 source: "Martha C. Nussbaum, The Fragility of Goodness: Luck and Ethics in Greek Tragedy and Philosophy, revised ed. (Cambridge, 2001), chs. 1–7, 10–13 and Interludes 1–2; Scripture KJV"
 aliases: [Fragility of Goodness, Nussbaum, Moral Luck, Tuche, Tragic Conflict]
 title: "Nussbaum's Fragility of Goodness: Luck, Tragedy and the Vulnerable Good"

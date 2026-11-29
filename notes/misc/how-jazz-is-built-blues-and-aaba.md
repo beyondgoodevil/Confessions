@@ -1,6 +1,6 @@
 ---
-id: M-0383
-date: 2026-10-20
+id: M-0388
+date: 2026-08-31
 title: "How Jazz Is Built: The Twelve-Bar Blues and AABA Form"
 tags: [music, jazz, musical-form]
 summary: "Almost all jazz improvisation runs on a repeating cycle of bars and chords called the chorus, and two cycles account for most of it: the twelve-bar blues and the thirty-two-bar AABA song. This note explains both, with listening guides and two playable examples, and then covers rhythm changes and other borrowed progressions, why early records made jazz forms simple, what the rhythm section does, and how to count along."
